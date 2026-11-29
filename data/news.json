@@ -2,149 +2,6 @@
   "success": true,
   "data": [
     {
-      "id": "b22f8c1f73f6",
-      "title": "数毛社：《GTA 6》在 XBOX One 上成功串流运行，是了不起的成就",
-      "url": "https://www.ithome.com/1/034/144.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.549Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "0216af9f23be",
-      "title": "大众 12 亿美元关税案将奔驰、宝马拖下水，印度反驳称“具有误导性”",
-      "url": "https://www.ithome.com/1/034/145.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.549Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "58646ad2662e",
-      "title": "一汽大众王胜利称绝不造“速成车”，但在全体系能力提升上一直在加速奔跑",
-      "url": "https://www.ithome.com/1/034/146.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.549Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "150c99a406e4",
-      "title": "曝华为 Pura X Max 阔折叠手机销量突破 125 万台，标准版领先典藏版近 10 万台",
-      "url": "https://www.ithome.com/1/034/147.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.549Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "58ebbbd697fe",
-      "title": "Linux Mint 考虑推出官方 KDE 或 GNOME 版本，暂无明确落地计划",
-      "url": "https://www.ithome.com/1/034/149.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.549Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "15baaf252865",
-      "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
-      "url": "https://www.ithome.com/1/034/150.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.548Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "08b7866aba84",
-      "title": "中国汽车出口量明年预计达 1500 万辆，现代物流子公司格罗唯视加快扩充船队",
-      "url": "https://www.ithome.com/1/034/151.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.548Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "7518827e6b84",
-      "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
-      "url": "https://www.ithome.com/1/034/152.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.548Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "ac2a746f2368",
-      "title": "Telegram CEO 杜罗夫敦促苹果用户尽快更新 iOS 系统，称网络攻击风险正在扩大",
-      "url": "https://www.ithome.com/1/034/153.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.548Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "bd4598808243",
-      "title": "达尔优 Cool68 V2 磁轴键盘 12 月 1 日开售：创新 68.1 配列，349 元起",
-      "url": "https://www.ithome.com/1/034/154.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.548Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "463e91ec0a98",
-      "title": "优派“VA32B09M”显示器开售：31.5 英寸 1080P 75Hz，1110 元",
-      "url": "https://www.ithome.com/1/034/156.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.548Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "ec3b6ac177e0",
-      "title": "MiniMax 披露内部模型逆向评估结果：用 Rust 重写复杂闭源软件主要功能",
-      "url": "https://www.ithome.com/1/034/158.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.548Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "3defbffc769e",
-      "title": "水滴筹捐个款却被买 4 份保险，多位消费者遭遇诱导投保、不知情扣费",
-      "url": "https://www.ithome.com/1/034/159.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.548Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
       "id": "0f7ea9e0a8eb",
       "title": "核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布",
       "url": "https://www.ithome.com/1/034/161.htm",
@@ -152,7 +9,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.548Z",
+      "publishedAt": "2026-11-29T21:21:18.790Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -163,7 +20,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.548Z",
+      "publishedAt": "2026-11-29T21:21:18.789Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -174,7 +31,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.547Z",
+      "publishedAt": "2026-11-29T21:21:18.789Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -185,7 +42,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.547Z",
+      "publishedAt": "2026-11-29T21:21:18.789Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -196,7 +53,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.547Z",
+      "publishedAt": "2026-11-29T21:21:18.789Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -207,7 +64,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.547Z",
+      "publishedAt": "2026-11-29T21:21:18.789Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -218,7 +75,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.547Z",
+      "publishedAt": "2026-11-29T21:21:18.789Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -229,7 +86,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.547Z",
+      "publishedAt": "2026-11-29T21:21:18.788Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -240,7 +97,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.547Z",
+      "publishedAt": "2026-11-29T21:21:18.788Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -251,7 +108,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.547Z",
+      "publishedAt": "2026-11-29T21:21:18.788Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -262,7 +119,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.547Z",
+      "publishedAt": "2026-11-29T21:21:18.788Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -273,7 +130,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.546Z",
+      "publishedAt": "2026-11-29T21:21:18.788Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -284,7 +141,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.546Z",
+      "publishedAt": "2026-11-29T21:21:18.788Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -295,7 +152,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.546Z",
+      "publishedAt": "2026-11-29T21:21:18.788Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -306,7 +163,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.546Z",
+      "publishedAt": "2026-11-29T21:21:18.787Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -317,7 +174,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.546Z",
+      "publishedAt": "2026-11-29T21:21:18.787Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -328,7 +185,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.546Z",
+      "publishedAt": "2026-11-29T21:21:18.787Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -339,7 +196,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.546Z",
+      "publishedAt": "2026-11-29T21:21:18.787Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -350,7 +207,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.545Z",
+      "publishedAt": "2026-11-29T21:21:18.787Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -361,7 +218,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.545Z",
+      "publishedAt": "2026-11-29T21:21:18.786Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -372,7 +229,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.545Z",
+      "publishedAt": "2026-11-29T21:21:18.786Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -383,7 +240,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.545Z",
+      "publishedAt": "2026-11-29T21:21:18.786Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -394,7 +251,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.545Z",
+      "publishedAt": "2026-11-29T21:21:18.786Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -405,7 +262,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.545Z",
+      "publishedAt": "2026-11-29T21:21:18.786Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -416,7 +273,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.544Z",
+      "publishedAt": "2026-11-29T21:21:18.785Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -427,7 +284,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.544Z",
+      "publishedAt": "2026-11-29T21:21:18.785Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -438,7 +295,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.544Z",
+      "publishedAt": "2026-11-29T21:21:18.785Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -449,7 +306,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.543Z",
+      "publishedAt": "2026-11-29T21:21:18.785Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -460,29 +317,205 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:36.543Z",
+      "publishedAt": "2026-11-29T21:21:18.785Z",
       "tags": "[\"ithome\"]"
     },
     {
-      "id": "f6cce45abf8f",
-      "title": "人民日报发文定调资本市场",
-      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%8F%91%E6%96%87%E5%AE%9A%E8%B0%83%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA",
+      "id": "2ad5dc9e1a42",
+      "title": "福瑞泰克：800 万像素摄像头模组 FVM85 规模化量产交付，获头部车企定点",
+      "url": "https://www.ithome.com/1/034/220.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.784Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "5f019b546a1f",
+      "title": "优派“VA1653-3”15.6 英寸便携显示器开售：1080P 60Hz，554 元",
+      "url": "https://www.ithome.com/1/034/222.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.784Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "be80fc2a87b4",
+      "title": "神舟二十三号载人飞船返回舱即将返回，空中分队准备就绪",
+      "url": "https://www.ithome.com/1/034/223.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.784Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "b587958f38dd",
+      "title": "饭山 iiyama 推出 ProLite XCB4994DQSU-B1 显示器，49 英寸 32:9 QHD 带鱼屏",
+      "url": "https://www.ithome.com/1/034/225.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.784Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "6fbdee429ce5",
+      "title": "闪鳞 11.3L 小机箱 S400AIR 在售：兼容 BKB 与标准 ITX 主板，349 元起",
+      "url": "https://www.ithome.com/1/034/226.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.783Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "d9b3db9b1da9",
+      "title": "LVG 二阶段 0-3 出局，中国战队告别《CS2》PGL Major 新加坡 2026",
+      "url": "https://www.ithome.com/1/034/227.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.783Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "a6845bccb649",
+      "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
+      "url": "https://www.ithome.com/1/034/228.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.783Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "08cfdf442728",
+      "title": "iQOO 新机跑分曝光，搭载骁龙 8 Gen5 处理器",
+      "url": "https://www.ithome.com/1/034/229.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.783Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "16dc4f00764c",
+      "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
+      "url": "https://www.ithome.com/1/034/230.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.783Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "e4ec512c0bc1",
+      "title": "全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米",
+      "url": "https://www.ithome.com/1/034/239.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.782Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "510ad6657492",
+      "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
+      "url": "https://www.ithome.com/1/034/240.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.782Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "d16634e0f249",
+      "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+      "url": "https://www.ithome.com/1/034/241.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.782Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "13e2ccb107fb",
+      "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
+      "url": "https://www.ithome.com/1/034/242.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.781Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "7a89a4e9182c",
+      "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+      "url": "https://www.ithome.com/1/034/243.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.781Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "8a1f66ff49cf",
+      "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
+      "url": "https://www.ithome.com/1/034/244.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.781Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "72113cdb02b5",
+      "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
+      "url": "https://www.ithome.com/1/034/245.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-11-29T21:21:18.780Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "650dda1a67c1",
+      "title": "身份证号后四位比你想的重要得多",
+      "url": "https://www.baidu.com/s?wd=%E8%BA%AB%E4%BB%BD%E8%AF%81%E5%8F%B7%E5%90%8E%E5%9B%9B%E4%BD%8D%E6%AF%94%E4%BD%A0%E6%83%B3%E7%9A%84%E9%87%8D%E8%A6%81%E5%BE%97%E5%A4%9A",
       "source": "baidu",
       "category": "general",
-      "summary": "11月27日，国务院常务会议从谋划增量政策、深化投融资综合改革、依法强化全链条监管等方面对资本市场工作进行部署，这是一个月内国常会两度聚焦资本市场。消息传出后午后A股主要指数集体拉升。",
+      "summary": "民警提醒身份证号后四位切勿随意泄露。身份证前14位代表区域及出生日期，易被他人获知；后四位是他人无法从其他渠道得知的关键隐私信息。若随手泄露完整证件号码，极易被不法分子掌握，可能给个人财产安全带来严重后果与隐患。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "1be0bedd3a37",
-      "title": "武汉警方通报“50余人摘橘仅留10元”",
-      "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E2%80%9C50%E4%BD%99%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83%E2%80%9D",
+      "id": "8589b4f6f55d",
+      "title": "国常会明确稳市“子弹不限量”",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%B8%B8%E4%BC%9A%E6%98%8E%E7%A1%AE%E7%A8%B3%E5%B8%82%E2%80%9C%E5%AD%90%E5%BC%B9%E4%B8%8D%E9%99%90%E9%87%8F%E2%80%9D",
       "source": "baidu",
       "category": "general",
-      "summary": "11月29日，武汉警方通报“一橘园50余人逃单”事件。此前11月14日，50余人误入湖北武汉石某某果园采摘，仅1人付10元。",
+      "summary": "11月27日，国常会明确稳市“子弹不限量”，要加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。此前A股市场深度调整，受此重大利好提振，午后A股港股全线暴力反弹，沪深京交易放量突破2万亿。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -493,18 +526,18 @@
       "category": "general",
       "summary": "近日，安徽省阜阳市颍东区首家公办托育中心开园，配套智慧系统实现透明化照护，精准对接双职工家庭育儿刚需。与此同时，四川资阳市推进公办养老机构改革，交由国企承接运营。目前该福利院通过规模化运营及多项补贴，在公益控价下维持运转，为高龄失能老人提供精细化照护。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "519f7d5e7b9d",
-      "title": "央视曝光后 湖北成立联合调查组",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E+%E6%B9%96%E5%8C%97%E6%88%90%E7%AB%8B%E8%81%94%E5%90%88%E8%B0%83%E6%9F%A5%E7%BB%84",
+      "id": "b551e6db08ca",
+      "title": "全国数学“学霸榜”出炉",
+      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E6%95%B0%E5%AD%A6%E2%80%9C%E5%AD%A6%E9%9C%B8%E6%A6%9C%E2%80%9D%E5%87%BA%E7%82%89",
       "source": "baidu",
       "category": "general",
-      "summary": "29日，湖北省生态环境厅与荆州市政府成立联合调查组，赴公安县核查丹水河污染问题。此前，央视曝光该县青吉工业园区企业利用雨水管网偷排，致丹水河鱼虾尽死。调查组现场检查时，发现并扣押一辆装载危险废水母液的运输罐车。目前企业负责人已承认污水直排，采样监测及调查取证正推进，结果出具后将依法处理。",
+      "summary": "29日下午，2026年全国中学生数学奥林匹克竞赛决赛名单公布，浙江共获26金。杭州学军中学高二双胞胎兄弟曹宇凌、曹宇寒双双突破100分，有望携手入围国家集训队。此前，上一届CMO中哥哥已进国集，弟弟获金牌。本届国集竞争激烈，最终名单待加试赛后公布。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -515,62 +548,62 @@
       "category": "general",
       "summary": "11月29日，2027年度国考笔试开考。本次国考增加实名实人认证，以打击防范“公考围岗”舞弊行为。此前，一判决书显示，考生李某曾串通培训机构教师，利用非法获取的5000余条公民信息虚假报名700余次，人为制造报名热度排挤对手。相关部门将对违规违纪考生严肃处理。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "47b692ce8865",
-      "title": "双“鲲鹏”抵达广东珠海",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%8C%E2%80%9C%E9%B2%B2%E9%B9%8F%E2%80%9D%E6%8A%B5%E8%BE%BE%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B5%B7",
+      "id": "4a2eac88ca8c",
+      "title": "珠海籍飞行员郭晓军驾驶歼-10C回家",
+      "url": "https://www.baidu.com/s?wd=%E7%8F%A0%E6%B5%B7%E7%B1%8D%E9%A3%9E%E8%A1%8C%E5%91%98%E9%83%AD%E6%99%93%E5%86%9B%E9%A9%BE%E9%A9%B6%E6%AD%BC-10C%E5%9B%9E%E5%AE%B6",
       "source": "baidu",
       "category": "general",
-      "summary": "双鲲鹏抵达珠海！运-20B、运油-20A降落广东，运-20B首次亮相中国航展，值得期待。",
+      "summary": "11月28日，珠海籍飞行员郭晓军驾驶歼-10C抵达珠海金湾机场。在即将开始的第十六届中国国际航空航天博览会上，歼-10C将以真机形式静态展出。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "f95ca7c186fe",
-      "title": "王楚钦孙颖莎2比1印度组合",
-      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E2%E6%AF%941%E5%8D%B0%E5%BA%A6%E7%BB%84%E5%90%88",
+      "id": "a16be8e22e33",
+      "title": "神二十三返回着陆用时约50分钟",
+      "url": "https://www.baidu.com/s?wd=%E7%A5%9E%E4%BA%8C%E5%8D%81%E4%B8%89%E8%BF%94%E5%9B%9E%E7%9D%80%E9%99%86%E7%94%A8%E6%97%B6%E7%BA%A650%E5%88%86%E9%92%9F",
       "source": "baidu",
       "category": "general",
-      "summary": "2026年成都混合团体世界杯小组赛期间，国乒迎战印度。首盘混双，王楚钦/孙颖莎2-1战胜玛纳什·沙/奇塔莱完成首秀。目前国乒大比分2-1领先，下一盘女单将由王曼昱对阵格尔帕德。",
+      "summary": "11月29日，据央视新闻报道，东风着陆场各项工作已就绪，将于近日迎接3名航天员乘神舟二十三号载人飞船返回。神舟二十三号采用三圈快速返回方案，整个返回着陆过程用时约50分钟，航天员返回之路更加快捷舒适。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "48dc51e82cac",
-      "title": "东风着陆场将首次迎回外籍航天员",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E9%A3%8E%E7%9D%80%E9%99%86%E5%9C%BA%E5%B0%86%E9%A6%96%E6%AC%A1%E8%BF%8E%E5%9B%9E%E5%A4%96%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%91%98",
+      "id": "33c31624a703",
+      "title": "女子一铺瑜伽垫7只猫火速霸占",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B8%80%E9%93%BA%E7%91%9C%E4%BC%BD%E5%9E%AB7%E5%8F%AA%E7%8C%AB%E7%81%AB%E9%80%9F%E9%9C%B8%E5%8D%A0",
       "source": "baidu",
       "category": "general",
-      "summary": "11月29日，记者从酒泉卫星发射中心了解到，目前东风着陆场各项准备工作已经就绪，将于近日迎接张志远、黎家盈、穆罕默德·齐尚·阿里3名航天员乘神舟二十三号载人飞船返回。这将是东风着陆场首次迎回外籍航天员。",
+      "summary": "近日，一女子在家中铺开瑜伽垫准备运动时，家里的7只小猫火速跑来霸占。女子表示，每次运动小猫都会来凑热闹，比起喜欢抓瑜伽垫，它们更多是喜欢粘人。如今她想要认真运动时，只能专挑没有小猫的时间，否则垫子上根本无处下脚。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "93c3d80782cb",
-      "title": "一碗面闯出百亿大产业",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%A2%97%E9%9D%A2%E9%97%AF%E5%87%BA%E7%99%BE%E4%BA%BF%E5%A4%A7%E4%BA%A7%E4%B8%9A",
+      "id": "fd1feeb35c60",
+      "title": "女子买养老保险发现两平台金额不一样",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B9%B0%E5%85%BB%E8%80%81%E4%BF%9D%E9%99%A9%E5%8F%91%E7%8E%B0%E4%B8%A4%E5%B9%B3%E5%8F%B0%E9%87%91%E9%A2%9D%E4%B8%8D%E4%B8%80%E6%A0%B7",
       "source": "baidu",
       "category": "general",
-      "summary": "目前，安徽省阜阳市太和县太和板面全国门店超5万家，带动30万人就业创业，行业年经营收入突破200亿元。近年来，该县以工业化思路打通全产业链发展路径，将太和板面从街头小吃变为富民强县的特色支柱产业。此外，当地还举办“万人品板面”活动，以美食为媒促进文旅融合，提振县域消费活力。",
+      "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "3878a52d4082",
-      "title": "王楚钦正手反拉 对手被击退好几步",
-      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%AD%A3%E6%89%8B%E5%8F%8D%E6%8B%89+%E5%AF%B9%E6%89%8B%E8%A2%AB%E5%87%BB%E9%80%80%E5%A5%BD%E5%87%A0%E6%AD%A5",
+      "id": "0e8c0f249bad",
+      "title": "“我在中国过‘黑五’”为什么火了",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%BF%87%E2%80%98%E9%BB%91%E4%BA%94%E2%80%99%E2%80%9D%E4%B8%BA%E4%BB%80%E4%B9%88%E7%81%AB%E4%BA%86",
       "source": "baidu",
       "category": "general",
-      "summary": "混合团体世界杯赛国乒对战印度队，首盘混双比赛，孙颖莎和王楚钦对战玛纳什/奇塔莱组合。王楚钦正手反拉冲击力太强，印度选手被击退好几步。",
+      "summary": "在刚刚过去的黑色星期五，美国线上消费达创纪录的131亿美元，“我在中国过黑五”走红。因担忧关税不确定性，美国进口商提前向中国“抢跑式”下单，外国消费者也直接来华“源头采购”。这促使消费行为从“买中国货”向“来中国买”转变，中国市场正从“世界工厂”迈向“世界卖场”。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -581,7 +614,7 @@
       "category": "general",
       "summary": "近日，媒体发文盘点并辟谣了多类常见健康谣言。文章指出，“猛灌水排毒”易致水中毒，“米油适合中国宝宝”易致营养不良，“头孢停药3天能饮酒”至少需停药7天。专家提醒，盲目跟风偏方养生有害无益，公众遇拿不准的信息应先辨真伪，不传可疑信息。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -592,75 +625,42 @@
       "category": "general",
       "summary": "11月29日，四川德阳27岁男子小曾母亲回应称，小曾与女友已于当天下葬并合葬在一起，相信这是孩子心愿。此前，11月16日小曾女友去世，19日小曾办完后事后失联并留言“等着，我来了”，27日其遗体在水库被找到。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "952349c39569",
-      "title": "结婚13年 丈夫竟睡了8年沙发",
-      "url": "https://www.baidu.com/s?wd=%E7%BB%93%E5%A9%9A13%E5%B9%B4+%E4%B8%88%E5%A4%AB%E7%AB%9F%E7%9D%A1%E4%BA%868%E5%B9%B4%E6%B2%99%E5%8F%91",
+      "id": "57822ee4c039",
+      "title": "半个娱乐圈歌手在看蔡徐坤演唱会",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%8A%E4%B8%AA%E5%A8%B1%E4%B9%90%E5%9C%88%E6%AD%8C%E6%89%8B%E5%9C%A8%E7%9C%8B%E8%94%A1%E5%BE%90%E5%9D%A4%E6%BC%94%E5%94%B1%E4%BC%9A",
       "source": "baidu",
       "category": "general",
-      "summary": "据报道，一个月前，耿先生妻子打工归来后执意闹离婚，并带着孩子离家两星期未归。此前，妻子以打呼噜为由让其睡沙发，结婚13年来他竟被迫睡了8年。妻子近期还陆续将家中被子、衣物及小孩金银首饰等全部搬回娘家。",
+      "summary": "近日，蔡徐坤在香港举办演唱会，李晨、杜海涛、苏见信等多位明星到场助阵，现场排面拉满。蔡徐坤在巡演中罕见翻唱张国荣经典歌曲《我》致敬经典，其温柔声线与连唱带跳的舞台表现力获网友称赞，被评排面与情怀双在线。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "dbe1f1fd505f",
-      "title": "90后姑娘胆道引流后管子里惊现活虫",
-      "url": "https://www.baidu.com/s?wd=90%E5%90%8E%E5%A7%91%E5%A8%98%E8%83%86%E9%81%93%E5%BC%95%E6%B5%81%E5%90%8E%E7%AE%A1%E5%AD%90%E9%87%8C%E6%83%8A%E7%8E%B0%E6%B4%BB%E8%99%AB",
-      "source": "baidu",
-      "category": "general",
-      "summary": "近日，在浙江大学医学院附属邵逸夫医院，一90后姑娘胆道引流管内惊现活虫，送检胆汁查出密密麻麻的肝吸虫卵。起因是该姑娘平时偏爱生食一口“鲜”。医生提醒，生腌暗藏风险，淡水鱼切勿生吃，常吃生食者应定期排查寄生虫感染。",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "a135c887ba5d",
-      "title": "神舟二十三号载人飞船返回倒计时",
-      "url": "https://www.baidu.com/s?wd=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%88%B9%E8%BF%94%E5%9B%9E%E5%80%92%E8%AE%A1%E6%97%B6",
+      "id": "191d853249ec",
+      "title": "混团世界杯国乒胜印度 迎来两连胜",
+      "url": "https://www.baidu.com/s?wd=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E4%B9%92%E8%83%9C%E5%8D%B0%E5%BA%A6+%E8%BF%8E%E6%9D%A5%E4%B8%A4%E8%BF%9E%E8%83%9C",
       "source": "baidu",
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "17e819384a35",
-      "title": "这4个充电习惯很危险",
-      "url": "https://www.baidu.com/s?wd=%E8%BF%994%E4%B8%AA%E5%85%85%E7%94%B5%E4%B9%A0%E6%83%AF%E5%BE%88%E5%8D%B1%E9%99%A9",
+      "id": "19345a6ac004",
+      "title": "这些上过天的种子 已经端上你的餐桌",
+      "url": "https://www.baidu.com/s?wd=%E8%BF%99%E4%BA%9B%E4%B8%8A%E8%BF%87%E5%A4%A9%E7%9A%84%E7%A7%8D%E5%AD%90+%E5%B7%B2%E7%BB%8F%E7%AB%AF%E4%B8%8A%E4%BD%A0%E7%9A%84%E9%A4%90%E6%A1%8C",
       "source": "baidu",
       "category": "general",
-      "summary": "为了充电方便，很多人会把充电器长期插在插座上，或是让手机整夜持续充电，这些习以为常的操作实则暗藏火灾风险，相关险情时有发生。注意避开4个常见充电误区：手机整夜充电、充电至100%、边充电边玩手机、在床头或枕头附近充电。",
+      "summary": "近日，神舟二十四号成功发射，32份藜麦种子被送入舱外开展实验。如今，广东河源航天水稻、北京航天草莓等已端上百姓餐桌，多款太空种子正进行大田移栽与选育。",
       "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "008fcaa334f3",
-      "title": "男子与女同学发展成婚外情 转账28万",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E4%B8%8E%E5%A5%B3%E5%90%8C%E5%AD%A6%E5%8F%91%E5%B1%95%E6%88%90%E5%A9%9A%E5%A4%96%E6%83%85+%E8%BD%AC%E8%B4%A628%E4%B8%87",
-      "source": "baidu",
-      "category": "general",
-      "summary": "近日，法院判决王某向何某全额返还28万余元赠与款。此前，西安沈某在婚姻存续期间与同学王某发展婚外情，于2022年11月至2023年5月多次向王某转账28万余元。2023年7月，沈某与妻子何某协议离婚，何某发现转账行为后诉至法院。法院认定该赠与违背公序良俗属无效行为。",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "c014add1d2f7",
-      "title": "超1.1万个充电宝被召回！将全额退款",
-      "url": "https://www.baidu.com/s?wd=%E8%B6%851.1%E4%B8%87%E4%B8%AA%E5%85%85%E7%94%B5%E5%AE%9D%E8%A2%AB%E5%8F%AC%E5%9B%9E%EF%BC%81%E5%B0%86%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE",
-      "source": "baidu",
-      "category": "general",
-      "summary": "近日，深圳市市场监督管理局发布公告，广东品胜电子股份有限公司自即日起召回2025年5月至2026年7月制造的6款共计11860个PISEN牌移动电源。起因是该批次产品因设计裕度不足、制造偏差可能导致过热，存在安全隐患。品胜将为消费者提供退货退款或无害化处理并退款两种方式消除隐患，用户可通过官方渠道查询。",
-      "imageUrl": "",
-      "publishedAt": "2026-11-29T13:12:38.358Z",
+      "publishedAt": "2026-11-29T21:21:19.757Z",
       "tags": "[\"baidu\"]"
     }
   ],
-  "generatedAt": "2026-11-29T13:12:40.452Z"
+  "generatedAt": "2026-11-29T21:21:21.382Z"
 }

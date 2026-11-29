@@ -8,10 +8,10 @@
     "sourceId": "https://www.ithome.com/1/034/198.htm",
     "category": "general",
     "summary": "",
-    "content": "IT之家 11 月 29 日消息，蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）模型，新版提升了复杂构图、光照表现和文字渲染能力，可用于生成电商主图、界面设计稿和空间效果图。\n\n据介绍，上一代图层分解模型 Ming-Image-0.1-Design-Layer（6B）已能将设计图拆成透明图层，本轮升级进一步细化到角色部件，为后续编辑和动效制作提供素材。\n\nArtificial Analysis 的文生图榜单 AA-Image-T2I v2.1 显示，Ming-Image-0.2-Design 位列文生图总榜开放权重模型第一。\n\n据介绍，新版图层分解模型 Layer 分层细化到角色部件，动效师可以按动作需求分别处理素材。以下图为例，Layer 从整图中拆出翅膀、头部、手臂、服装和提灯等部件，再将父级图层细分。\n\n本次仅开源图像生成模型 Ming-Image-0.2-Design，新版图层分解模型 Layer 计划于下周发布并开源。IT之家附相关链接：\n\nHuggingFace：https://huggingface.co/inclusionAI/Ming-Image-0.2-Design\n\nModelScope：https://modelscope.cn/models/inclusionAI/Ming-Image-0.2-Design\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "content": "",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-11-29T13:12:36.546Z",
+    "publishedAt": "2026-11-29T21:21:18.787Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }

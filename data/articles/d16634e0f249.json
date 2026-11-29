@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "d16634e0f249",
+    "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+    "url": "https://www.ithome.com/1/034/241.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/034/241.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后，Qoder 移动端现在也可以远程遥控 IDE 里的任务了。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。\n\nIT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。\n\n据介绍，之前 Qoder IDE 的移动端远程控制只做在 Quest 视窗里。Quest 视窗下线后，这项功能也就跟着下线了。这次 V1.42 把移动端远程控制重新加回 Qoder IDE。\n\n把 Qoder IDE 升级到 V1.42、Qoder Mobile 升级到 1.48.0 及以上（目前仅支持 iOS），在 IDE「设置 > 移动端」里打开远程控制和保持唤醒就能用。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-11-29T21:21:18.782Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

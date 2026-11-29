@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "13e2ccb107fb",
+    "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
+    "url": "https://www.ithome.com/1/034/242.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/034/242.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。\n\n据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。\n\nR 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪。除全局光照之外，该机的包围体层次结构（BVH）质量也比其他主机高出一个等级，这种数据结构能够加快光追过程中，对光线可能击中物体的搜索速度。\n\nIT之家附 Tex2 曝光《GTA6》各主机画质设置详情如下：\n\n不过需要注意的是，上述信息并非得到 R 星确认。这些画质等级名称来自主机版游戏的内部配置文件，不一定与未来 PC 版提供的画面设置选项完全对应。\n\n在 Xbox Series S 上，罪城的街道可能会显得更加冷清。该主机的行人密度和交通密度均被设置为“中”，AI 模拟和物理模拟的质量也采用了相同等级。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-11-29T21:21:18.781Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
