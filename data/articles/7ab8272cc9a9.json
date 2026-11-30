@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "7ab8272cc9a9",
+    "title": "三星电子副总裁：全球 AI 基建规模远超预期，PCIe Gen6 固态硬盘加速量产",
+    "url": "https://www.ithome.com/1/034/579.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/034/579.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 11 月 30 日消息，据韩媒 ZDNET Korea 报道，三星电子副总裁 오문욱 在本月 27 日举行的一场学术会议上发言称，全球 AI 基础建设规模远超企业预期，客户对固态硬盘的需求已连续 1~2 年大幅高于估计水平。\n\n오문욱 提到，AI 正推动 PCIe 规范在存储领域加速迭代：支持 PCIe Gen6 的固态硬盘随着 NVIDIA Vera Rubin 提前量产，订单规模较过去扩大了 2~3 倍；与此同时、AMD、英特尔也正积极为 CPU 引入 PCIe Gen6 存储支持。\n\n这位副总裁表示，KV Cache（键值缓存）在 AI 工作负载中的重要性日益凸显，三星电子也正积极研发适合这一用例的特化存储产品。\n\nhttps://zdnet.co.kr/view/?no=20261127121806\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-11-30T13:18:27.745Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "f6229234a36b",
+    "title": "忆联推出消费级 QLC M.2 固态硬盘 AE631，提供 10GB/s 顺序性能",
+    "url": "https://www.ithome.com/1/034/662.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/034/662.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 11 月 30 日消息，忆联 (Union Memory) 本月 27 日宣布 AE631 固态硬盘已正式发布。该型号为消费级商用产品，基于 M.2 2242 / 2280 外形规格，采用 PCIe Gen5 ×4 接口，支持 NVMe 2.1 协议。\n\nAE631 基于 4 通道 DRAM-less 主控，搭配 3600MT/s QLC NAND 闪存，可选 512GB / 1TB / 2TB 外形规格。其 2TB 版本顺序写入峰值功耗约 5.6W。待机功耗在 XX mW 级别，Modern Standby 功耗＜2mW。\n\n该固态硬盘提供最高 600TBW 写入耐久，平均无故障时间达 200 万小时。与上一代 Gen4 QLC 产品相比，其顺序读写性能综合提升 ＞60%，PCMark 10 得分提升＞25%。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-11-30T13:18:27.740Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

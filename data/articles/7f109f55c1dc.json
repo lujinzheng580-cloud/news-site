@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "7f109f55c1dc",
+    "title": "DeepSeek 招聘新岗位，加码 AI 智能体开发",
+    "url": "https://www.ithome.com/1/034/703.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/034/703.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 11 月 30 日消息，DeepSeek 官网招聘信息显示，该公司正在为办公 Agent 和 Computer Use Agent 团队招聘实习 / 全职员工，工作地点位于浙江杭州或北京。\n\nIT之家查询 DeepSeek 官网获悉，该岗位的工作职责包括识别 Agent 能力短板、构建多维度评测体系，以及建设高质量数据等。\n\n通用要求方面，两个岗位均要求应聘者拥有主流 Agent 产品的深度使用经验，对模型产出有清晰的判断标准与内在追求，对“好”有明确的界定能力。\n\n同时，这些岗位要求应聘者理解模型训练与优化的基本原理、精通 Prompt Engineering （提示词工程）和 Vibe Coding（氛围编程），对 AI Agent 领域有真实的热情，持续关注前沿进展。\n\n细分要求方面，办公 Agent 岗位需要对工作任务中的知识创造、信息表达与设计美学有深入理解和独到追求，或在专业工作产出、创意内容等方向拥有深度实践经验。\n\nComputer Use Agent 岗位将负责 CUA 的模型能力优化，定义 CUA 的评估标准和典型场景。应聘者需深度使用过 CUA 产品，对某类场景的常用软件或工作流有深入了解和使用经验。或是曾经参与 Computer Use / Browser Use Agent 的测评。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-11-30T13:18:27.739Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
