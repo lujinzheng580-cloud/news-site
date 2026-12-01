@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "1959df999084",
+    "title": "国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性",
+    "url": "https://www.ithome.com/1/035/314.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/035/314.htm",
+    "category": "business",
+    "summary": "",
+    "content": "IT之家 12 月 1 日消息，DeepSeek 今日宣布，正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。\n\nDeepSeek 官方表示，基于本次已完成的优化，DeepInfer 在华为昇腾平台上实现了全球第一梯队的低延迟和经济性，并在生产环境中承接了 DeepSeek V4.1 Flash 的大规模用户流量。以下是该模型在华为昇腾 950DT-PC16 UBL128 机型上的实际线上运行数据：\n\n据介绍，在平均 98K Tokens 的输入长度下，模型的 P50 首字时延为 277ms，单流输出速度达到 138Tokens/s，折合每卡每小时收入 118 元（按闲时价格），兼顾了服务质量与商业回报。以昇腾为代表，新一代国产算力按最高标准提供 AI 推理服务的能力，已在我们的真实业务中得到验证。\n\nDeepSeek 还表示，希望通过开源全套源代码的方式，帮助更多团队加速完成在国产算力上的部署和优化，进而加速推进技术普惠。\n\nhttps://github.com/deepseek-ai/DeepInfer\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-01T22:43:33.340Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
