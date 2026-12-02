@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "05e6ddae62b6",
+    "title": "英特尔 Nova Lake-S 核显规模被曝缩水：移动版最高 12 核 Xe3P，桌面仅 2 个 Xe3 核心",
+    "url": "https://www.ithome.com/1/035/997.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/035/997.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 2 日消息，据爆料者 Haze2K1 透露，英特尔 Nova Lake-S 系列桌面处理器将配备 2 个 Xe3 核心，较上一代 Arrow Lake-S 所采用的 4 个 Xe2 核心减少 50%。\n\n与此同时，移动版 Nova Lake 处理器最高可配备 12 个 Xe3P 核心，核显性能可能迎来较大提升。\n\nNova Lake-S 隶属于酷睿 Ultra Series 4 系列，采用四位数命名。根据英特尔此前的安排，公司计划在 2027 年 1 月 CES 展会上为大家带来 Nova Lake。\n\n移动版方面，Haze2K1 称，部分 Nova Lake 处理器将配备 12 个 Xe3P 核心。作为对比，英特尔目前性能最强的移动核显 Arc B390 配备 12 个 Xe3 核心。Xe3P 是 Xe3 的改进版本，其单核心性能也会有所提升，因此如果 12 核配置最终落地，移动版 Nova Lake 核显有望超过现有 Arc B390。\n\n据 Tom's Hardware 9 月报道，英特尔据称已将原计划配备 12 个 Xe3P 核心的桌面型号推迟至后续 Razor Lake 产品线，Nova Lake-S 主流型号则继续采用规模较小的核显配置。\n\n《曝英特尔单 Tile 解锁版 Nova Lake-S 处理器 PL1 和 PL2 均为 250W》\n\n《英特尔 7 款 Nova Lake-S 处理器曝光：旗舰睿频 5.5GHz、最高 144MB L3 缓存》\n\n《英特尔 Nova Lake-H 照片曝光：4P+8E+4LPE 共 16 核，封装面积 276mm²》\n\n《曝英特尔 Nova Lake 12Xe 大核显移动处理器将官方支持 DDR5 内存》\n\n《曝 12 个 Xe3P 核显版英特尔 Nova Lake-S 处理器核显 PL2 功耗为 40W》\n\n《16 核英特尔 Nova Lake-S 处理器曝光：配 12 核 Xe3P iGPU 核显》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-02T17:53:29.954Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
