@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "c4302dde418d",
+    "title": "Cloudflare 计划 2027 年全面转向后量子加密，比原计划提前两年",
+    "url": "https://www.ithome.com/1/036/643.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/036/643.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 3 日消息，据科技媒体 MacObserver 今天报道，Cloudflare 宣布加速后量子密码技术转型，将全面实现后量子安全加密的目标从 2029 年提前至 2027 年。\n\n据报道，Cloudflare 的这项计划名为“Project Quantum Leap”，旨在应对量子计算和 AI 快速发展对现有互联网加密体系带来的安全威胁。\n\n目前 HTTPS 连接、数字证书、银行交易和私人通信主要使用 RSA、椭圆曲线密码学（IT之家注：ECC）等传统算法，未来量子计算发展可能破解风险。\n\nCloudflare 从 2019 年便开始筹备相关技术，并于 2022 年为网站和 API 提供后量子加密支持。该公司 12 月 1 日发布的数据显示，其网络中由人类发起的流量已有 73% 采用后量子加密。\n\n技术部署方面，Cloudflare 正采用美国国家标准与技术研究院（NIST）标准化 ML-KEM 和 ML-DSA，分别用于安全密钥建立和抗量子数字签名。该公司正在开发默克尔树证书，以降低后量子网站身份验证带来的连接开销。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-03T19:25:58.483Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
