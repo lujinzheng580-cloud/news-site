@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "f7ab6e96e28b",
+    "title": "谷歌 Android 18 Beta 1 升级照片选择器，新增 HEIC 格式转 JPEG 功能",
+    "url": "https://www.ithome.com/1/037/655.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/037/655.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 6 日消息，谷歌现已开始面向 Pixel 手机推送 Android 18 Beta 1，该版本内部代号为“Daifuku”，当前可下载版本号为 DP21.261120.006。\n\n据外媒 ITMedia 报道，谷歌在 Android 18 Beta 1 为照片选择器（Photo Picker）功能带来了升级，当应用不支持 HEIF / HEIC 格式照片时，系统可以将其转换为 JPEG 格式后再提供给应用。\n\n具体来看，用户只需在照片预览界面的菜单中选择新增的“使用兼容格式”（Use supported format）选项，即可完成转换。转换后的副本会暂存在设备缓存中，原始照片不会受到影响，同时还会保留主要 EXIF 元数据，包括在用户允许共享时附带的位置信息。\n\n此外，嵌入应用内部的照片选择器现在也支持显示相机按钮，用户在支持该功能的应用中，可以直接从照片选择界面切换到相机进行拍摄。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-06T08:16:32.142Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
