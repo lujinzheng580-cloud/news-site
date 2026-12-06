@@ -11,7 +11,7 @@
     "content": "IT之家 12 月 5 日消息，Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）在 X 上发文称，谷歌 Gemini Neon 模型“极其智能”。\n\n斯威尼表示，在使用该模型研究复杂数学问题时，AI 已经能够提出超出自己当前理解思路和处理问题的速度，导致他不得不反过来向 AI 学习相关知识，才能跟上模型的推理进度。\n\n斯威尼称，他当时正在研究一个复杂的数学构造，并要求 Gemini Neon 退一步，从更高层面分析应该采取什么方向，以建立非良基集合论（non-well-founded set theory）与编程语言类型系统之间的联系。\n\n斯威尼还分享了 Gemini Neon 生成的一份比较表格，涉及从保护递归（guarded recursion）到 tripos-to-topos 构造在内的四种数学框架，用于比较不同理论路径的特点。\n\n在后续发文中，斯威尼进一步谈到了 AI 模型能力提升对人机协作方式的影响。他表示，这是自己使用现代 AI 模型以来，第一次明显感受到工作瓶颈是在自己身上：模型已经能够提供足够深入的思路，而他需要先掌握相关领域知识，才能继续推进研究。\n\n斯威尼写道，如果 AI 的智能水平再提升 10 倍，或许就能独立解决这个问题，并直接编写出相关技术规范。\n\n这段发言也在开发者和研究人员群体中引发讨论。部分用户对是否应该将大语言模型描述为真正具有智能提出质疑，也有人关注 Gemini Neon 与其他模型在生产环境代码编写和理论研究、概念构思等不同任务上的表现差异。\n\nIT之家此前报道，谷歌于 2026 年 11 月 18 日正式发布 Gemini 4 Neon，将其定位为面向复杂软件工程、分析推理和科学研究工作流的 AI 模型。\n\n根据谷歌官方介绍，该模型支持最高 100 万 Token 的上下文窗口，并通过 Gemini API、Google AI Studio 等渠道提供服务。\n\n此外，谷歌 CEO 桑达尔 · 皮查伊（Sundar Pichai）在 X 上表示，Gemini 4 Neon 上线约两周后，累计 API Token 使用量已经突破 100 万亿，达到这一规模的速度比谷歌此前推出的模型快 50%。\n\n皮查伊还透露，谷歌 Antigravity 平台的日活跃用户增长超过 60%，自 Gemini 4 发布以来，Google AI Ultra 付费订阅用户数量已经翻倍以上。\n\n另外，11 月以来，Google Antigravity 日本“新用户”数量暴增，DAU 近期增长了超过 60%。AGY 产品负责人 Varun Mohan 还专门用日语发布推文，感谢日本用户对 Antigravity 的大力支持。\n\n《谷歌推出 Gemini 4 Neon 模型，编程 AI 智能体指数超 Claude Opus 5.5 排第一》",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-05T18:43:12.461Z",
+    "publishedAt": "2026-12-06T00:37:25.289Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }

@@ -2,215 +2,6 @@
   "success": true,
   "data": [
     {
-      "id": "e4dd4490029e",
-      "title": "我国氢燃料电池汽车累计纯氢运行里程达 8.9 亿公里，同比增长 27%",
-      "url": "https://www.ithome.com/1/037/497.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.466Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "f4233d62e816",
-      "title": "豪威集团拟 84.29 亿元收购镭芯光电，上交所火速问询估值与资金安排",
-      "url": "https://www.ithome.com/1/037/498.htm",
-      "source": "ithome",
-      "category": "business",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.466Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "4803decd5542",
-      "title": "特斯拉：Terafab 芯片超级工厂有望成为地球上最大的建筑",
-      "url": "https://www.ithome.com/1/037/499.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.465Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "f2ef59e5dc03",
-      "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
-      "url": "https://www.ithome.com/1/037/501.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.465Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "d59d2f1314ea",
-      "title": "十九年之约如期而至：198 元《仙剑奇侠传四：重制》定档 2027 年 5 月 28 日发售，虚幻引擎 5 完全重制",
-      "url": "https://www.ithome.com/1/037/502.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.465Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "ce8f32d9d9ca",
-      "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
-      "url": "https://www.ithome.com/1/037/503.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.465Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "7bae1b11fb18",
-      "title": "浙江：到 2028 年，全省新能源汽车年产量突破 200 万辆，保持全国前三",
-      "url": "https://www.ithome.com/1/037/514.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.464Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "49123878be07",
-      "title": "全球首款：巴航工业 EATS 自动起飞系统获巴西民航局适航认证",
-      "url": "https://www.ithome.com/1/037/517.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.464Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "3f3d6115575e",
-      "title": "《仙剑奇侠传三：重制》游戏官宣正式立项",
-      "url": "https://www.ithome.com/1/037/518.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.464Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "61950257e08c",
-      "title": "NOTHING CMF Buds 2a 耳机国行发售：42dB 主动降噪，299 元",
-      "url": "https://www.ithome.com/1/037/519.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.464Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "256444985448",
-      "title": "泰坦军团推出 27 英寸双模显示器 P278 PLUS：2K 180Hz，到手价 699 元",
-      "url": "https://www.ithome.com/1/037/520.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.464Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "f891326f1751",
-      "title": "国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空",
-      "url": "https://www.ithome.com/1/037/521.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.463Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "c219850c06e9",
-      "title": "信息通信行业首个反诈自律公约发布：24 家企业共同签署，推动涉诈信息共享与联动",
-      "url": "https://www.ithome.com/1/037/523.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.463Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "7bd7d0851ab4",
-      "title": "协和式客机退役后最快民用飞机纪录：庞巴迪环球 8000 试飞超音速，最高达 1.031 马赫",
-      "url": "https://www.ithome.com/1/037/524.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.463Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "4844392b500e",
-      "title": "歌手贾斯汀・比伯推出 Skylrk 首批音频产品，USB-C 有线耳机售 25 美元",
-      "url": "https://www.ithome.com/1/037/525.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.463Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "af04a195e0ff",
-      "title": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
-      "url": "https://www.ithome.com/1/037/527.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.463Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "c23b3a7c45f3",
-      "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
-      "url": "https://www.ithome.com/1/037/528.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.462Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "faac973a735e",
-      "title": "迈从 K99 V3 旗舰客制化键盘“桃啵啵”“芋啵啵”开售，首发 359 元",
-      "url": "https://www.ithome.com/1/037/530.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.462Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "d053f4840242",
-      "title": "Arkham 回应“中本聪钱包异动”：消息不实，系统被黑导致比特币地址被添加虚假标签",
-      "url": "https://www.ithome.com/1/037/531.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.462Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
       "id": "b069a4d9a475",
       "title": "全球陆上单体最大风电项目第二批首台风机在乌兰察布并网",
       "url": "https://www.ithome.com/1/037/533.htm",
@@ -218,7 +9,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.462Z",
+      "publishedAt": "2026-12-06T00:37:25.289Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -229,7 +20,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.461Z",
+      "publishedAt": "2026-12-06T00:37:25.289Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -240,7 +31,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.461Z",
+      "publishedAt": "2026-12-06T00:37:25.289Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -251,7 +42,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.461Z",
+      "publishedAt": "2026-12-06T00:37:25.289Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -262,7 +53,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.461Z",
+      "publishedAt": "2026-12-06T00:37:25.289Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -273,7 +64,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.460Z",
+      "publishedAt": "2026-12-06T00:37:25.289Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -284,7 +75,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.460Z",
+      "publishedAt": "2026-12-06T00:37:25.289Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -295,7 +86,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.460Z",
+      "publishedAt": "2026-12-06T00:37:25.289Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -306,7 +97,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.460Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -317,7 +108,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.459Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -328,7 +119,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.459Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -339,7 +130,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.459Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -350,7 +141,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.459Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -361,7 +152,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.458Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -372,7 +163,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.458Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -383,7 +174,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.458Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -394,7 +185,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.457Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -405,7 +196,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.457Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -416,7 +207,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.457Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -427,7 +218,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.456Z",
+      "publishedAt": "2026-12-06T00:37:25.288Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -438,7 +229,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.456Z",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -449,7 +240,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.456Z",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -460,7 +251,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.455Z",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -471,7 +262,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.455Z",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -482,29 +273,293 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:12.454Z",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
       "tags": "[\"ithome\"]"
     },
     {
-      "id": "9c9d360c0dae",
-      "title": "“生1个奖励1万 生10个奖励10万”",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%9F1%E4%B8%AA%E5%A5%96%E5%8A%B11%E4%B8%87+%E7%94%9F10%E4%B8%AA%E5%A5%96%E5%8A%B110%E4%B8%87%E2%80%9D",
+      "id": "75fbf53826ec",
+      "title": "Valve 旗下《求生之路 2》游戏源代码泄露，包含最早期 Terror Strike 原型项目文件",
+      "url": "https://www.ithome.com/1/037/560.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "703478c5857a",
+      "title": "消息称三星 Galaxy S27 Ultra 手机屏幕峰值亮度将达 3000 尼特",
+      "url": "https://www.ithome.com/1/037/561.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "1a2ab68491fe",
+      "title": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学",
+      "url": "https://www.ithome.com/1/037/562.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "b7e110b5b06c",
+      "title": "消息称 OpenAI 年化营收约 500 亿美元，增长未达预期",
+      "url": "https://www.ithome.com/1/037/563.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "a38c3001f2d0",
+      "title": "国产大众汽车首次出口至北美市场，凌渡 GTS 车型正式登陆墨西哥",
+      "url": "https://www.ithome.com/1/037/564.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "17c15bf479a2",
+      "title": "安伯尼克展示品牌旗下首款竖屏骁龙掌机 RG 47G1，搭载骁龙 G1 Gen 2 芯片",
+      "url": "https://www.ithome.com/1/037/565.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "1571a1d5f2e2",
+      "title": "国产 9000 公斤级涡扇发动机首次亮相中国航展，具备完全自主知识产权",
+      "url": "https://www.ithome.com/1/037/566.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.287Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "25d0ce9ae3cb",
+      "title": "马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用",
+      "url": "https://www.ithome.com/1/037/567.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.286Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "4fc769a90cba",
+      "title": "育碧确认《雷曼：起源》增强版不单独发售，玩家若想游玩则必须购买《雷曼：传奇再叙》游戏",
+      "url": "https://www.ithome.com/1/037/568.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.286Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "b869873e4f02",
+      "title": "美国监管机构驳回召回 220 万辆特斯拉请愿：无证据显示车辆存在非预期加速问题，事故多为驾驶员操作失误",
+      "url": "https://www.ithome.com/1/037/569.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.286Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "1f3d3eb10c2e",
+      "title": "中国首个，哈尔滨工程大学深海机器人研究院成立",
+      "url": "https://www.ithome.com/1/037/570.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.286Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "401a02a2abdf",
+      "title": "特斯拉 Robovan 造型移动餐车将入驻部分超级充电站，充电时可吃千兆汉堡",
+      "url": "https://www.ithome.com/1/037/571.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.286Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "d59b6dececa1",
+      "title": "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...",
+      "url": "https://www.ithome.com/1/037/572.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.286Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "57398d462b18",
+      "title": "网友称自己华硕游戏本送修百思买后 4TB SSD 被调包为 1TB，已向警方报案维权",
+      "url": "https://www.ithome.com/1/037/573.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.286Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "ac8dd5283526",
+      "title": "特斯拉美国调价：Model Y L 贵了 2000 美元，Cybertruck 订购定金涨至四倍",
+      "url": "https://www.ithome.com/1/037/574.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.285Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "1b60faf3cecc",
+      "title": "OneRugged 发布 EM-IS19N 三防 Windows 平板：搭英特尔 N150 处理器，支持 5G 网络",
+      "url": "https://www.ithome.com/1/037/575.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.285Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "0acda1c5be85",
+      "title": "我国轻型双模态战斗机 LDMF 模型中国航展首秀：有人、无人双构型，为枭龙的下一代多用途版本",
+      "url": "https://www.ithome.com/1/037/576.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.285Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "62614b88153e",
+      "title": "Hello Games 确认游戏新作《无火之光》仍在积极开发，暂无实机演示与发售日期",
+      "url": "https://www.ithome.com/1/037/577.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.285Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "c0a4fda547d5",
+      "title": "Viwoods 推出 AiPaper 系列墨水屏阅读器：搭 Carta 1300 面板，可选 8.2/10.65 英寸版本",
+      "url": "https://www.ithome.com/1/037/579.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.285Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "e7661ac2aa93",
+      "title": "马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理",
+      "url": "https://www.ithome.com/1/037/580.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.285Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "67cf8aa23d3f",
+      "title": "消息称拳头游戏正开发全新 3V3 街机风格足球游戏“Project G/FLX”，采用快节奏对战机制",
+      "url": "https://www.ithome.com/1/037/581.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.284Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "68bffbcbc592",
+      "title": "全国首款“机器虎”亮相中国航展，扛着两个火箭筒压迫感十足",
+      "url": "https://www.ithome.com/1/037/582.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.284Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "c9ff7152eba4",
+      "title": "《GTA 6》泄露视频展示雪景效果，消息称将在线上模式于每年圣诞启用",
+      "url": "https://www.ithome.com/1/037/583.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.284Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "fb2547939dbd",
+      "title": "雷鸟“32U8B”31.5 英寸显示器首销：4K 160Hz / FHD 320Hz 双模，3329 元",
+      "url": "https://www.ithome.com/1/037/584.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T00:37:25.283Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "2c4488ec4c37",
+      "title": "1年吃掉1套房的药现在每月只要100多",
+      "url": "https://www.baidu.com/s?wd=1%E5%B9%B4%E5%90%83%E6%8E%891%E5%A5%97%E6%88%BF%E7%9A%84%E8%8D%AF%E7%8E%B0%E5%9C%A8%E6%AF%8F%E6%9C%88%E5%8F%AA%E8%A6%81100%E5%A4%9A",
       "source": "baidu",
       "category": "general",
-      "summary": "近日，许昌一金店老板宣布奖励怀孕女员工，生1个奖1万，生10个奖10万。此前，该店去年有2名女员工怀孕，因担心影响工作一开始未告知老板。老板表示女员工不易，希望能让其无后顾之忧，并称自己作为潮汕人喜欢多子多福。",
+      "summary": "近日，《我不是药神》原型陆勇称，曾经“一年吃掉一套房”的救命药，现在每月药费只要100多元。据悉，他服用24年的靶向药已纳入医保，计划明年1月检查达标后彻底停药。",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "b69fe830dcf7",
-      "title": "最帅保洁大叔入职4A级景区",
-      "url": "https://www.baidu.com/s?wd=%E6%9C%80%E5%B8%85%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%A5%E8%81%8C4A%E7%BA%A7%E6%99%AF%E5%8C%BA",
+      "id": "c535ae969680",
+      "title": "白岩松谈“静音车厢打牌近一小时”",
+      "url": "https://www.baidu.com/s?wd=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E2%80%9C%E9%9D%99%E9%9F%B3%E8%BD%A6%E5%8E%A2%E6%89%93%E7%89%8C%E8%BF%91%E4%B8%80%E5%B0%8F%E6%97%B6%E2%80%9D",
       "source": "baidu",
       "category": "general",
-      "summary": "12月5日下午，沈阳“最帅保洁大叔”陈景福通过个人账号宣布，辞去保洁工作后，自己已经入职4A级景区“小市一庄”。此前，陈景福透露离职是因为自己近期总耽误上班，感觉过意不去。",
+      "summary": "近日，从南昌西开出的一趟列车静音车厢内，几名男子打牌近一小时，乘务员未及时制止，直到乘客反映才被叫停。事后12306客服对静音车厢能否喧哗给出不同回复。白岩松对此提出质疑，呼吁静音车厢的规则与边界应更清晰界定。",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -513,86 +568,86 @@
       "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B",
       "source": "baidu",
       "category": "general",
-      "summary": "记者12月5日从国铁集团获悉，经过70项整车型式试验和60万公里运用考核，世界最快高铁列车CR450动车组近日完成设计定型，标志着CR450科技创新工程取得决定性进展，我国在世界上率先构建起时速400公里高速列车技术体系。",
+      "summary": "记者从中国国家铁路集团有限公司获悉，近日，CR450动车组经全面评审，圆满完成设计定型。下一步，拿到型号合格证和制造许可证后，CR450动车组将进入批量化生产。",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "31cc694abc49",
-      "title": "有参照物才知道万吨级导弹驱逐舰多大",
-      "url": "https://www.baidu.com/s?wd=%E6%9C%89%E5%8F%82%E7%85%A7%E7%89%A9%E6%89%8D%E7%9F%A5%E9%81%93%E4%B8%87%E5%90%A8%E7%BA%A7%E5%AF%BC%E5%BC%B9%E9%A9%B1%E9%80%90%E8%88%B0%E5%A4%9A%E5%A4%A7",
+      "id": "bb09034d05d1",
+      "title": "“橘子”写成“桔子”算不算错",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%A9%98%E5%AD%90%E2%80%9D%E5%86%99%E6%88%90%E2%80%9C%E6%A1%94%E5%AD%90%E2%80%9D%E7%AE%97%E4%B8%8D%E7%AE%97%E9%94%99",
       "source": "baidu",
       "category": "general",
-      "summary": "12月5日，海军三艘主战舰艇（含055型导弹驱逐舰等）携多型装备集中抵达广东珠海，即将参加珠海航展。其中，055万吨大驱作为我国自主研制的新型万吨级驱逐舰，将首次面向公众开放。记者现场实拍画面来了：有了参照物，才知道万吨级导弹驱逐舰多大！",
+      "summary": "近日，《语言文字报》原主编杜永道解答读者疑问指出：橘（jú）与桔（jié）本义不同，桔并非橘的简化字，而是民间流行俗字。日常书写多受“桔”字笔画少影响，但正式文件宜用规范写法“橘子”。",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "a5f6d8725da1",
-      "title": "田曦薇获尖叫女演员奖",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B0%E6%9B%A6%E8%96%87%E8%8E%B7%E5%B0%96%E5%8F%AB%E5%A5%B3%E6%BC%94%E5%91%98%E5%A5%96",
+      "id": "edf4a5c4a083",
+      "title": "隧道火灾遇难者全部为鲁BC3986乘客",
+      "url": "https://www.baidu.com/s?wd=%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E9%81%87%E9%9A%BE%E8%80%85%E5%85%A8%E9%83%A8%E4%B8%BA%E9%B2%81BC3986%E4%B9%98%E5%AE%A2",
       "source": "baidu",
       "category": "general",
-      "summary": "12月5日，田曦薇在尖叫之夜荣获“尖叫女演员”荣誉。她在发表获奖感言时表示，今年有三部作品与大家见面，奖项是对去年的总结；未来还有高山要攀，她将继续努力做一位好演员。",
+      "summary": "12月5日，沈海高速福鼎段吉坑隧道火灾事故致26人死亡，遇难者全部为鲁BC3986客车乘客。5日晚涉事客车与货车被拖离现场，客车及货车驾驶员等5人已被控制。",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "c7fbebfdf8a1",
-      "title": "陆毅女儿出道首秀",
-      "url": "https://www.baidu.com/s?wd=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80",
+      "id": "6979c86520c6",
+      "title": "一级演员汪洌被查",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BA%A7%E6%BC%94%E5%91%98%E6%B1%AA%E6%B4%8C%E8%A2%AB%E6%9F%A5",
       "source": "baidu",
       "category": "general",
-      "summary": "近日，陆毅女儿陆雨萱迎来出道首秀，在星光启程上演奏小提琴，被网友直呼长相有点像张家齐。据悉，陆雨萱已签约单依纯所在的音乐公司成为歌手，此前曾有网友担心娱乐圈成世袭制。",
+      "summary": "据“廉洁珠海”12月5日消息，广东省舞蹈家协会主席汪洌涉嫌严重违纪违法，目前正接受广东省纪委监委驻省委宣传部纪检监察组纪律审查和珠海市香洲区监委监察调查。",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "ad5e9869465a",
-      "title": "遭围殴身亡华人厨师每天工作超11小时",
-      "url": "https://www.baidu.com/s?wd=%E9%81%AD%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%AF%8F%E5%A4%A9%E5%B7%A5%E4%BD%9C%E8%B6%8511%E5%B0%8F%E6%97%B6",
+      "id": "2607308f8852",
+      "title": "坏回暖 反季开花",
+      "url": "https://www.baidu.com/s?wd=%E5%9D%8F%E5%9B%9E%E6%9A%96+%E5%8F%8D%E5%AD%A3%E5%BC%80%E8%8A%B1",
       "source": "baidu",
       "category": "general",
-      "summary": "12月5日消息，在美国纽约遭3名未成年人围殴的华人厨师梁杰财已不治身亡。此前11月25日晚，他下班途中遭两名少年挑衅，在地铁月台被殴打致头部重创，经手术未能恢复意识。据其亲友说，他每天要干11个多小时，平时省吃俭用，挣的钱主要寄回国内。",
+      "summary": "近期，全国多地气温大回暖，福建福州、上海等地部分春花及果树受“先冷后暖”气温波动影响反季开花。植物专家解读，反季开花会提前透支养分，导致第二年花量变少，并降低果树坐果率影响产量。此外，坏回暖还会推迟冬花花芽低温积累，打乱花期节奏影响授粉。",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "a1b423e742ba",
-      "title": "小区禁止外卖上楼 机器人送1次0.99元",
-      "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%8C%BA%E7%A6%81%E6%AD%A2%E5%A4%96%E5%8D%96%E4%B8%8A%E6%A5%BC+%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%811%E6%AC%A10.99%E5%85%83",
+      "id": "de6f9b0602fd",
+      "title": "吴宜泽首登斯诺克世界第一",
+      "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%A6%96%E7%99%BB%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80",
       "source": "baidu",
       "category": "general",
-      "summary": "近日，四川日报报道称成都一小区禁止外卖员上楼，住户需扫码支付0.99元使用机器人代送。居民彭先生投诉此举不仅增加费用，高峰期还得多等十几分钟。物业回应称出于安全考虑，住户也可下楼自取。",
+      "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "38b60dad315e",
-      "title": "国务院安委会对福建隧道火灾挂牌督办",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E5%AF%B9%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E",
+      "id": "6f65fe98a6ed",
+      "title": "“魔力擦”还能用来洗碗吗",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%AD%94%E5%8A%9B%E6%93%A6%E2%80%9D%E8%BF%98%E8%83%BD%E7%94%A8%E6%9D%A5%E6%B4%97%E7%A2%97%E5%90%97",
       "source": "baidu",
       "category": "general",
-      "summary": "12月5日上午，国务院安委会办公室召开全国安全防范工作视频会议。会议通报了福建宁德福鼎段吉坑隧道车辆着火事故，要求全力救治伤员，做好善后处置工作，尽快查明事故原因，严肃追究事故责任。国务院安委会决定对该起事故查处挂牌督办。",
+      "summary": "近日，纳米海绵（“魔力擦”）“每磨损1克释放650万个微塑料”的说法引发热议。对此，专家澄清，650万为实验条件下海绵崩解的数值，日常释放颗粒多在20微米以上、易被水冲走，无需恐慌。",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "6d5ecda1e226",
-      "title": "父母给精神发育迟滞女儿留千万遗产",
-      "url": "https://www.baidu.com/s?wd=%E7%88%B6%E6%AF%8D%E7%BB%99%E7%B2%BE%E7%A5%9E%E5%8F%91%E8%82%B2%E8%BF%9F%E6%BB%9E%E5%A5%B3%E5%84%BF%E7%95%99%E5%8D%83%E4%B8%87%E9%81%97%E4%BA%A7",
+      "id": "d45c2fe14e40",
+      "title": "“南天门计划”新机型可原地垂直起飞",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E2%80%9D%E6%96%B0%E6%9C%BA%E5%9E%8B%E5%8F%AF%E5%8E%9F%E5%9C%B0%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%A3%9E",
       "source": "baidu",
       "category": "general",
-      "summary": "11月20日，上海徐汇区多方召开协调会，规划‌53岁精神发育迟滞患者‌陈女士的晚年生活。其双亲离世留下‌千万遗产‌，因无近亲属，法院判决指定‌世交长辈‌担任监护人。",
+      "summary": "近日，在中国航展上，记者登上“南天门计划”寒光乙型概念战机模型进行体验后表示，模型内部虽较窄但设施一应俱全，腿可伸直，质感贴近真机。该模型可原地垂直起飞，不需要跑道。",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -603,64 +658,9 @@
       "category": "general",
       "summary": "12月3日晚，金普新区网传“欺凌老人”直播视频，经查系姜某、赵某合谋摆拍剧本博流量，12月4日二人被行政拘留15日。",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "5646fec4ab3e",
-      "title": "狂揽近800万元？赵露思卖耳机大赚",
-      "url": "https://www.baidu.com/s?wd=%E7%8B%82%E6%8F%BD%E8%BF%91800%E4%B8%87%E5%85%83%EF%BC%9F%E8%B5%B5%E9%9C%B2%E6%80%9D%E5%8D%96%E8%80%B3%E6%9C%BA%E5%A4%A7%E8%B5%9A",
-      "source": "baidu",
-      "category": "general",
-      "summary": "12月2日赵露思品牌RDD推出79.9元有线耳机盲盒，截至4日抖音销量达10万份，单渠道近800万元，最晚发货已排到2027年1月。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "44bb956e2e81",
-      "title": "爱奇艺年度剧王《逐玉》",
-      "url": "https://www.baidu.com/s?wd=%E7%88%B1%E5%A5%87%E8%89%BA%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B%E3%80%8A%E9%80%90%E7%8E%89%E3%80%8B",
-      "source": "baidu",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "389803b39b1b",
-      "title": "高市早苗长文回应高额化妆费",
-      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E9%95%BF%E6%96%87%E5%9B%9E%E5%BA%94%E9%AB%98%E9%A2%9D%E5%8C%96%E5%A6%86%E8%B4%B9",
-      "source": "baidu",
-      "category": "general",
-      "summary": "12月5日，高市早苗回应政治资金支付化妆费等约1290万日元争议，称系去年竞选自民党总裁期间产生，日常及公务化妆服装均自费。但日本网民并不买账，质疑其花费必要性。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "a64978aa2295",
-      "title": "张凌赫获尖叫男演员奖",
-      "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%8E%B7%E5%B0%96%E5%8F%AB%E7%94%B7%E6%BC%94%E5%91%98%E5%A5%96",
-      "source": "baidu",
-      "category": "general",
-      "summary": "12月5日，张凌赫在“尖叫之夜”活动中荣获尖叫男演员荣誉。他在发表获奖感言时感谢了现场及屏幕前的观众，最后，他借用角色“何苏叶”的台词“爱你们是我做过最好的事”向粉丝表白。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "58fd025872a2",
-      "title": "马斯克回应“冯骥之问”",
-      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%9B%9E%E5%BA%94%E2%80%9C%E5%86%AF%E9%AA%A5%E4%B9%8B%E9%97%AE%E2%80%9D",
-      "source": "baidu",
-      "category": "general",
-      "summary": "北京时间周五清晨，特斯拉在美国得克萨斯州奥斯汀举行2026年度股东大会。马斯克在会上给出Optimus、Cybercab等产品最新时间表，预计Optimus明年第四季度量产。针对“冯骥之问”，马斯克描绘了“全民高收入”的未来。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-05T18:43:13.431Z",
+      "publishedAt": "2026-12-06T00:37:26.059Z",
       "tags": "[\"baidu\"]"
     }
   ],
-  "generatedAt": "2026-12-05T18:43:14.320Z"
+  "generatedAt": "2026-12-06T00:37:28.314Z"
 }

@@ -8,10 +8,10 @@
     "sourceId": "https://www.ithome.com/1/037/543.htm",
     "category": "general",
     "summary": "",
-    "content": "",
+    "content": "IT之家 12 月 5 日消息，Take-Two 进一步扩大了针对《GTA 6》非官方 PC 移植项目的版权投诉行动。\n\n根据 GitHub 公开的 DMCA（数字千年版权法）投诉记录，自 2026 年 11 月 24 日以来，Take-Two 已分三轮提交 22 份版权投诉，涉及约 1.39 万个 GitHub 仓库及其分支，受影响项目已不再局限于《GTA 6》PC 移植，还包括通用 Xbox 游戏兼容层。\n\n其中，第一轮投诉发生于 11 月 24 日，Take-Two 要求 GitHub 屏蔽非官方移植项目 Leonida，涉及约 3007 个仓库。\n\n12 月 1 日，Take-Two 又提交 11 份投诉，主要针对 VIctory、VIctory-NVIDIA 等项目，涉及约 7857 个仓库。12 月 3 日，Take-Two 再提交 10 份投诉，新增约 3028 个仓库。\n\n其中，12 月 3 日的最新一轮投诉将 Xbox Compatibility Layer（XCL）也列为目标。该项目是一款开源 Xbox 兼容层，原本旨在让 Xbox Series X|S 游戏能够在 Windows 系统上运行。它通过模拟主机系统库，并将针对 Xbox RDNA 2 GPU 编写的着色器转换为可在 PC DirectX 环境中执行的形式。开发者此前还使用 XCL 测试过《我的世界》。\n\nXCL 开发者在项目文档中表示，该软件没有包含 Xbox 软件开发工具包（SDK）中的专有代码、加密密钥或游戏文件。IT之家注意到，Take-Two 在提交给 GitHub 的 DMCA 投诉中指出，XCL 的第三方依赖列表引用了此前已经被下架的 VIctory 项目，并认为该兼容层也为《GTA 6》相关侵权活动提供了便利。仅 XCL 及其分支仓库就涉及约 1200 个项目。\n\nGitHub 在公开的 XCL 下架通知中明确表示，Take-Two 提供的材料不足以证明该项目构成美国版权法所规定的有效规避技术保护措施行为。不过，GitHub 认为投诉中还包含其他有效的版权主张，因此仍然执行了仓库下架处理。\n\n除 XCL 外，最新一轮投诉还涉及《GTA 6》非官方移植项目及其衍生工具。其中包括 Xbox2Windows、VIctory-macOS 等项目。Take-Two 甚至专门针对一款复刻《GTA 6》内置街机小游戏 Street Trash 3 Dezombifier 的项目提交了投诉，该项目及其唯一一个分支仓库也被纳入下架范围。\n\nTake-Two 在投诉文件中称，未经授权的第三方于 2026 年 11 月 20 日前后获取并传播了《GTA 6》的 Xbox 和 PS5 版本游戏文件，并利用 GitHub 发布相关成果，将主机版游戏代码反编译、转换并重新编译为非官方 PC 版本。\n\n对于开发者提出的用户自行提供游戏文件（Bring Your Own Files）方案，Take-Two 认为这是有意误导，理由是相关项目的开发时间和用途均与此前泄露的游戏文件存在联系。\n\n根据 GitHub 公布的投诉记录及德国科技媒体 ComputerBase 的统计，三轮行动涉及的仓库数量合计约为 13892 个。不过，这一数字并非精确统计，因为 GitHub 对部分大型分支网络仅提供四舍五入后的数量，而且不同轮次投诉涉及的仓库可能存在重叠。\n\n《Take-Two 持续打击〈GTA 6〉VIctory 第三方 PC 移植项目，约 3400 个 GitHub 仓库被禁》\n\n《Take-Two 出手：GitHub 近 7800 个〈GTA 6〉PC 移植项目代码仓库被下架》\n\n《Take-Two 证实发起 DMCA 投诉，下架〈GTA 6〉民间 PC 移植项目及 3007 个代码仓库》",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-05T18:43:12.459Z",
+    "publishedAt": "2026-12-06T00:37:25.288Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }

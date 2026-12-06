@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "75fbf53826ec",
+    "title": "Valve 旗下《求生之路 2》游戏源代码泄露，包含最早期 Terror Strike 原型项目文件",
+    "url": "https://www.ithome.com/1/037/560.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/037/560.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 6 日消息，距离《传送门 2》（Portal 2）源代码泄露事件还不到一周，Valve 旗下另一款游戏《求生之路 2》（Left 4 Dead 2）也遭遇类似情况。据 Valve 数据挖掘者 Gabe Follower 透露，《求生之路 2》的源代码目前已现身地下论坛，其中还包含最早期的 Terror Strike 原型项目文件。\n\n与此前《传送门 2》的源代码泄露事件类似，此次《求生之路 2》的泄露文件中也出现了其他 Valve 游戏项目的相关目录，包括《反恐精英（Counter-Strike）》、《军团要塞 2（Team Fortress 2）》以及被砍的《半条命 2：第三章（Half-Life 2: Episode Three）》等。\n\n此次泄露内容还包括《求生之路》最早原型 Terror Strike 的部分文件。该原型最初以《反恐精英》模组的形式制作，后来逐渐演变为初代《求生之路》。\n\n此次源代码泄露可能为开发者研究《求生之路 2》的游戏引擎限制提供便利，也有助于探索画面升级、非官方平台移植以及更大规模玩法修改等方向。不过，这些文件毕竟属于未经授权泄露的内容，开发者若想基于相关代码开发和发布作品，仍需要获得 Valve 的许可。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-06T00:37:25.287Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
