@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "45fe0c94fa92",
+    "title": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA",
+    "url": "https://www.ithome.com/1/037/750.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/037/750.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 6 日消息，据《科创板日报》报道，MiniMax 伙伴日今天在沪举行，MiniMax 创始人闫俊杰表示，新发布的 M4 大模型应该是现在国内最好的模型。但公司内部的评分只做到了 50 分，还有提升空间。\n\n闫俊杰认为，MiniMax 过去一年投入了大量精力，构建 AI 原生基建，包括集群、沙盒系统、存储系统等，以支撑大模型研发和业务应用，在国内有限的算力条件下，训练最大量级的模型。\n\n他还透露，目前国内非常缺乏 HBM（IT之家注：高带宽内存），希望系统设计尽可能少依赖 HBM，为此 MiniMax 发明了稀疏注意力机制 MSA，并把 KV（键值缓存）的计算放到了 SSD 里。此外，MiniMax 很早就跑通了异构算力，不同的专家模型可以跑在不同的算力上，在强化学习方面几乎不会受到算力的困扰。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-06T17:24:51.775Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

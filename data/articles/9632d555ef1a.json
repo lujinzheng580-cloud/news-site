@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "9632d555ef1a",
+    "title": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍",
+    "url": "https://www.ithome.com/1/037/720.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/037/720.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 6 日消息，马斯克在 X 上发文称，SpaceX 的 Colossus 2 数据中心 IT 电力容量将在约 30 天内增至目前的两倍。\n\n根据其转发的消息，Colossus 2 目前是全球最大的 AI 数据中心，IT 电力容量达 1246 兆瓦，超过亚马逊位于新卡莱尔园区的 1037 兆瓦和 OpenAI 位于阿比林的“星际之门”数据中心的 824 兆瓦。\n\n据此推算，Colossus 2 的 IT 电力容量届时将达到约 2.5 吉瓦（GW）。\n\n美国田纳西河谷管理局（TVA）此前宣布，SpaceX 旗下 Colossus 2 数据中心已正式接入其电力网络。马斯克在 11 月 30 日表示，此次并网将为数据中心额外提供近 1 吉瓦电力。\n\nIT之家注意到，马斯克上月曾表示，目前 SpaceX 每个月大约新增 0.5GW AI 算力。这大致相当于部署 22 万颗 GB300 芯片，以及与之配套的 CPU、网络设备、冷却系统等一整套基础设施。\n\n马斯克认为 SpaceX 真正的扩张瓶颈在发电端，公司明年将进一步提速：到明年年底，每月新增 AI 算力超 1GW。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-06T17:24:51.776Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
