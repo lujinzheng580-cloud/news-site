@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "9fc32cf67fdf",
+    "title": "Kimi Code 桌面端官宣支持 Remote SSH，像操作本地电脑一样操作服务器",
+    "url": "https://www.ithome.com/1/038/244.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/038/244.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 7 日消息，Kimi 官方今日宣布，Kimi Code 桌面端现已支持 Remote SSH。\n\n通过 Kimi Code 桌面端，用户可以像操作本地项目一样操作远程项目。代码和 Agent 仍在远程开发机上运行，而下达任务、管理会话、编辑文件、查看代码变更等操作，都可以在 Kimi Code 桌面端完成。\n\n官方表示，这次更新优化了远程主机的配置流程：支持自动识别本机已配置的 SSH 主机、一键导入已有的模型配置，减少重复操作。\n\n首先需要在远程开发机上安装 Kimi Code CLI，相当于给 Kimi Agent 在这台机器上安个家。这样，Kimi Code 就可以直接在远程机器上读写文件、运行命令和执行任务。推荐使用官方脚本进行安装。\n\n找到 SSH 设置页面：点击「新建项目」，在项目所在主机的下拉菜单中选择「管理 SSH 主机」，进入 SSH 设置页面。也可以直接通过「设置 → SSH」进入该页面。\n\n添加 SSH 主机：如果你已经在本机配置过 SSH 主机，Kimi Code 可以通过 ~/.ssh/ config 自动识别，无需重复填写 IP 地址、端口和用户名。如果还没有配置，也可以选择「手动添加」。\n\n连接远程开发机后，还需要为远程机器上的 Kimi Code CLI 配置 AI 模型。这一步可以直接在本地的 Kimi Code 桌面端完成，无需登录远程机器进行操作。\n\n你可以直接在 Kimi Code 桌面端中登录 Kimi 账号；如果已经在本机配置过自定义模型供应商，也可以将已有的模型配置和 API Key 一键导入远程开发机，无需逐台重新设置。\n\n配置完成后，在「新建项目」中选择已添加的远程主机，再选择需要使用的项目目录。\n\n你可以像浏览本地文件夹一样浏览远程目录，也可以直接输入路径或新建文件夹。和本地项目一样，远程项目也支持同时选择多个目录，方便你在同一个项目中处理不同目录下的代码和文件。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-07T16:24:12.087Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
