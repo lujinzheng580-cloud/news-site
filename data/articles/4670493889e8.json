@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "4670493889e8",
+    "title": "进一步打通苹果生态：华为鸿蒙 7 系统“130”版本再曝新特性，文件管理新增 iCloud 访问入口",
+    "url": "https://www.ithome.com/1/037/881.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/037/881.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 7 日消息，华为鸿蒙 HarmonyOS 7.0.0.130 版本已开启陆续推送，首批适配机型覆盖 Mate 80 系列、Pura X Max、MatePad Mini 等。\n\nIT之家在实测过程中发现，新版本进一步打通苹果生态，悄悄在文件管理 App 中新增了 iCloud 访问入口（入口默认关闭，需要在文件管理 App 的“浏览”板块自行编辑打开）。\n\n开启功能入口后，文件管理 App 会显示 iCloud，点击后会跳转至浏览器访问苹果 iCloud，首次使用会要求登录苹果 Apple ID。\n\n作为参考，去年 10 月，华为宣布鸿蒙 HarmonyOS 6 系统支持与苹果 iOS 等系统的互传体验。随后，在 11 月 20 日，鸿蒙星河互联 App 首登 App Store，支持文件互传等功能。今年 10 月，华为鸿蒙星河互联 App 升级 2.0.0 版本，适配液态玻璃、并新增双机互联功能。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-07T04:41:08.103Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "91db47546f0e",
+    "title": "阿里云：AgentLoop 记忆库、经验库及优化任务功能今起收费，按 AI Credits 实际消耗量计费",
+    "url": "https://www.ithome.com/1/037/873.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/037/873.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 7 日消息，综合阿里云公告，阿里云 AgentLoop 今起对记忆库、经验库及优化任务三项功能正式开启收费。\n\n记忆库：使用模型从对话等数据中提取可跨会话使用的长期记忆。\n\n经验库：使用模型分析 Agent 的执行轨迹，提炼可在后续任务中复用的经验。\n\n优化任务：使用模型对提示词（Prompt）、技能（Skill）等 Agent 资产进行调优。\n\n自今日起，用户使用上述功能产生的模型资源消耗，将按 AI Credits 实际消耗量计费。阿里云建议用户根据业务需要做好费用预算。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-07T04:41:08.105Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
