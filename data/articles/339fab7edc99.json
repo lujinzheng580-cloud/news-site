@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "339fab7edc99",
+    "title": "原生 Wayland 文件管理器 Luciole 1.0 发布：C++23 编写，主打流畅体验",
+    "url": "https://www.ithome.com/1/038/410.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/038/410.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 8 日消息，Noctalia 团队昨日（12 月 7 日）发布 Luciole 1.0，这是面向 Linux 的原生 Wayland 文件管理器，不依赖 GTK 或 Qt 图形工具包，采用 C++23 编写，基于 MIT 许可证开源。\n\nLuciole 1.0 是该项目的首个稳定版本，通过直接 Wayland 通信和 OpenGL ES 实现 GPU 加速渲染，并可在任意 Wayland 合成器中运行。\n\n在体验方面，Luciole 重点提升大规模文件浏览的响应速度，为避免界面卡顿，异步处理目录列表、缩略图生成和文件操作等，且在沙盒化的辅助进程中解码图像。\n\n为了降低内存占用，多个窗口可共享同一应用进程，且缩略图也会复用标准 FreeDesktop 缓存，减少重复生成。\n\n界面方面，Luciole 提供网格、列表和 Miller 列布局，支持标签页浏览、分屏视图、缩放调节，以及按类型或修改日期分组文件。用户可直接预览图像、视频、文本文件和 PDF，并使用自定义缩略图生成器。\n\n文件管理功能包括批量重命名、目录合并、冲突处理、符号链接，以及多数操作的撤销与重做。软件还支持浏览、创建和解压归档文件，包括受密码保护的归档；回收站功能则需要 GVfs 支持。\n\nLuciole 可访问 LUKS 加密磁盘，并支持 SFTP、SMB 和 WebDAV 远程位置。通过与 xdg-desktop-portal 集成，它还能作为系统文件选择器，供其他应用调用其打开和保存对话框。\n\n用户可通过内置设置界面或位于 ~/.config/luciole/config.toml 的 TOML 配置文件自定义界面、图标主题、颜色和脚本，相关修改无需重启即可生效。Luciole 1.0 已提供 Arch Linux、Fedora、Debian、Ubuntu、Nix 安装包，也可从源代码构建。\n\n点击这里前往 GitHub 页面访问 Luciole 1.0 项目\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-08T05:21:11.648Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

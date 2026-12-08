@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "4fea12c5e533",
+    "title": "AMD 收购机器人仿真技术企业 Robotec.ai",
+    "url": "https://www.ithome.com/1/038/386.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/038/386.htm",
+    "category": "business",
+    "summary": "",
+    "content": "IT之家 12 月 8 日消息，AMD 当地时间 7 日宣布收购总部位于波兰华沙的 Robotec.ai。这家企业在机器人和自动驾驶车辆仿真领域拥有深厚的专业知识，拥有端到端的仿真工具堆栈。\n\n随着人工智能逐渐应用于物理世界，开发可靠的机器人和自主系统需要在复杂多变的环境中进行广泛的测试。仿真技术使开发人员能够在部署前评估运行条件、识别潜在故障、改进系统。\n\nAMD 表示此举将扩展其物理 AI 能力，并加速在 AMD 硬件上开发和部署机器人和自主系统。通过吸收 Robotec.ai 的仿真专业知识，AMD 可以简化仿真工作流程，降低集成复杂性，并帮助客户更快地将机器人和自主系统推向市场。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-08T05:21:11.650Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
