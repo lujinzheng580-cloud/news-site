@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "af91d3aa7066",
+    "title": "时创意推出企业级 DDR5 RDIMM 内存模组：单条 32~128GB，至高 6400MT/s",
+    "url": "https://www.ithome.com/1/038/926.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/038/926.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 8 日消息，存储器模组企业时创意 (SCY) 今日宣布推出企业级 DDR5 RDIMM 内存模组。\n\n该企业的 DDR5 RDIMM 产品提供 32GB / 64GB / 96GB / 128GB 一系列单条容量选择，传输速率至高可达 6400MT/s，支持 0~+85℃ 工作温度范围。\n\n其设计遵循 JEDEC 规范，板载独立 ECC DRAM Die，配备寄存时钟驱动器 (RCD)、电源管理集成电路 (PMIC) 等芯片，通过系列测试，可 7×24 全天候稳定运行。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-08T17:03:47.589Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
