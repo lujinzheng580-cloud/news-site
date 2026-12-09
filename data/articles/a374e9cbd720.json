@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "a374e9cbd720",
+    "title": "HWiNFO v8.61 新增英伟达 RTX 60 系列核心架构 Rubin 早期支持",
+    "url": "https://www.ithome.com/1/039/497.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/039/497.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 9 日消息，Wccftech 今日发现，硬件监测软件 HWiNFO 最新发布的 v8.61 Build 6135 预览版更新内容涉及 NVIDIA Rubin 架构的早期支持。\n\n这表明开发团队已经开始为相关新一代 GPU 平台进行适配，引发外界对 GeForce RTX 60 系列显卡的关注。\n\n作为 RTX 60 系列的基础架构，Rubin 已率先面向 AI 和数据中心市场公布。爆料者 Kopite7kimi 此前透露，基于 Rubin 架构的 RTX 60 系列可能要到 2028 年才会推出。英伟达当时回应称，不会评论传闻或尚未发布的产品。\n\n英伟达目前仍以 RTX 50 系列作为消费级显卡产品线。至于 AMD，相关行业消息则将其下一代 RDNA 5 架构独立显卡的发布时间指向 2028 年，但具体产品规划同样尚未正式公布。\n\n《HWiNFO 即将新增对 AMD 下一代芯片组的初步支持》\n\n《英伟达下一代 GeForce RTX 60“Rubin”显卡初现曙光，涉及 GR202~206 芯片》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-09T15:33:59.988Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

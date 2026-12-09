@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "d27a202341d3",
+    "title": "微软应用商店短暂上架昼夜双版本壁纸，或为 Win11 随时段自动切换主题铺路",
+    "url": "https://www.ithome.com/1/039/540.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/039/540.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 9 日消息，据 X 用户 WalkingCat 发现，微软商店近日出现了一批双版本壁纸主题，同一个场景各带日间与夜间两张图，随后不久被下架。外媒 Windows Central 认为这意味着 Windows 11 即将上线按当地时区自动切换主题的功能，但截止到本文发布，微软官方还没有确认。\n\n微软这次在商店内推出了三套主题，分别是 GlassyScapes、Desert Wave 以及 Bluterra。目前这三套主题均已被微软官方下架，但也有用户在下架前进行了体验。\n\n目前版本的 Windows 桌面会把明暗两张图左右各占一半铺开。据外媒 Windows Central 的推测，这也许是因为系统认不出这是同一套壁纸的两个时段版本，只能按普通图片处理。只有等系统层面的支持落地，才能实现随时段自动切换的功能，壁纸和系统深浅色届时可以一起切换，白天一套夜里一套，无须用户手动点击。\n\n尽管相关代码曾一度出现在 Experimental 频道内，但 Windows 11 至今没有原生的定时切换深浅色功能。用户要么手动改，要么需要额外装工具。\n\n2025 年 9 月，IT之家报道过微软 PowerToys 推出自动切换深浅色模式的功能，但 PowerToys 插件并不支持随时段变化主题的功能。\n\nIT之家在今年 2 月报道微软发布「沉浸色调」壁纸集时也提到过这一点，当时给出的办法是用 Auto Dark Mode 或 WinDynamicDesktop 这类第三方软件顶上。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-09T15:33:59.979Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
