@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "72575f6e286b",
+    "title": "Anthropic 联手 OpenAI 编写 WAG 标准，为 AI 智能体配“专属工作证”",
+    "url": "https://www.ithome.com/1/039/665.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/039/665.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 10 日消息，Anthropic 昨日（12 月 9 日）发布博文，宣布联合 OpenAI、Okta 等共同制定“工作负载授权授予”（WAG）标准。\n\n这是一项基于 OAuth 的开放标准，相当于给每个 AI 智能体颁发短期的“专属工作证”，让其在访问各类工具和系统时，实现身份可追溯、权限可控。\n\nIT之家注：WAG 全称为 Workload Authorization Grant，由 Anthropic、Okta、OpenAI、Ping、Defakto 等公司的工程师共同起草，已提交互联网工程任务组（IETF），目前进入草案（draft-carleton-workload-authz-grant）阶段。\n\nAnthropic 指出过去的授权机制默认每个请求背后都有真人操作。一旦智能体替团队或企业工作，往往只能共用同一个 API 密钥或服务账号。\n\n这带来三个问题：系统无法分辨是哪个智能体在调用，智能体常常获得超出实际需要的权限，而且要停用其中一个，就得把所有智能体的密钥一并更换。\n\nWAG 的思路，好比给每个智能体发一张“临时工牌”。智能体平台为每个智能体签发短期凭证，智能体把凭证提交给目标系统的授权服务器。\n\n服务器确认凭证来自可信平台后，才会发放访问 token。整个过程不使用共享密钥，权限严格限定在该智能体自身的范围内，撤销某一个智能体的权限，也不会影响其他部署。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-10T05:58:21.855Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
