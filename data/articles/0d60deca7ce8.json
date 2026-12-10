@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "0d60deca7ce8",
+    "title": "消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理",
+    "url": "https://www.ithome.com/1/040/134.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/040/134.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 10 日消息，据晚点 LatePost 今日报道，根据多个独立信源消息，月之暗面（Kimi）近期将发布首款 Flash 模型，目前已有体验版。这款 Flash 模型将能用国产芯片推理。\n\nFlash 模型通常是相比旗舰模型参数更小的模型，推理速度更快、成本更低。目前，除了 5520 亿总参数的 DeepSeek V4.1 Flash，其他主流 Flash 模型的参数规模多在 2000-4000 亿之间。\n\n一位了解研发情况的人士透露，实际上，Kimi K3、K3.1 Pro 在中端芯片上的运行效率也低，推理主要靠高端芯片。K3 发布三天后，Kimi 发布公告称用户请求量接近现有算力集群的承载上限，并一度暂停新用户付费订阅，将算力优先留给已有用户。\n\n报道称，今年 8 月，Kimi 内部就在讨论如何调整模型架构、降低成本。一位接近 Kimi 的人士说，Kimi 希望 Flash 和 DeepSeek 的同类模型一样快、一样便宜，同时尽可能保留 K3 的能力。\n\n在今年 11 月的第十七届财新峰会上，月之暗面金融行业与生态负责人徐天天表示，当前整个 AI 智能远远未达到上限。\n\nIT之家获悉，徐天天指出，AI 智能体独自能完成的任务时长还在增长，也正在加速。这意味着，AI 从最初的“打杂”工作，转变为切入更深的工作流程中。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-10T22:25:37.048Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
