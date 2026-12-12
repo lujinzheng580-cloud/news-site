@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "89aac6b2c3d2",
+    "title": "微软 Win11 获本月第二次带外更新：修复蓝牙免提通话故障，版本号升至 26x00.10253 等",
+    "url": "https://www.ithome.com/1/040/995.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/040/995.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 12 日消息，微软今日向 Windows 11 24H2、25H2 和 26H2 受支持版本用户推送了最新的非安全带外（OOB）更新 KB5143899，这是微软本月发布的第二个带外更新。\n\n安装该更新后，24H2、25H2 和 26H2 三个版本的系统版本号分别提升至 26100.10253、26200.10253 和 26300.10253。\n\n微软支持页面显示，此次更新修复了蓝牙呼叫相关的已知问题。安装 2026 年 12 月 Windows 安全更新 KB5135566 后，部分设备可能无法通过使用蓝牙 Hands-Free 配置文件 Hands-Free 角色（HFP-HF）的应用程序拨打或接听电话。\n\n受影响设备可能仍能配对并连接到移动电话，但免提通话功能可能不可用。微软已将上述问题标记为已修复。\n\n除此之外，微软目前还有另一个 Bug 未提供修复：\n\n通过 Autodesk Desktop Connector 同步的 Files\n\n安装此更新后，某些使用 Autodesk Desktop Connector 的设备在从云同步更新的文件时可能会遇到问题。\n\n将现有云文件更新为文件大小较大的新版本时，可能会出现此问题。尽管 Autodesk Desktop Connector 可能指示文件已成功同步，但下载文件的某些部分可能无法读取。用户可能会在 Revit 或其他应用程序中遇到文件打开或损坏错误，(例如“文件中的数据... 在更新的 Windows 设备上使用桌面连接器时已损坏“) 。因此，下载的文件可能无法按预期打开或运行。\n\nIT之家注：OOB 即带外更新，指在常规月度更新之外单独发布的修复补丁。\n\n《微软承认 Win11 更新引发蓝牙问题：无法正常拨打和接听电话，正着手修复》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-12T20:12:07.056Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

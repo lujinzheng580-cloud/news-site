@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "77df0849c46a",
+    "title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
+    "url": "https://www.ithome.com/1/040/991.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/040/991.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。\n\n团队的测试规模是配备 64 个 GPU 的单个机架、32000 序列长度、每步约 210 万个 token、8160 亿参数的混合专家（MoE）模型，在优化后的运行中使用强制平衡专家路由，在初始基线中使用学习路由，通过短时间基准运行测量稳态吞吐量，最终得到了如下的测试数据。\n\nMeta 与英伟达先在 GB300 硬件上的初始 MXFP8 基线做软件协同优化，就在原设备上获得了翻倍的吞吐量，11 月 19 日在 MXFP8 性能测试中测得每 GPU 每秒 5166 个 token，在 BF16 测试中测得每 GPU 每秒 3869 个 token；此后又在 Vera Rubin NVL72 上做进一步优化，最终让吞吐量再次翻倍，11 月 19 日在 MXFP8 性能测试中测得每 GPU 每秒 9754 token，在 BF16 测试中测得每 GPU 每秒 6450 个 token。这些仍然是早期数据，他们此后将继续进行优化。\n\n此外，团队还展示了 Dist-MoE 的微基准测试，证明 Vera Rubin 在计算、内存和通信方面优于 GB300。团队使用专家宽度 6,144・平衡路由・每 GPU 2,048 个 token 为测试基准，结果如下：\n\nNVIDIA GB300 NVL72 和 Vera Rubin NVL72 均针对混合专家模型设计。它们将快速低精度计算与高带宽 NVLink 连接相结合，而这正好是混合专家模型训练最需要的东西：前者为每个 token 所选专家提供高效计算，后者驱动 token 在分布于不同 GPU 上的专家之间快速移动。而 Vera Rubin NVL72 的 NVLink 6 的全对全带宽与 NVLink-C2C 的 CPU-GPU 高带宽链路则成为了 TorchTitan 优化利用的硬件特性。\n\nTorchTitan 针对上述的硬件特性，对 Muse Spark Open 的训练进行了协同优化：\n\n其一，利用参数分片，让每张卡只存一部分权重，上下文并行把长序列切开分给多卡，专家并行把 64 张卡分配给不同的专家子网络；\n\n其二，优化混合专家架构中的动态路由，token 得以迅速且准确地定位自己该去的专家，无丢弃无等空位，通信与计算由同一个核完成；\n\n其三，把前向的中间结果与优化器状态挪到 CPU 内存，而不是只留在显存中，靠 NVLink-C2C 这条 CPU 与 GPU 间的高带宽通道来通信，这让单机架塞入 8160 亿参数成为了可能。\n\n上述 PyTorch 与 TorchTitan 的改动已经合入上游，IT之家附上官方的 Muse Spark Open 816B 基准配方（BF16 与 MXFP8，均为 64 卡 Vera Rubin），以及发布说明链接如下：https://github.com/pytorch/torchtitan/pull/6346。\n\n将来，团队将持续在 Vera Rubin 上扩展 TorchTitan 技术栈，加入可端到端提升大规模训练效率的功能：异步检查点、内核优化，在 MXFP8 注意力训练中保持严格因果性。而在文章发布的同时，团队已经实现了一个保持严格因果性的 MXFP8 核，取得了一定进展。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-12T20:12:07.056Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
