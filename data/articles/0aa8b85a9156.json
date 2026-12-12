@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "0aa8b85a9156",
+    "title": "部分用户反馈 Microsoft 365 Office 反复自动退出账号，微软尚未回应",
+    "url": "https://www.ithome.com/1/040/817.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/040/817.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 12 日消息，据外媒 neowin 报道，近期有部分用户在 Reddit 论坛上反映自己的 Microsoft 365 Office 突然自动退出登录，许可证也随之失效，不过用户重新登录后便能恢复正常，但之后可能又会自动退出登录。\n\n外媒表示，目前有一种能够解决激活问题的临时方法：首先关闭所有 Office 应用，然后重置位于 % localappdata%\\Microsoft 目录下的 OneAuth 和 IdentityCache 文件夹。完成后重新启动 Office 应用并登录账户，即可尝试恢复许可证激活状态。\n\n需要注意的是，目前用户反馈的故障表现并不完全相同，尚无证据证明这些问题均由同一个原因引起。截至目前，微软尚未公开承认 Microsoft 365 存在大范围登录或许可证激活故障。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-12T04:34:08.335Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

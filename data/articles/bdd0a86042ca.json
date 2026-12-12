@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "bdd0a86042ca",
+    "title": "玩家成功让《GTA6》游戏里的 iFruit 手机运行苹果 iOS 27",
+    "url": "https://www.ithome.com/1/040/838.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/040/838.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 12 日消息，开发者 BunnyRabbit 发文，透露其对 Windows 平台第三方移植版《GTA6》进行改造，让游戏内主角的 iFruit 手机成功运行苹果 iOS 27 虚拟机。\n\n目前，开发者已经在 GitHub 上公开了项目的源代码及相关文档（点此访问），其中显示相应项目使用经过修改的 QEMU 开源虚拟化与模拟工具在后台运行 iOS 27 虚拟机，并通过定制的 Vulkan 图形渲染器，利用共享内存将 iOS 画面传输至游戏中的虚拟手机。\n\n据介绍，该项目能够将鼠标点击和拖动操作转换为触屏手势，同时支持通过键盘在 Safari 等 iOS 应用中输入文字，当 iOS 应用在竖屏和横屏模式之间切换时，游戏角色手中的虚拟手机也会同步旋转。\n\n不过，Pocket-iOS 目前不支持登录 Apple 账户，玩户需要自行获取经过解密的 IPA 应用安装包，通过侧载方式在游戏内手机中安装兼容应用。\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-12T04:34:08.333Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
