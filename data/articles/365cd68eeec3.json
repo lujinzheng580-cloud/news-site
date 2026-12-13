@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "365cd68eeec3",
+    "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+    "url": "https://www.ithome.com/1/041/188.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/041/188.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4 消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。\n\n鉴于 DeepSeek Flash 是目前国产最好的 Flash 模型，即日起，M Plan 订阅套餐除了自有模型，也正式支持自部署的 DeepSeek Flash 模型，用户可在 MiniMax Code 及任何 Agent 工具中直接使用。\n\n同时，我们会持续聚焦 M 系列模型训练迭代，追求智能上限的同时，也致力于为开发者提供最佳效率的综合体验。\n\n据介绍，针对真实 Agent 中截然不同的任务，用户可以动态选择，实现更合理的搭配：\n\n对于高度依赖全局状态一致性的复杂任务，直接用 MiniMax M4 单模型端到端执行，消除多智能体协调与上下文中转损耗，确保产出达到最高能力上限；\n\n对于可拆解的多任务流，用 MiniMax M4 做 Coordinator + DeepSeek Flash 做 Worker —— M4 负责方案规划与把关，由 Flash 承担高频检索、编码与测试执行。在常见基础研发任务上，整体效果接近 M4 独立执行（M4 单独运行），Token 成本降低 72%，M Plan 完成的任务量扩大约 3 倍，性价比最优。\n\nIT之家获悉，DeepSeek-V4.1-Flash 模型面向 M Plan 全档位开放。API 价格与 DeepSeek 官方刊例价保持完全一致，100% 对齐峰谷分时定价。\n\n在此基础上，M Plan 额外提供数倍用量倍率。MiniMax 称花同样的钱，在 M Plan 中可用的 Token 数量是直连官方 API 的数倍。\n\n此外，MiniMax 在 DeepSeek 开源推理引擎 DeepInfer 的基础上，针对业务负载，对投机解码、底层算子和运行时开销进行了优化。在相同计算卡型号和请求负载下，相比开源实现 Prefill 吞吐提升 5%，Decode 吞吐提升 15%。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-13T08:42:08.664Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
