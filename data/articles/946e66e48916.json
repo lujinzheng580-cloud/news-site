@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "946e66e48916",
+    "title": "Linux 平台 Windows 应用运行工具 Bottles 67.12 版本发布：新增 ARM64 开发构建，优化 .NET App 兼容性",
+    "url": "https://www.ithome.com/1/041/266.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/041/266.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 14 日消息，Linux 平台 Windows 软件及游戏运行工具 Bottles 近日发布 67.12 版本，主要新增 ARM64 开发版构建支持，改善 .NET 应用兼容性，并进一步优化 Windows 环境（Bottle）的管理功能。\n\n据官方介绍，Bottles 的 Flatpak 开发版本现已同时面向 ARM64 和 x86_64 架构提供构建，使用 ARM 架构 Linux 系统的用户也能提前体验项目的最新开发进展。\n\n本次更新还调整了 Bottle 模板的使用方式。此前，用户只能在创建新 Bottle 时应用模板，现在也可以将模板应用到已有环境中。此外，如果所选模板需要的依赖组件尚未安装，Bottles 也能自动完成安装，减少用户手动配置 Windows 运行环境的工作。\n\n在兼容性方面，新版本针对依赖 .NET 的 Windows 应用进行了改进，通过链接 Proton 提供的 ICU DLL 文件提升兼容性，同时保留用户已有的自定义链接。通过映射驱动器启动的应用现在也能正常运行，即使对应的 Unix 文件路径中包含冒号也不再受到影响。\n\n在环境管理方面，此前名称相同的 Bottle 可能不会同时显示在应用界面中，新版本则改为根据文件系统路径区分不同环境。这样一来，即使多个独立的 Windows 运行环境使用相同名称，用户也能正常查看 / 管理。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-14T00:11:54.037Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
