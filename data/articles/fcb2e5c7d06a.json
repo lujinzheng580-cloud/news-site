@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "fcb2e5c7d06a",
+    "title": "AMD 发布 26.12.1 肾上腺素驱动：新增微软 DXCGC 支持，修复使命召唤等游戏崩溃问题",
+    "url": "https://www.ithome.com/1/043/182.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/043/182.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 17 日消息，AMD 现已发布 Adrenalin Edition 26.12.1 WHQL 正式版显卡驱动，面向 Windows 10 / 11 64 位系统（21H2 及以上版本），覆盖 Radeon RX 9000 / 7000 / 6000 / 5000 系列桌面与移动显卡、Radeon PRO 专业卡，以及带核显的锐龙系列 APU。\n\nIT之家附官方下载地址（whql-amd-software-adrenalin-edition-26.12.1-win11-c.exe）。\n\n新增对微软 DirectX Compute Graph Compiler（DXCGC） 的支持，覆盖 Radeon RX 9070 / 9060 系列、Radeon AI PRO R9700 / R9700S / R9600D 以及锐龙 AI MAX / MAX+ 处理器；开发者可借助 DirectX Agility SDK 1.620 或更高版本，将 Aion Instruct 作为受支持的 AI 模型运行。\n\nIT之家注：DXCGC 是微软为 Windows 平台推出的一款机器学习编译器与运行时，用于把完整的 AI 模型计算图编译成可在 GPU 上高效执行的程序。\n\n新增游戏支持：《雷曼：传奇再叙》（Rayman Legends Retold）、《战锤 40000：破晓之战 4》（Warhammer 40,000: Dawn of War 4）、《银殿》（Silver Palace）。\n\n修复 Radeon RX 9000 系列运行《使命召唤：现代战争重制版》时可能出现的黑色花屏问题。\n\n修复 Adrenalin 软件部分标签页间歇性空白、无内容的问题。\n\n修复 Radeon RX 6000 系列无法启动《红色沙漠》的问题。\n\n修复 Radeon RX 5000 系列及以上产品反复开关应用时可能出现的内核内存泄漏问题。\n\n修复 Radeon RX 5000 系列及以上产品在 Naver Whale 浏览器中开启 FreeSync 播放全屏 YouTube 视频时掉帧的问题。\n\n修复 Radeon RX 7000 系列运行《三角洲行动》时间歇性驱动超时的问题。\n\n修复 Radeon RX 6000 系列启动《PETAFAB: Bot Invasion》时应用崩溃的问题。\n\n修复 Radeon RX 7000 系列使用 OBS 串流游戏时间歇性驱动超时的问题。\n\n修复 Radeon RX 5000 / 6000 系列启动《守望先锋 2》初期出现卡顿、帧率下降的问题。\n\n修复部分 Radeon RX 9000 系列在开启 FSR 超分辨率、Radeon Anti-Lag 与游戏内帧生成的同时，于副屏播放视频运行《赛博朋克 2077》时间歇性应用崩溃或驱动超时的问题；官方建议受影响用户暂时关闭游戏内帧生成。\n\nRadeon RX 7000 系列运行《刺客信条 4：黑旗重制版》时可能出现间歇性应用崩溃或驱动超时。\n\n搭载锐龙 AI Max PRO 400 系列处理器的设备在《使命召唤：现代战争重制版》游戏中按 Alt+Tab 切换时可能无响应。\n\n在部分无法正常访问 HuggingFace 与 GitHub 的地区，安装 AI Bundle 组件可能失败。\n\nRadeon 显卡在《盗贼之海》游戏菜单中可能出现 UI 元素缺失或闪烁。\n\nRadeon RX 7000 系列及以上产品启动《守望先锋 2》初期仍可能出现卡顿、帧率下降。\n\nRadeon RX 9000 系列运行《使命召唤：现代战争 4》时远景地形可能出现紫色花屏。\n\n官方提醒，若降级到旧版 Adrenalin 驱动，建议使用 AMD Cleanup Utility 清理；笔记本与一体机用户建议优先使用 OEM 定制驱动，该驱动包不包含掌机游戏设备的支持。\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-16T23:13:21.546Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "2f1c02e1e3f5",
+    "title": "联想首款 RTX Spark 游戏本：Legion 7n 渲染图曝光，1440p 超百帧畅玩 3A 游戏",
+    "url": "https://www.ithome.com/1/043/189.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/043/189.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 17 日消息，科技媒体 Windows Latest 昨日（12 月 16 日）发布博文，分享了一组渲染图，展示了联想 Legion 7n 游戏笔记本电脑，上市后预估成为联想首款搭载英伟达 RTX Spark 超级芯片的电竞笔记本电脑。\n\nIT之家注：英伟达 RTX Spark 是英伟达面向 Windows on Arm 笔记本推出的超级芯片方案，在单颗芯片上集成 CPU、GPU 与统一内存，主打本地 AI 运算与高性能图形处理。\n\n核心配置上，RTX Spark 采用 20 核 Grace CPU 搭配 Blackwell 架构 GPU，拥有 6,144 个 CUDA 核心，其图形规模与桌面级 RTX 5070 相当，芯片最高支持 128GB 统一内存，GPU 可直接调用这部分内存来加载大型本地 AI 模型。\n\n外观方面，Legion 7n 基本沿用了今年 Legion 7a 15 的模具，白色机身搭配淡紫色背光键盘，转轴处贯穿一条扬声器格栅，并印有 Dolby Atmos 标识。\n\n顶盖保留了发光的拯救者 Logo，摄像头藏于上边缘的小凸起中。键盘取消了数字小键盘，方向键为全尺寸，另设 Copilot 键与居中触控板。值得一提的是，掌托上只贴了一张 RTX Spark 标识，不再有 Intel、AMD 与英伟达的“三贴纸”组合。\n\n接口方面，整体布局与 7a 15 一致，全部集中在机身右侧，依次为 SD 卡槽、摄像头隐私开关、USB-C、充电指示灯与 USB-A，背部仅保留散热开孔。\n\n官方称其能在 1440p 分辨率下以百帧以上运行 3A 大作，并支持 DLSS、Reflex 与光线追踪。不过由于基于 Windows on Arm，网游仍需反作弊适配，目前《堡垒之夜》已可运行，《使命召唤》与《绝地求生》将于 2027 年跟进。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-16T23:13:21.544Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
