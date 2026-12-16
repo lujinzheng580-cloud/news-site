@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "9c4bdb18cacc",
+    "title": "英特尔酷睿 Ultra 9 4970K BFC 搭载 Xe3 核显，频率相比 Arrow Lake 提升 55%",
+    "url": "https://www.ithome.com/1/043/086.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/043/086.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 16 日消息，英特尔下一代桌面处理器 Nova Lake-S 的集成显卡性能首次出现在 Geekbench 6 的 AI 基准测试数据库中。\n\n最新曝光的跑分结果显示，旗舰型号酷睿 Ultra 9 4970K BFC 拥有 16 个计算单元，最高频率达 3100 MHz，OpenCL 测试成绩仅为 13845 分。\n\n架构方面，该核显采用英特尔 Xe3 图形架构。与此前的 Xe-LPG 架构相比，Xe3 调整了内部执行单元组织方式。每个 Xe-LPG 核心包含 16 个 256bit 矢量单元，Xe3 虽然减少至 8 个，但同时也将位宽提升至 512 bit。\n\n频率方面，现款酷睿 Ultra 9 285K 集成的 Intel Graphics（4 Xe 核心）最高频率为 2000 MHz，而酷睿 Ultra 9 4970K BFC 达到 3100 MHz，提升约 55%。\n\n不过，更高频率并未转化为更高的 OpenCL 跑分。Geekbench 6.3.0 数据库显示，Ultra 9 4970K BFC 得分为 13845 分，而 Ultra 9 285K 接近 20000 分，前者落后约 30% 至 32%。\n\nIT之家提醒，这只是 Nova Lake-S 核显较早曝光的测试成绩之一。目前测试对象仍是工程样品，后续驱动程序、固件及软件优化均可能影响最终表现，实际零售版本的性能仍有待进一步验证。\n\n《英特尔酷睿 Ultra 9 4970K BFC 处理器跑分曝光，单核较 285K 高约 19.7%》\n\n《英特尔酷睿 Ultra 9 4950K 现身 Geekbench AI：28 核、基础频率 3.4GHz》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-16T16:16:05.722Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

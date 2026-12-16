@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "f6aa2720859c",
+    "title": "JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划",
+    "url": "https://www.ithome.com/1/043/131.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/043/131.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 16 日消息，JetBrains 于当地时间 12 月 15 日发布博客，宣布将重新定义传统集成开发环境（IDE），逐步转向以 AI 编程智能体为核心的软件开发模式，并推出全新开发环境 JetBrains Focus。\n\nJetBrains 表示，未来 IDE 不再只是集成代码编辑器、编译器和调试器的桌面软件，而是将开发者、AI 智能体和代码智能能力整合在一起，让开发者能够在不同环境中管理和审查智能体的工作。\n\nJetBrains 指出，随着 AI 承担越来越多过去由 IDE 完成的开发任务，开发者正在减少直接使用 IDE 的时间，更多时候是向 AI 智能体分配任务，再检查和修改智能体生成的代码。\n\nJetBrains 认为，传统 IDE 以代码编辑器为中心的模式正在发生变化，但 IDE 的核心价值依然存在，即对代码的准确理解。为此，该公司计划将原本集成在自家 IDE 中的代码智能引擎开放给更多 AI 智能体和开发工具，并围绕这一能力重构产品体系。\n\nJetBrains 将这一发展方向称为智能体软件开发生命周期（Agentic SDLC）。在这一模式下，开发工作从具体任务开始，开发者可以将任务交给一个或多个 AI 智能体，后者能够在本地设备、远程工作区、云端沙盒或 CI / CD 流水线中运行。\n\nJetBrains 计划围绕这一模式提供多项工具，包括面向 AI 智能体的 IDE CLI、用于统一管理智能体的 JetBrains Air，以及全新的开发环境 JetBrains Focus。\n\n此外，该公司的代码智能能力也将进入 VS Code 和 Grok Build（原 Cursor）等第三方编辑器。目前，C#、Java、Kotlin、Go 和 SQL 等语言已经获得相关支持。\n\nJetBrains 强调，代码智能不仅是搜索代码文件，还包括解析代码符号、定位方法和类型的实际引用、检查类型以及分析重构可能造成的影响。相比仅依赖文本搜索的 AI 智能体，这类能力能够帮助智能体更准确地理解大型代码库，减少猜测以及相应的 Token 消耗。\n\n在此之前，JetBrains 已于 2026 年 9 月推出 JetBrains Air，并在 11 月发布的 2026.3 版本中将 Air 的智能体整合进 JetBrains IDE，无需额外安装即可使用。开发者可以接入自己选择的 AI 智能体和订阅服务，包括支持 ACP 协议的智能体，同时并行运行多个智能体，并在代码旁检查其工作成果。\n\n同一版本还将内置终端迁移至 libghostty，使 Claude Code 和 Codex 等终端智能体能够像在独立终端中一样运行于 JetBrains IDE 内。\n\n在第三方编辑器支持方面，JetBrains 于 2026 年 3 月发布面向 VS Code、Cursor 及兼容编辑器的 ReSharper；8 月让 IntelliJ IDEA 的代码智能能力通过 LSP 提供给 VS Code 兼容编辑器；10 月，Java 和 Kotlin 扩展达到 1.0 版本；11 月，Go by GoLand 开启公开预览；12 月则启动 DataGrip 数据库工具的 VS Code 早期访问计划。\n\nJetBrains 还公布了即将推出的 IDE CLI。这项工具将公司的代码智能引擎封装为 AI 智能体可以直接调用的命令行工具，无需启动 IDE 窗口，即可在终端、CI 环境或开发者自己的平台中运行。\n\nIDE CLI 支持查找代码引用、解析跨库符号、检查诊断信息以及执行安全重构，还能够连接正在运行的应用程序，调用调试器和性能分析器等工具，让 AI 智能体依据实际运行证据开展工作，而不是仅凭日志内容进行推测。目前，该工具正在多家公司进行测试，初期支持 Java 和 Kotlin，后续还将增加更多编程语言。\n\nJetBrains 同时披露了与 Netflix 的合作测试结果。Netflix 将 IntelliJ IDEA 背后的代码智能引擎以无界面方式接入 Claude Code 和 Codex，在自有 Java、Kotlin 代码库及开源 DGS Framework 上测试了代码引用查找、功能实现和类重构等实际工程任务。测试结果显示，智能体的工作效率通常提升 20% 至 30%，Token 使用量和完成任务所需时间均有所减少，同时代码正确性保持不变或有所提高。由于当时 JetBrains 尚未推出 IDE CLI，Netflix 需要自行围绕代码引擎构建命令行工具。\n\n对于全新的开发环境。JetBrains 表示，JetBrains Focus 是现有 IDE 产品线的延续，将适配以 AI 智能体为核心的开发工作流程，同时保持对现有项目、插件和许可证的完整兼容。\n\nJetBrains Focus 将分为两个层级。基础版本是一款免费、轻量级代码编辑器，内置 Air 和版本控制功能，可用于调度 AI 智能体、进行简单代码修改以及审查智能体的工作成果。用户还可以根据需要安装面向不同技术栈的代码智能插件，从而获得完整的语言感知功能，以及调试器、性能分析器等运行时工具。\n\n通过 JetBrains Focus，开发者可以在同一个工作区中处理使用不同技术栈的多个项目和代码仓库，并按需启用相应的代码智能能力。\n\nJetBrains 表示，从 2027 年开始，公司将逐步把 IDE 产品的开发资源转向 JetBrains Focus，同时保留现有 JetBrains IDE 的核心优势。用户可以按照自己的节奏迁移，继续使用现有项目和设置，原有 IDE 许可证也可用于对应的代码智能插件。JetBrains 计划于 2027 年初启动 JetBrains Focus 早期访问计划（EAP）。\n\nJetBrains 最后表示，其核心价值将集中在代码智能引擎上。无论开发者使用 JetBrains IDE、JetBrains Focus，还是 VS Code、Grok Build 等第三方编辑器，都可以通过相应工具和订阅使用这套能力。该公司同时提醒，后续产品计划和时间安排可能根据用户反馈及早期测试结果发生变化。\n\n《JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-16T16:16:05.720Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
