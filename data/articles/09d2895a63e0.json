@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "09d2895a63e0",
+    "title": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景",
+    "url": "https://www.ithome.com/1/042/670.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/042/670.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 16 日消息，字节跳动于今日（2026 年 12 月 16 日）在火山引擎原动力大会上正式发布了豆包世界模型 Seed-World 1.0 Preview，这是字节世界模型的首次官方亮相，目前仍为预览版本，定位为“构建可交互、可探索的世界”的世界模型。\n\nIT之家注意到，官方介绍其可实现世界的设计与搭建、自由的交互与控制、高仿真的世界表现，并且世界可以长时间保持。据新浪科技报道，该模型支持以单张图片构建可交互场景，用户可用键鼠移动、以对话指令或拖拽方式改变场景，并在长时间交互中保持空间结构与主体特征一致。\n\n该模型目前处于邀测阶段，尚未面向所有开发者全面开放。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-16T05:15:42.557Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
