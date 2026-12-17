@@ -8,10 +8,10 @@
     "sourceId": "https://www.ithome.com/1/043/740.htm",
     "category": "general",
     "summary": "",
-    "content": "IT之家 12 月 17 日消息，据 Phoronix 今日报道，Oracle 虚拟机软件 VirtualBox 或将迎来社区分叉。\n\nVirtualBox 前开发者 Alexander Eichner 表示，部分前项目成员正在评估以新名称继续开发这款软件，希望延续过去二十多年积累的项目成果。不过，目前相关计划仍处于评估阶段。\n\n他在 VirtualBox 的 GitHub 项目页面发表个人声明称，Oracle 原开发团队几乎已经全部离开，项目目前基本处于维护模式。他表示，自己为团队过去二十年打造的产品感到骄傲，不希望看到它就此消亡。\n\n他表示，VirtualBox 的开源基础版本已经包含绝大多数用户需要的功能，目前闭源扩展包主要只剩下 Intel PXE ROM 和 OCI（IT之家注：Oracle Cloud Infrastructure）集成功能。这也为社区在现有开源代码基础上继续维护项目提供了条件。\n\n《消息称甲骨文裁掉 VirtualBox 虚拟机开发团队：项目代码活跃度自 9 月骤降、多名核心人员已离职》\n\n《开源虚拟化软件 VirtualBox 7.2.14 发布：改进 Win11 剪贴板、初步支持 Linux 7.2》",
+    "content": "",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-17T16:51:07.182Z",
+    "publishedAt": "2026-12-17T21:03:31.613Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }

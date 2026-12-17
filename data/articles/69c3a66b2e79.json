@@ -8,10 +8,10 @@
     "sourceId": "https://www.ithome.com/1/043/766.htm",
     "category": "general",
     "summary": "",
-    "content": "",
+    "content": "IT之家 12 月 17 日消息，微软于北京时间 12 月 17 日 21:27 发布通报称，经过一段时间的监测，已确认 Microsoft 365 受影响的服务功能完全恢复，官方仍在调查此次故障的根本原因。\n\n据IT之家此前报道，从美东时间 17 日凌晨 5:49（北京时间 18:49）开始，微软 Microsoft 365 服务突发宕机，用户可能无法访问多款 Microsoft 365 应用。\n\n微软官方在 X 平台证实该故障（MO1596765），受影响的用户可能会陷入登录循环，或遇到 HTTP 503 错误。部分用户在 Reddit 社区中反馈称，自己无法通过桌面端应用登录，但网页版仍可正常使用。",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-17T16:51:07.181Z",
+    "publishedAt": "2026-12-17T21:03:31.612Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }
