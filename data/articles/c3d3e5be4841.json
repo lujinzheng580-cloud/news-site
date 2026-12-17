@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "c3d3e5be4841",
+    "title": "微软为 Surface Laptop Ultra 笔记本推送固件更新，修复意外重启问题",
+    "url": "https://www.ithome.com/1/043/731.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/043/731.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 17 日消息，微软现已为 Surface Laptop Ultra 笔记本推送固件更新，版本号为 200.0.13.0，修复设备可能频繁意外重启的问题。\n\n据介绍，本次更新还将设备管理器的 Surface System Aggregator - Firmware（IT之家注：Surface 系统聚合器固件）版本升级至 6.68.146.0。\n\n同时，微软已经在一周内为 Surface Laptop Ultra 推送两次固件更新。上一次更新（12 月 10 日）修复了 9 项问题，涉及屏幕闪烁、设备频繁关机等问题。\n\n要安装本次更新，您可以在 Windows 设置中点击查找更新，然后等下载完成后重启设备，即可安装更新。微软指出，固件更新一经安装便无法卸载，也无法回退至早期版本。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-17T16:51:07.183Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
