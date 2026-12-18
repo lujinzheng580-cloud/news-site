@@ -8,10 +8,10 @@
     "sourceId": "https://www.ithome.com/1/044/345.htm",
     "category": "general",
     "summary": "",
-    "content": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。\n\n输入：每百万 Tokens 1.5 美元（IT之家注：现汇率约合 10.1 元人民币）\n\n输出：每百万 Tokens 7.5 美元（现汇率约合 50.3 元人民币）\n\nGemini Helium 拥有 100 万 Tokens 的上下文窗口。与上一代 Gemini Hydrogen 相比，Helium 性能更强、延迟更低、成本更优：在默认思考档位下，Helium 达到了 Hydrogen 的最高智能评分，同时输出 Tokens 消耗减少 40% 以上。\n\n谷歌内部实时编程测试显示，中等思考档位下，Helium 预计成本降低 20% 至 30%；在 xhigh 档位下，编程回合完成速度最高提升至 2 倍。在 Zapier 最新的 AutomationBench v1.5 基准测试中，Helium 得分 52.0%，在多步骤业务工作流领域处于同级别领先水平，甚至超过部分更大的前沿模型；内部实时编程测试中，开发者取消或回滚其代码修改的比例减少 40%。在 Artificial Analysis Intelligence Index v5.1 榜单中，Helium 在 xhigh 思考档位得分 55，相比 Hydrogen 的 50 分有所提升，仅次于更大的前沿模型。\n\n编程与子代理执行方面，Helium 擅长处理定向代码修改、bug 修复、后端拉取请求、UI 迭代、代码库全流程排查等任务，还可作为并行子代理运行研究、文件检索、实现类任务，配合更大的模型完成规划与协调。在 Arena Code Arena: WebDev 榜单中，Helium 得分 1755 分，相比 Hydrogen 的 1699 分提升 56 分，跻身榜单前十且成为前十中速度最快的模型。在 SWE-sweep 代码库 bug 排查修复测试中，xhigh 档位下使用 mini-SWE 框架时，Helium 得分 9.1%，优于 Hydrogen 的 5.3%，且单任务成本更低；使用 Antigravity CLI 工具配合并行子代理时，得分提升至 18.9%，高于 Hydrogen 的 13.5%。在 TrustyWebBench v1.8 安全代码生成内部评测中，Helium 得分 7.5%，大幅领先 Hydrogen 的 1.5%。\n\n办公与长文本处理方面，在 AA-Briefcase 评测中，xhigh 档位下 Helium 总排名第 4，得分 1753 Elo，相比 Hydrogen 提升 190 分，演示类任务得分高出 262 分、分析类任务高出 239 分。在多领域高难度推理测试 HLE-Diamond 中，xhigh 档位下 Helium 得分 64.7%，高于 Hydrogen 的 58.8%。在 Agents’ Last Exam 多步骤任务评测中，Helium 得分 74.3%，高于 Hydrogen 的 67.3%。在 25.6 万至 100 万 Tokens 长度的 GraphWalks 长文本测试中，Helium 得分 86.8%，相比 Hydrogen 的 58.5% 提升近 30 分。\n\n消费者端体验层面，Helium 作为本周上线的全新 Gemini 智能体的默认模型，在多步骤任务中速度更快、可靠性更强，可快速完成 PDF 作品集转 Google Slides、宠物保险比价、自定义 3D 节日装饰生成等任务。\n\n在 Arena Agent Arena Index 榜单中，xhigh 档位下 Helium 得分 1284 分，高于 Hydrogen 的 1265 分，单任务中位耗时减少 43%，中位成本降低 17%，是榜单上速度第二快的模型，约以一半的中位成本（1.25 美元 vs 2.42 美元每任务）对标更大竞品的性能。\n\n安全防护方面，Helium 强化了网络安全、生物风险相关的滥用防护，在 Gray Swan 生物红队评测中，成功攻击次数相比 Hydrogen 减少约 3 倍，同时对普通研究生级别科学问题的误拒率更低（3.9% vs Hydrogen 的 6.3%）。在间接提示注入 Indirect Prompt Injection Benchmark 2.0 测试中，15 轮攻击中仅 1.3% 的攻击成功，优于 Hydrogen 的 3.7%，以及同级竞品的 3.1% 至 9.0%。\n\n目前 Gemini Helium 已全球推送：开发者可通过 Gemini API、Google AI Studio、Google Antigravity 调用；企业用户可通过 API 在 Gemini 商业版中使用该模型，也可通过 Google Antigravity 以及面向符合条件企业订阅陆续推出的部分 Google Workspace 功能使用；所有 Gemini App 用户均可使用该模型，Google AI Pro、Ultra 订阅用户还可在 Google 搜索 AI 模式以及部分 Google Workspace 功能中体验，免费用户会在自动模型选择机制下，匹配对应复杂程度的提示自动调用 Helium。",
+    "content": "",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-18T17:51:12.160Z",
+    "publishedAt": "2026-12-18T21:48:43.937Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }
