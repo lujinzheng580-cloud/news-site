@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "4f2983ecf614",
+    "title": "Linux Mint 27 “Adrien”正式发布：提供三种桌面版本，将支持更新至 2031 年",
+    "url": "https://www.ithome.com/1/044/327.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/044/327.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 18 日消息，Linux Mint 团队今日正式宣布，Linux Mint 27 “Adrien”稳定版正式发布。该版本属于长期支持（LTS）版本，官方承诺提供安全更新至 2031 年。\n\nLinux Mint 27 基于 Ubuntu 26.04，采用 Linux Kernel 7.0 内核，提供 Cinnamon、MATE 和 Xfce 三种桌面版本。此次更新还带来了多款新应用、桌面环境改进以及安装程序升级。\n\n在桌面环境方面，Linux Mint 27 搭载 Cinnamon 6.8，官方称该版本是 Cinnamon 迄今规模较大的一次更新。Wayland 支持不再标记为实验性功能，同时提供 3D 加速、HiDPI、高分屏缩放、键盘布局、输入法以及触摸板和触摸屏手势支持。\n\n新版本还引入了多款应用。其中，Clockenstein 是全新的日历应用，支持本地日历、Google Calendar 和 CalDAV 服务（包括 Nextcloud），并提供事件提醒功能；Clocks 用于管理闹钟，支持重复提醒和自定义声音。\n\n此外，Superlight 是一款全新的系统监视器，可以查看 CPU、内存、GPU、网络、磁盘 I/O、温度及风扇转速等信息，还能统计应用程序、进程和 Steam 游戏的资源占用情况。\n\n其他新增应用包括轻量级归档管理器 Unfold，以及 EPUB 电子书阅读器 Xepub。原有的 Thingy 文档管理应用也进行了重新设计，提供最近使用的文档、收藏和自定义文件分类功能。\n\n安装方面，Linux Mint 27 使用 Live Installer 替代此前的 Ubiquity 安装程序。官方表示，新安装程序速度更快、稳定性更好，代码基础也更便于维护。此外，系统还改进了登录界面的指纹认证功能，并为 Timeshift 增加了临时暂停自动快照的选项。\n\n该版本还提供 OEM 安装功能，允许厂商预装系统而不必提前创建用户账户，方便最终用户首次开机时自行完成初始化设置。\n\nIT之家附官网地址：https://blog.linuxmint.com/?p=5131\n\n《New Features in Linux Mint 27 'Adrien' - Linux Mint》\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-18T17:51:12.164Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
