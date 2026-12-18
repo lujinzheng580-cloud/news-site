@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "35c73e760d68",
+    "title": "告别 Electron：开源 AI 编程工具 OpenCode 桌面版转投 Rust 技术栈，性能最高提升 100 倍",
+    "url": "https://www.ithome.com/1/043/988.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/043/988.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 18 日消息，开源 AI 编程工具 OpenCode 昨日（12 月 17 日）在 X 平台发布推文，宣布自 2.6.0 版本开始，桌面端正式告别 Electron，转投 Rust 技术栈。\n\nIT之家查询公开资料，OpenCode 桌面版最初使用 Tauri 当作 Web UI 和 CLI 的轻量封装，不过在今年 4 月 19 日宣布转用 Electron，在最新公告中宣布新版桌面应用基于开发团队自研的 Rust 框架 Rune 构建。\n\n资源占用方面，Windows 平台下应用内存占用最低约 40MB，显存占用约 90MB。安装包体积最多缩减 40%，启动时也不再需要加载 Chromium，性能最高提升 100 倍。\n\n内置浏览器改为可选组件。浏览器引擎已拆分为独立模块，用户可按需下载，体积约 134MB 至 186MB，不需要时也可以直接移除。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-18T05:57:14.551Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

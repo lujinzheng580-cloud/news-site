@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "7ce8c5622e24",
+    "title": "国内首个物理 AI 原生智能计算架构：地平线推出“BPU 黎曼”，征程 7P 首搭",
+    "url": "https://www.ithome.com/1/043/914.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/043/914.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 18 日消息，在今天（18 日）上午的 2026 地平线技术生态大会上，地平线推出国内首个物理 AI 原生智能计算架构 ——BPU 黎曼。\n\n地平线创始人兼 CEO 余凯表示，BPU 黎曼是国内首个物理 AI 原生智能计算架构，将首搭载于征程 7P 上。BPU 黎曼带来强大计算性能、灵活通用算力、丰富精度支持，面向物理 AI 又快又准。并支持 2-32bit 全精度覆盖，实现算法精准部署，将开发效率提升 5 倍。\n\n5× 视觉 Transformer 性能，编程模型改进，支持 FlashAttention。\n\n3× 面效比，架构更新，L1M 全局可访问。\n\n3× 通用 Vector 算力，拥有可编程 SIMT 向量单元，CUDA / CuteDSL 算子支持。\n\n10×softmax 性能，DSA 支持 online softmax；DSA vector 算力翻倍；精度提升至 FP32；SFU 提供高精度超越函数计算。\n\n据IT之家了解，地平线此次还发布了 HSD Next Version 模型，其参数提升至 3-5B，系统时延 100 ms。模型更大反应更快，成为迈入“千公里时代”的跨代之作。官方表示，地平线坚持以同源 HSD 基座模型驱动 L2 与 L4 技术演进。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-18T05:57:14.556Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
