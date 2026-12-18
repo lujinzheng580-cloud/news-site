@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "e82ff9d3f7ba",
+    "title": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面",
+    "url": "https://www.ithome.com/1/043/817.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/043/817.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 18 日消息，开发者保罗 · 罗森（Paolo Rosson）昨日（12 月 17 日）在 X 平台发布推文，展示了在三星 Galaxy Z Fold8 折叠手机上，成功复刻了 OpenAI 的 Skydive 核心交互功能，实现完全本地化的语音控制体验。\n\nSkydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。\n\n在体验方面，根据开发者分享的演示视频，该语音控制安卓智能体会优先读取安卓系统现有的界面结构信息，直接识别并激活控件。只有遇到无法通过这些数据解读的界面后，才会调用 AI 视觉分析。\n\n在开发方面，该安卓智能体应用借助 Claude Opus 5.5 开发，语音识别由 FluidVoice 在本地完成。\n\n遇到陌生界面后，应用会调用微软开源的 Sico-GUI-4B 多模态模型。该模型拥有 40 亿参数，采用 MIT 许可证，运行在手机 NPU 上。\n\n性能方面，IT之家援引博文介绍，附上相关测试数据如下：\n\n演示中，该安卓智能体还能查看菜单图片，并找出价格最低的拉面。罗森称，该智能体无法进行支付，用户可随时用语音命令中止操作。\n\n《OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉》\n\n《键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低》\n\n《OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”》\n\n《AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出》\n\n《OpenAI Skydive 被爆“趁人不在”开挂，AI 绕开规则速通〈我的世界〉游戏》\n\n《无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现》\n\n《不说话也消耗额度，OpenAI 语音操控电脑新功能 Skydive 后台监听也要花钱》\n\n《OpenAI 推出 Skydive：语音操控电脑，速度比现有语音功能快 17 倍》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-18T00:40:17.983Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

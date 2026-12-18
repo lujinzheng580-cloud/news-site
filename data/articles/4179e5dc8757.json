@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "4179e5dc8757",
+    "title": "苹果 iPad mini（A20 Pro）获 iFixit 5 分可维修性评分",
+    "url": "https://www.ithome.com/1/043/797.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/043/797.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 18 日消息，维修机构 iFixit 现已发布了苹果 iPad mini（A20 Pro）的完整拆解报告，尽管 iPad 系列过去在 iFixit 的可维修性评分中表现不佳，但这款新品通过改进内部结构和零部件布局，在一定程度上改进了可维修性，最终获得了 5 分（满分 10 分）的评分，被 iFixit 评价为“相当不错”。\n\n在拆解过程中，iFixit 的 Sam Goldheart 首先对屏幕周围进行加热，以软化固定胶，再将屏幕取下。随后，她拆除数颗十字螺丝和固定支架，断开屏幕排线。\n\nSam Goldheart 指出，iPad mini 使用的屏幕胶更接近 iMac 上采用的泡棉胶，在正确分离后能够较为完整地剥离。\n\n在拆除主板屏蔽罩并断开电池后，Sam Goldheart 依次拆下 USB-C 接口、摄像头、主板和扬声器等组件。整个拆解过程仅耗时约 5 分钟。\n\n对此，iFixit 认为，这主要得益于苹果改进了内部零部件的拆卸方式，同时整机广泛采用标准十字螺丝，降低了维修难度。\n\n不过，5 分的可维修性评分也意味着 iPad mini 仍有不少改进空间。Sam Goldheart 指出，维修人员必须先拆除屏幕才能接触内部组件，这一过程本身就存在损坏屏幕的风险。此外，即使已经打开设备，她也希望能够在断开屏幕排线之前先断开电池，以进一步降低维修风险。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-18T00:40:17.988Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

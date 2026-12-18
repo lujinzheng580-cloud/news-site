@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "362217c912f8",
+    "title": "10 月已修复：专家披露苹果 iPhone 摄像头隐私漏洞，绿灯不亮照样录",
+    "url": "https://www.ithome.com/1/043/804.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/043/804.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 18 日消息，安全研究员穆斯塔法 · 卡拉普（Mustafa Calap）于 12 月 15 日公开研究，披露了苹果已于今年 10 月修复的安全漏洞细节。\n\n该漏洞追踪编号为 CVE-2026-86990，根源来自苹果 CoreMedia 框架（负责处理音视频）。卡拉普用一个没有任何特殊权限的沙盒测试应用做了演示，显示在未经用户许可的情况下，应用可以获取实时摄像头画面，并且不会点亮隐私指示灯。\n\n苹果已在 10 月 26 日发布的 iOS 27.2 中修复该漏洞，并同时为 iOS / iPadOS 26.7.2、18.7.11、macOS Tahoe 26.7.2 及 visionOS 27.2 等版本推送了补丁。\n\n卡拉普 8 月 15 日向苹果报告漏洞，12 月 10 日获得 2 万美元（IT之家注：现汇率约合 13.4 万元人民币）漏洞赏金，五天后公开研究。目前没有证据表明在 App Store 上存在利用该漏洞的恶意应用，苹果也未报告该漏洞被实际利用。\n\n《苹果详解 Secure Exclaves 安全架构：Siri、摄像头和麦克风隐私保护升级，主系统也无法访问原始信息》\n\n《苹果揭秘 iPhone 18 Pro / Max 提示小圆点：硬件死守隐私红线，不亮绝不放行麦克风 / 摄像头调用》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-18T00:40:17.987Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
