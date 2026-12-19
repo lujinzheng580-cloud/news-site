@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "f6664cf2cd48",
+    "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程",
+    "url": "https://www.ithome.com/1/044/400.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/044/400.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 19 日消息，科技媒体 Windows Latest 今天（12 月 19 日）发布博文，报道称针对微软 CEO 萨蒂亚 · 纳德拉（Satya Nadella）所宣传的“11 人团队打造热门 Copilot Cowork”，遭到多名前微软员工反驳和吐槽。\n\n在 12 月 8 日召开的股东大会上，微软 CEO 纳德拉再次把 Copilot Cowork 的 11 人团队当作公司所有团队的样板，称这支团队“效率极高、自主性极强”。\n\nIT之家注：Copilot Cowork 是微软 Microsoft 365 Copilot 里的 AI 智能体，能替用户完成多步骤工作。用户只需描述想要的结果，Cowork 就会拆解任务、制定计划，调用邮件、文档等资源，完成跨应用的多步骤工作。\n\nCopilot Cowork 于 2026 年 3 月与 Anthropic 合作推出，在 Frontier 预览了三个月后，于 2026 年 6 月全球正式发布（GA）11 月的 Ignite 大会上，Cowork 与 Chat 一起并入新的 Home 入口。Copilot 也整合为 Chat、Cowork、Code、Autopilot 四种模式。\n\n根据微软官方公布的信息，近 80% 的财富 500 强企业在使用 Cowork，并称它是 Frontier 计划史上增长最快的功能，用户满意度属于 Copilot 产品中最高的一档，其使用黏性接近 Teams 和 Outlook。\n\n针对“11 人团队打造热门 Copilot Cowork”宣传，纳德拉的前顾问、现任 Docker 首席产品官的马特 · 韦洛索（Mate Velloso）公开反驳。\n\n他认为，Cowork 与 Anthropic 的 Claude Cowork 共用智能体引擎、Claude 模型和技能格式，这 11 人只是在“锦上添花”。\n\n随后他讽刺道：“如果其他产品团队也需要以这种方式工作，我希望 Anthropic 能够尽快推出大量新产品。”\n\n曾创建 NuGet、SignalR 和 ASP.NET Core 的微软资深工程师大卫 · 福勒（David Fowler）认为，外界对此事的解读过于简单。\n\n他表示，这 11 人是项目最初的“播种者”，均为经验丰富的资深工程师，而非只靠少数人从零完成全部工作。\n\n福勒同时指出，Copilot Cowork 目前已改用 Copilot SDK 的运行框架，不再沿用早期的自研框架。这与前顾问马特 · 韦洛索“Cowork 与 Claude Cowork 共用智能体引擎”的说法有所出入。\n\nGitHub 首席产品官马里奥 · 罗德里格斯（Mario Rodriguez）也出面表示，Cowork 并未使用 Anthropic 的框架。据文章介绍，Cowork 现已迁移到 GitHub 的 Copilot 智能体运行时，模型层面则仍由 Claude 与 OpenAI 的 GPT 模型共同驱动。\n\n该媒体还指出微软今年发布的关于 Cowork 团队的帖子使用了不同的描述方式：\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-19T06:19:35.466Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
