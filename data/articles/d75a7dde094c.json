@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "d75a7dde094c",
+    "title": "填密码不用再戳屏幕确认，iOS 27.4 拟为苹果 iPhone Duo 带来“无感”自动填充",
+    "url": "https://www.ithome.com/1/044/371.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/044/371.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 19 日消息，开发者 @itspdfu 今天（12 月 19 日）在 X 平台发布推文，爆料称在 iOS 27.4 首个 Beta 开发者预览版中，苹果公司正在优化 iPhone Duo 的密码自动填充体验。\n\n当前 iPhone Duo 在使用密码自动填充时，需要分两步操作。自动填充建议出现后，用户要先点击“填充密码”按钮，再用 Touch ID 验证，验证通过后才会填入账号密码。\n\n而根据最新曝光的演示动画，苹果在 iOS 27.4 中简化该流程，自动填充建议出现后，系统会立即调起 Touch ID 验证，用户不用再点“填充密码”，把手指放在传感器上即可完成填充。IT之家附上演示视频如下：\n\n据爆料者 pdfu 披露，该功能的代码标志位为 LocalAuthentication/TouchIDSpinner，目前仍处于禁用状态，尚未向用户开放。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-19T01:08:05.933Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
