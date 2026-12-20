@@ -8,10 +8,10 @@
     "sourceId": "https://www.ithome.com/1/044/637.htm",
     "category": "general",
     "summary": "",
-    "content": "",
+    "content": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方客户端，旨在替换暴雪官方 Battle.net 桌面启动器，让 Linux 用户无需运行 Windows 版客户端即可下载、安装和更新暴雪游戏。\n\n据介绍，OpenBattlenet 完全使用 Rust 语言从零编写，能够直接与暴雪的内容分发基础设施通信，支持下载、安装及更新游戏。不过，游戏本身仍然需要通过 umu-launcher 和 Proton 运行，以实现 Windows 游戏在 Linux 系统上的兼容性。\n\n除了管理游戏库外，OpenBattlenet 还支持导入用户已经安装的游戏、浏览暴雪商城，以及针对不同游戏单独选择 Proton 版本。\n\n值得注意的是，该客户端甚至支持安装初代《暗黑破坏神 2》及其资料片《毁灭之王》，前提是用户的暴雪账号已经关联对应的 CD-Key，目前这两款经典游戏均未提供通过暴雪官方启动器安装的选项。\n\n不过，由于暴雪最终用户许可协议禁止未经授权的第三方客户端连接其平台，而 OpenBattlenet 尚未获得暴雪授权。因此，所有需要直接连接暴雪登录服务器的功能默认处于关闭状态。\n\n从保守方案来开，用户当前可以通过 OpenBattlenet 自有管理、安装、更新和启动游戏，但必须在进入游戏后单独登录。若用户接受可能的账号被封风险，手动启用可选的服务器连接功能，则可以解锁完整社交体验（支持好友列表、在线状态显示、私信、语音聊天、群组对话功能），并可实现《魔兽世界》《暗黑破坏神 4》等游戏自动登录。\n\n目前，OpenBattlenet 仍处于早期开发阶段，部分功能尚未经过充分测试。项目源代码及编译指南已经发布在 GitHub 上，采用 GPL-3.0-or-later 开源许可证，IT之家附项目地址（https://github.com/GloriousEggroll/openbnet）。\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-19T23:24:41.614Z",
+    "publishedAt": "2026-12-20T02:14:38.011Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }
