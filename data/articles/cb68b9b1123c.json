@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "cb68b9b1123c",
+    "title": "Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进",
+    "url": "https://www.ithome.com/1/044/786.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/044/786.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 20 日消息，谷歌 DeepMind 工程师 Philipp Schmid 昨日在 X 平台发文，谈及多款 Gemini 模型的定位，并透露团队正改进模型命名方式。\n\n据IT之家此前报道，谷歌本周发布 Gemini Helium 模型，该产品主打高并发工作流、低成本，接替此前推出的 Gemini 4 Hydrogen。由于谷歌接连使用化学元素命名 AI 模型，且没有任何排列关系，部分开发者开始吐槽称，这些名称很难让人判断出哪个模型更强 / 成本更低。\n\nPhilipp Schmid 表示，目前 Gemini 系列模型的定位是这样的：\n\nGemini Helium（氦）：快速处理日常智能体任务及聊天。\n\nGemini Neon（氖）：编程及复杂工作。\n\nGemini Carbon（碳）：需要长时间深入调试的任务。\n\nGemini Titanium（钛）：前沿网络安全任务（通过 Fairwind 提供）\n\n这名工程师还透露，为了让模型名字更加简洁，谷歌特意去掉了 Gemini Helium 中间的“4”。公司还在调整命名逻辑，很快就会变得更加容易理解。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-20T14:45:42.026Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
