@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "8779b279304b",
+    "title": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU",
+    "url": "https://www.ithome.com/1/044/884.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/044/884.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 21 日消息，博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行。\n\n开发者表示，目前移植工作已经实现 GPU 驱动，能够正常调用 GPU，不过尚未针对图形性能进行专门优化，后续还需要进一步完善相关工作，待项目成熟后将向社区开源。\n\n值得一提的是，该开发者此前还在今年 9 月发布过一个诺基亚 N9 模拟器项目，同样围绕 MeeGo Harmattan 系统展开研究。项目基于 QEMU，实现了有限的 EGL / GLES 图形接口桥接、显示旋转、输入处理及异步关闭支持，并提供可选的 Linux OSMesa 渲染方案和 Godot 原生前端。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-21T01:35:04.268Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
