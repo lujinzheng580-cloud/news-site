@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "a1f0d0ef9db0",
+    "title": "消息称 DeepSeek 将首次向普通用户收费，采用按量计费",
+    "url": "https://www.ithome.com/1/045/360.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/045/360.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 21 日消息，晚点 LatePost 今晚爆料，DeepSeek 即将在网页和 App 端推出付费功能。不同于主流 AI 助手普遍采用的订阅制，DeepSeek 选择了按量计费。\n\n网页和 App 端默认免费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考 DeepSeek API 的价格。付费用户后续还可获得其他权益。\n\n这将是 DeepSeek 成立以来，首次向网页和 App 端的普通用户提供付费服务。此前，DeepSeek 主要通过面向开发者的 API 调用收费。\n\nIT之家附 DeepSeek 模型 API 价格如下：",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-21T17:48:38.688Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

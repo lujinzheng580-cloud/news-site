@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "95d93ccf1201",
+    "title": "英特尔 CEO 陈立武：单一客户已承诺采购近 22 亿美元 Crescent Island GPU",
+    "url": "https://www.ithome.com/1/045/326.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/045/326.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 21 日消息，据科技媒体 Wccftech 今天报道，英特尔近期披露下一代 Crescent Island GPU 的详细信息，该系列产品最高配备 32 个 Xe3P 核心及 512GB 显存，面向数据中心场景。\n\nIT之家从原报道获悉，英特尔上一次面向数据中心推出的同类产品是 Gaudi，当时号称能够与英伟达 Hopper 展开竞争。然而英特尔此后一直没能取得重大突破，对手英伟达、AMD 的产品已经领先了好几代。\n\n英特尔 CEO 陈立武近期表示，某单一客户已承诺采购价值约 22 亿美元（IT之家注：现汇率约合 147.58 亿元人民币）的 Crescent Island GPU。外媒 Calcalistech 随后表示，第二家超大规模客户也有望跟进。\n\n英特尔曾在此前暗示，Crescent Island GPU 的市场需求十分旺盛。该产品目前计划 2027 年初进入产能爬坡。\n\n此外，Crescent Island 选用 LPDDR5X 内存而非 HBM，有望降低内存采购难度。虽然 LPDDR5X 无法实现 HBM 同等带宽，但能够实现更大的容量，并帮助英特尔降低成本。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-21T17:48:38.688Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
