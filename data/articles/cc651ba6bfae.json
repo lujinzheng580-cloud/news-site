@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "cc651ba6bfae",
+    "title": "英伟达开源电脑操作智能体框架 NOCA：从模型外部限制 AI 权限",
+    "url": "https://www.ithome.com/1/045/055.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/045/055.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 21 日消息，英伟达今日宣布开源其 Computer Use Agent 研究框架“NVIDIA Open Computer Agent”（NOCA）。该项目以 Apache License 2.0 许可证分发，允许研究人员测试和比较五种管控机制，通过模型之外的程序限制智能体权限和操作。\n\n据介绍，NOCA 是一个开源研究框架，旨在研究如何安全使用跨桌面应用、浏览器和终端操作计算机的 AI 智能体。在该框架中，智能体被放在 OpenShell 沙箱中运行，负责操作目标计算机的桌面、浏览器和 Shell。\n\n同时，该框架定位为实验性工具包，并非面向普通消费者的产品。人工审批、执行结果核实及基于证据判定任务完成这三项管控机制仅在 NOCA 原生环境下生效。通过其他智能体或 Lite 模式调用相同控制器时，沙箱和主机端的管控机制仍然有效，但不包含上述三项保护措施。\n\n此外，NOCA CLI 支持 AMD64 或 ARM64 架构、具备 systemd 用户会话的 Linux 系统，或者搭载苹果自研芯片（Apple Silicon）、具备 launchd 用户会话的 macOS 系统。\n\nWindows 平台仅支持通过 WSL 2 运行 Linux 版 CLI 作为控制端。由于 NOCA 未内置模型权重，用户需要自行提供兼容 OpenAI API 的模型服务端点，用于任务规划和执行。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-21T07:56:18.492Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
