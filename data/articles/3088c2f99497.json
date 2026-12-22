@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "3088c2f99497",
+    "title": "OpenWrt 25.12.7 发布：修复 CVSS 9.8 分严重漏洞，无需登录即可尝试获取 root 权限",
+    "url": "https://www.ithome.com/1/045/951.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/045/951.htm",
+    "category": "general",
+    "summary": "",
+    "content": "",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-22T14:54:34.924Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
