@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "63f44276fddd",
+    "title": "告别龟速拷贝：Linux 7.5 修复 FAT32 写入短板，廉价 U 盘传输提速 2~3 倍",
+    "url": "https://www.ithome.com/1/045/559.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/045/559.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 22 日消息，科技媒体 phoronix 昨日（12 月 21 日）发布博文，报道称 Linux 7.5 内核社区已合并针对 FAT32 的优化，初步测试结果显示廉价 U 盘的写入速度可提升 2 至 3 倍。\n\n在现有 Linux 发行版中，使用廉价 U 盘拷贝大文件时，进度条往往走得特别慢。其背后的主要原因是 FAT32 格式 U 盘常以 flush 选项挂载（UDisks 的默认设置），而该模式下，FAT 驱动不会为正在回写的文件设置 I_SYNC 标志。\n\nIT之家援引博文介绍，I_SYNC 标志主要用于告诉内核，某个 inode（即文件在内核中的记录）正处于回写状态。\n\n标志缺失后，内核无法判断这个文件是否已经在写出。于是，后台刷新线程（flusher）会继续向该 inode 写入数据，而文件关闭时触发的刷新操作（flush on close）也会同时写入同一个文件。\n\n由于两条写入路径相互重叠、彼此干扰，导致写入请求变得零碎，拖慢了廉价 U 盘的整体写入速度。\n\nBryanna Marihugh 和 OGAWA Hirofumi 在 AI 的帮助下，撰写了该补丁，通过新增一个辅助函数（helper），确保回写时正确设置 I_SYNC，让两者不再并发写入同一个文件。\n\n根据测试结果，向 PNY USB 3.0 U 盘拷贝 3 GiB 文件，速度从 6.8 至 9.1 MB/s 升到 17.2 至 18.0 MB/s。平均写入请求从 293 KB 增至 984 KB。\n\nIT之家查询补丁介绍，文中并未明确定义廉价 U 盘，并表示高端 U 盘在该优化下没有明显变化。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-22T06:58:08.308Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "e01746ae5f11",
+    "title": "微软承认部分未经测试的驱动已流入你的 Win11 电脑，明年封堵认证漏洞",
+    "url": "https://www.ithome.com/1/045/536.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/045/536.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 22 日消息，科技媒体 Windows  Latest 昨日（12 月 21 日）发布博文，微软承认由于某个漏洞，部分未通过 Windows 更新兼容性测试的驱动程序，已经流入消费者的 Windows 11 电脑，而且这些驱动还带有微软的数字签名。\n\nIT之家援引博文介绍，该漏洞出现在“认证签名”（attestation signing）上，这种签名不等于通过 Windows 认证，原本供开发者在正式测试前试用驱动，只能确认驱动的发布者，以及软件包未被篡改。\n\n微软早在 2023 年就告知开发者，这类签名的驱动不会通过 Windows 更新推送给公众。不过微软发现部分 OEM 存在滥用“认证签名”行为，远远超出了测试范围，会把这类驱动捆绑在应用软件里，甚至会直接预装在新电脑上。\n\n微软已要求电脑厂商检查出厂预装的 Windows 镜像和自家更新渠道，新规将从 2027 年下半年生效。\n\n新规要求面向公众的新驱动，无论通过何种方式送达，都必须通过 Windows 硬件实验室工具包（HLK）测试，并经 Windows 硬件兼容性计划（WHCP）签名。若开发者持续违规分发，微软可能取消其认证签名权限。\n\n《微软收紧 Win11 驱动签名：2027 年下半年起须获 WHCP 认证》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-22T06:58:08.312Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "271ad82c7d54",
+    "title": "基于 seL4 微内核与摩托罗拉硬件，99 美元 Violet phone 发布",
+    "url": "https://www.ithome.com/1/045/541.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/045/541.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 22 日消息，Violet 近日发布了定价 99 美元（IT之家注：现汇率约合 664.5 元人民币）的 Violet phone 智能手机。该设备并未选择包括 Linux 在内的任何一种相对主流的移动端操作系统，而是搭载了基于 seL4 微内核的自有 VioletOS。\n\nIT之家了解到，seL4 号称世界上全球安全性最高、运行速度最快的操作系统内核，其行为合规性通过形式化数学证明。从内核到操作系统再到应用程序，VioletOS 全面开源，拥有广阔的个性化定制空间。\n\nViolet phone 在硬件上基于摩托罗拉 Moto G Play (2024)，搭载高通骁龙 680 移动平台，配备 4GB 内存、64GB 存储，拥有 6.5\" HD+ 90Hz 显示屏，集成 5000mAh 电池，提供 50MP 后摄、8MP 前摄，支持 4G、Wi-Fi、蓝牙，还提供 3.5mm 音频插孔。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-22T06:58:08.311Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
