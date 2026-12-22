@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "1c38c24e9591",
+    "title": "微软 Win11 26H1 28120.3816 预览发布：新版搜索一步搞定算术、单位换算等",
+    "url": "https://www.ithome.com/1/045/417.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/045/417.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 22 日消息，微软昨天（12 月 21 日）发布博文，邀请 Experimental (26H1) 频道的 Windows Insider 项目成员，测试适用于 Windows 11 26H1 的预览版更新，版本号升级为 Build 28120.3816。\n\n本次推送是 Windows Insider 团队 2026 年的最后一个预览版本，完成了上周面向 Beta、Beta (26H1)、Experimental、Experimental (Future Platforms) 全通道的版本布局，未来数周 Insider 团队将进入假期休整，筹备 2027 年的预览版本更新。\n\nIT之家附 Windows 11 本次版本核心更新改进如下：\n\n讲述人现在可以通过可刷新盲文显示器读取实时字幕内容，帮助聋盲用户更独立地跟进会议、课堂与实时对话。\n\n用户可以按照自身节奏浏览字幕、回溯查看历史行，并通过快捷指令在讲述人输出与实时字幕输出之间快速切换。\n\n蓝牙低功耗音频设备现在可以在调用设备麦克风的同时保持全范围立体声保真度，用户在游戏语音、语音通话、使用语音输入、与 Copilot Chat 进行语音对话时，依然可以获得优质的音频音质，无需在音频清晰度与麦克风可用性之间妥协。\n\n新版 Windows 搜索体验继续下放更多便捷能力，用户无需跳转应用即可直接在搜索框内完成计算、单位换算，还可以通过新增的快捷操作项，以管理员身份打开终端或命令提示符、连接 VPN、调整任务栏位置，直接从搜索入口完成常用系统操作。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-22T00:20:20.580Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

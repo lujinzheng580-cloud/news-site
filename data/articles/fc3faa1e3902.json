@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "fc3faa1e3902",
+    "title": "微软晒 Win11 今年改进：8GB 内存 PC 多任务提速 40%、任务栏支持四边贴靠等",
+    "url": "https://www.ithome.com/1/045/425.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/045/425.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 22 日消息，微软昨天（12 月 21 日）发布博文，由 Windows + Devices 事业部执行副总裁 Pavan Davuluri 代表 Windows Insider 社区负责人团队，向全年参与预览测试、提交反馈的 Windows Insider 成员致谢，同时回顾 2026 年 Windows 11 的核心改进与社区联动成果。\n\nPavan 提到，2026 年 3 月他在西雅图首场 Insider 见面会前夜发布了关于 Windows 质量承诺的博文，Insider 用户坦诚提出意见、持续贡献反馈，推动团队达到更高标准。\n\n他从全年的社区反馈中总结出三个核心方向：可靠的 PC 体验、更精细的定制化体验、更紧密的开发者与用户连接。\n\nIT之家附 2026 年 Windows 11 改进进展如下：\n\n微软以性能和可靠性为优先目标推进改进，目前 Windows 整体响应速度最高提升 20%；通过内存优化，8GB 内存设备的多任务处理速度最高提升 40%。\n\n同时微软强化了内核与驱动、文件资源管理器以及日常应用的稳定性。根据此前官方测试，多任务场景下系统占用内存增长最高减少 900MB，8GB 设备上的小组件仅在打开时加载，关闭状态可节省约 200MB 内存，Edge 非活动标签页 15 分钟后进入休眠状态。\n\n任务栏现已支持放置在屏幕顶部或侧边，同时新增更小尺寸的任务栏选项，适配小屏设备；\n\n搜索功能进一步精简冗余元素，优先展示用户内容，提升搜索速度与结果相关性；\n\n系统更新适配用户日程安排，减少不必要的重启打扰。\n\n此外开始菜单支持大小切换、隐藏用户名与头像等自定义选项。\n\n2026 年的 Insider 线下见面会从西雅图起步，扩展至旧金山、纽约、伦敦、柏林、布拉格、科隆、海得拉巴、台北等城市。\n\n其中 10 月的纽约站吸引了超过 100 名 Insider 参与，是规模最大的一场线下活动。曾参与西雅图首场见面会的 Pedro Pomare 近期与 Pavan、Navjot Virk 共同录制了本年度最后一期 Inside Windows 节目，代表社区提出疑问。\n\n为答谢 Insider 成员的贡献，微软在 Microsoft Store 上架了专属 Windows Insider 壁纸，提供浅色和深色两个版本；同时反馈中心 Feedback Hub 正在逐步推送专属成就徽章，供参与项目的 Insider 领取。\n\n微软表示，2027 年将继续聚焦质量与基础体验，将 Windows 打造成最安全的平台，打磨适配所有用户的精细体验，同时继续举办 Windows Insider 线下见面会。\n\nPavan 提到，多数普通 Windows 用户不会安装预览版或提交反馈，只会感受到自己的 PC 运行更流畅，而正是 Insider 的贡献推动了这些改进落地。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-22T00:20:20.581Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
