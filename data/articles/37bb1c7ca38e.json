@@ -11,7 +11,7 @@
     "content": "IT之家 12 月 23 日消息，继 Geekbench 4 和 Geekbench 5 之后，英特尔酷睿 Ultra 9 4950K 最新的 Geekbench 6.7 跑分也已经流出，单核成绩达到 3695 分，多核成绩为 23804 分。\n\n该处理器采用 8 个性能核（P-Core）、16 个能效核（E-Core）和 4 个低功耗能效核（LP E-Core），共计 28 核；处理器基础频率为 3.4GHz，最高睿频达 5.4GHz，并配备 36MB L3 缓存。\n\nWccftech 对比了 AMD 和英特尔现有旗舰 CPU，结果显示 Ultra 9 4950K 的单核成绩较英特尔现款旗舰 Ultra 9 285K 高约 22.2%，较 AMD R9 9950X3D 高约 17.4%。\n\n多核测试方面，Ultra 9 4950K 获得 23804 分，未能体现出明显优势。Wccftech 指出，Geekbench 对高核心数量处理器的性能扩展存在一定局限，因此单次跑分尚不足以全面反映处理器的多核性能。\n\n此次测试使用的是英特尔 Nova Lake-S 参考评估主板，测试结果虽然已被 Geekbench 标记为有效，但处理器仍处于上市前阶段，实际性能可能受到主板、BIOS、固件及测试环境等因素影响。IT之家后续将保持关注。\n\n《英特尔酷睿 Ultra 9 4970K BFC 处理器跑分曝光，单核较 285K 高约 19.7%》\n\n《英特尔酷睿 Ultra 9 4950K 早期 CPU 跑分曝光：单核已超越 285K》\n\n《英特尔酷睿 Ultra 9 4950K 现身 Geekbench AI：28 核、基础频率 3.4GHz》",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-23T14:48:56.798Z",
+    "publishedAt": "2026-12-23T20:32:11.166Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }

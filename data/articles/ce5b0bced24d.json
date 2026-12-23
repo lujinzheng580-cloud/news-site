@@ -11,7 +11,7 @@
     "content": "IT之家 12 月 23 日消息，商汤科技今日正式发布轻量级开源全模态决策与定位模型商汤日日新 SenseNova Decision 4B。\n\n据介绍，SenseNova Decision 模型更专注于信息理解、判断和决策，能够根据输入的文本、图像等信息，快速输出判断结果、分类选项、目标位置或操作指令，核心特点是：快、准、便宜。\n\n快：毫秒级响应，直接输出决策结果，减少冗长的文本生成过程。\n\n准：具备较强的语义理解和判断能力，支持开放语义分类、目标检测等任务。\n\n便宜：4B 轻量级模型，支持消费级显卡本地部署，API 调用成本低。\n\n在 Decision Index 0.4.1 中，SenseNova Decision 4B 综合得分达到 77.41，视觉决策成绩在同量级模型中位居全球第一，超越 TypeSafe Jev 1.14、Google Gemini Decision 1 与 OpenAI GPT-6 Luna 等国际主流闭源决策模型。还以更小参数完成对 27B–31B 模型的跨级超越。\n\n另外，模型采用统一的单步多模态决策架构，通过专用决策读出头直接输出候选概率分布，并由定位分支直接回归图像坐标和视频时间区间，无需经历自回归解码过程，从而降低推理延迟和显存开销。\n\n在架构设计上，模型通过混合注意力机制兼顾长上下文处理与全局语义理解，并结合教师监督蒸馏、概率校准和多任务解耦训练，进一步提升决策准确性与置信度可靠性。\n\n在开源权重单卡本地部署测试中，SenseNova Decision 4B 的文本决策中位耗时为 41 毫秒，视觉决策中位耗时为 125 毫秒，并支持最长 256K 上下文。模型在文本与视觉任务上的期望校准误差（ECE）分别为 2.28% 和 2.64%，能够为业务系统提供更可靠的置信度参考，支持自动放行、拦截或转交人工复核等决策流程。\n\n在部署层面，商汤同步开源了 16-bit 和 8-bit 量化版本，并支持一键部署。在模型精度基本持平的情况下，8-bit 量化版本仅需 6.2GB 显存即可加载，可在 Mac mini 系列设备，RTX 3060 8GB 以上显存消费级显卡上实现本地部署与运行。\n\n而在 Decision Index 0.4.1 公开评测中，SenseNova Decision 4B 综合得分为 77.41，其中文本决策得分 75.80，视觉决策得分 79.02。在工具与自动化、检索与分类、语言理解、知识与推理四大维度，分别取得 90.15、77.28、77.60 和 65.30 分，均领先于参与对比的国际主流闭源决策模型。\n\nSenseNova Decision 4B 全面开源：开源 4B 模型全量权重与代码仓库，公开推理代码与官方评测复现脚本；可单卡私有化部署，数据全程不出域，免去公网往返延迟。IT之家附地址如下：\n\nGithub：https://github.com/OpenSenseNova/SenseNova-Decision/tree/main\n\nHF: https://huggingface.co/sensenova/SenseNova-Decision-4B\n\nHF-GGUF: https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-23T14:48:56.797Z",
+    "publishedAt": "2026-12-23T20:32:11.165Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }
