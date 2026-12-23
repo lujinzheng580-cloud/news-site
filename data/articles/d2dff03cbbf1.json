@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "d2dff03cbbf1",
+    "title": "苹果疑似已停止为 iOS 26 提供安全更新，官方尚未证实",
+    "url": "https://www.ithome.com/1/046/024.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/046/024.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 23 日消息，据 MacRumors 当地时间 12 月 22 日报道，苹果似乎已经停止为 iOS 26 提供安全更新，仍在使用该系统的 iPhone 用户，今后可能需要升级至 iOS 27 才能获得最新的安全补丁。\n\n苹果于当地时间 12 月 21 日（北京时间 12 月 22 日）面向 iPhone 11 及更新机型发布了 iOS 27.3.1，同时为 iPhone XS、iPhone XS Max 和 iPhone XR 推送了 iOS 18.7.13。这两个版本均修复了一项可能导致攻击者拦截网络流量的安全漏洞。\n\n部分老款 iPad 也通过 iPadOS 26.7.5 获得了相同的安全补丁。然而，这已经是苹果连续第二周没有为运行 iOS 26 的 iPhone 提供相应的安全更新。\n\nIT之家查阅苹果官方安全更新列表发现，iOS 26 系列的最新版本仍停留在六周前的 11 月 9 日（北京时间 11 月 10 日）发布的 iOS 26.7.3。\n\niPadOS 26.7.4 和 iPadOS 26.7.5 的支持设备列表中包含完全相同的 14 个硬件标识符，全部对应五款支持 iPadOS 26、但无法升级至 iPadOS 27 的 iPad 的不同版本。\n\n相比之下，苹果在推出 iOS 27 时并未淘汰任何一款 iPhone，所有支持 iOS 26 的 iPhone 均可升级至 iOS 27。\n\n值得注意的是，苹果在当地时间 12 月 14 日（北京时间 12 月 15 日）发布的最初版安全公告中，曾明确列出 iPhone 11 及更新机型可以安装 iOS 26.7.4。然而，多名 MacRumors 论坛用户反馈，在“设置 → 通用 → 软件更新”中并未找到该版本。\n\n12 月 16 日，苹果从安全公告中删除了所有涉及 iPhone 的内容。不过，在单独发布的 iOS 26 更新说明页面中，苹果至今仍标注 iOS 26.7.4“为你的 iPhone 提供了安全性修复”。\n\n目前，苹果尚未正式确认未来是否还会为 iOS 26 提供安全更新。 去年 12 月，苹果也曾停止向能够升级至 iOS 26 的 iPhone 提供 iOS 18 更新，但今年 4 月又为防范 DarkSword 漏洞利用工具带来的安全威胁，破例推送了一次安全更新。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-23T00:49:15.804Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

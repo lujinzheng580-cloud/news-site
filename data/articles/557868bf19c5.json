@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "557868bf19c5",
+    "title": "Claude AI 支持自己输密码了，苹果 iPhone 和 Mac 端上线网页自动登录功能",
+    "url": "https://www.ithome.com/1/046/017.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/046/017.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 23 日消息，Anthropic 今天（12 月 23 日）发布博文，宣布在苹果 iPhone 和 Mac 设备上，以 Beta 预览形式为 Claude 及 Claude Duet 推出保存登录信息功能。\n\nIT之家曾于 12 月 17 日报道，Anthropic 推出“使用 Claude 登录”（Signing in with Claude）功能，让用户直接使用 Claude 账号注册或登录第三方网站、应用或插件，首批支持 22 款插件。\n\n而本次推出的保存登录信息功能实现相反操作，可以让 Claude 替你登录别的网站。当任务需要登录网站时，Claude 可以调用用户事先保存的用户名和密码，自动完成登录并继续执行任务。\n\n在安全机制上，该功能默认要求用户通过 Passkey 逐次批准每一次登录。Anthropic 建议，仅使用苹果设备的用户将 Passkey 存放在苹果“密码”应用中。用户也可以为特定网站开启“始终允许”，让 Claude 无需事先询问即可登录。\n\n该功能目前以 Beta 测试版形式向美国地区的 Claude Pro、Max 和 Ultra 订阅用户开放，支持 Mac 与 iOS 平台。\n\n《对标谷歌、苹果，Anthropic 推出 Claude 一键登录功能》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-23T00:49:15.805Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
