@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "ec9e465d19e0",
+    "title": "Anthropic Claude 5.6 取消格式保证，AI 失败请求照样扣你的钱",
+    "url": "https://www.ithome.com/1/046/092.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/046/092.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 23 日消息，科技媒体 Notebookcheck 昨日（12 月 22 日）发布博文，报道称 Anthropic 近日更新了结构化输出（Structured Outputs）文档，Claude 5.6 不再保证 JSON 输出，失败的请求照样收费。\n\n根据文档表述，在 Claude 5.5 后续模型上，输出可能无法匹配开发者预设的模式。该变化从 Claude 5.6 系列模型开始，暂不影响 Claude 5.5、Fable 5.2 和 Mythos Preview 模型。\n\nIT之家注：结构化输出是大模型 API 的一项功能，让模型严格按开发者给定的模式（Schema）生成内容，便于程序直接读取，不会出错。\n\n在工作原理上，开发者先用“模式”（Schema）描述想要的结构，包括有哪些字段、各是什么类型、哪些必填、哪些只能取预设值，模型生成内容时必须遵守这份描述。\n\n而根据最新官方文档，Anthropic 不再为 Claude 5.6 系列以及后续模型提供“格式保证”，因此在后续模型调用中，可能出现空响应、残缺 JSON。在遇到错误后，开发者要自己校验每次输出，并承担失败请求的费用。\n\n根据文档内容，模型未能遵循开发者要求的模式后，API 调用仍会把请求报告为“成功”，只在响应里附带“schema_enforcement_failed”标记。\n\n应用可能因此收到空响应、写了一半的 JSON，或丢失工具调用，排在后面的操作也会一并中断。官方 SDK 不会自动重试，也不会清楚提示原因，开发者只能逐条人工检查。\n\n在报错方面，不同平台的表现可能存在差异，Amazon Bedrock 会直接拒绝错误调用，通过 OpenAI 兼容方案运行的应用则被误报为“长度达到上限”。\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-23T07:00:28.380Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

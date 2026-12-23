@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "44a930375918",
+    "title": "揭秘 Anthropic“育儿经”：精筛 Claude AI 训练数据，专防它对东家产生敌意",
+    "url": "https://www.ithome.com/1/046/097.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/046/097.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 23 日消息，科技媒体 The Decoder 昨日（12 月 22 日）发布博文，报道称根据 Anthropic 在其系统卡片中披露的细节，训练数据过滤类别包含“可能导致 Claude 与 Anthropic 对立的内容”。\n\nIT之家注：系统卡片（System Card）是 AI 公司随模型发布的一份技术说明文档，用来公开模型的能力、训练方式、安全测试结果和已知局限。\n\n根据系统卡片显示，Anthropic 在筛选训练数据时，专门设了一个类别，叫“可能导致 Claude 与 Anthropic 对立的内容”。在训练 AI 模型过程中，训练数据就像它要读的书，读什么、不读什么，会直接影响它日后怎么想、怎么说。\n\n该消息一经披露，社交媒体上随即出现不少质疑。批评者认为，这段表述意味着 Anthropic 在训练数据中剔除了针对自身的负面内容，Claude 对公司的看法可能因此被潜移默化地“带偏”，变得更偏向公司。\n\n对此，Anthropic 研究员塞缪尔 · 马克斯表示，这种解读并不准确。他介绍说，在进行过滤之前，团队发现部分数据疑似由大语言模型生成，而这些模型是被人为引导的，目的是影响未来使用这批数据训练的 AI 的观点。\n\n官方表示过滤器主要拦截这类带有操纵意图的 AI 生成文本，并强调公司无意过滤人类撰写的批评意见。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-23T07:00:28.380Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
