@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "b956e03727fd",
+    "title": "用 CPU 运行图形任务：谷歌开源 VROOOM Vulkan 驱动，支持 Linux 和 Android",
+    "url": "https://www.ithome.com/1/047/200.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/047/200.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 24 日消息，谷歌开源了一款名为 VROOOM（Vulkan Rust Out-of-Order Machine）的全新 Vulkan 驱动，完全采用 Rust 编写，不依赖 Mesa 图形库，能够利用 CPU 执行图形渲染任务。\n\nVROOOM 目前以 Apache 2.0 协议开源，项目代码及架构设计文档已发布在 GitHub 上。\n\nVROOOM 定位为面向 64 位平台的 Vulkan 1.4 软件实现，支持 Linux 和 Android 环境，目标处理器包括 x86_64 和 ARM64。\n\n与 Mesa 项目旗下的 Lavapipe CPU Vulkan 驱动不同，VROOOM 不依赖 Mesa 或其他大型图形库，仅使用少量 C 代码实现 Wayland 和 XCB 窗口系统接口。\n\n在技术实现上，VROOOM 使用 Cranelift 编译器后端，将 SPIR-V 着色器和采样器代码通过即时编译（JIT）转换为 CPU 原生指令，并利用 SIMD 指令加速计算。项目采用直接线程化的命令缓冲调度方式，配合乱序多核执行调度器，将渲染任务分配给多个 CPU 核心并行处理。\n\n处理器指令集方面，项目针对 x86_64 平台提供 AVX2 支持，针对 ARM64 平台提供 NEON 支持。Android 端则通过 SP-HAL（vulkan.vrooom.so）接口接入系统图形栈。\n\n根据谷歌公布的项目架构文档，VROOOM 已实现包括 4× MSAA、多渲染目标、几何着色器、Transform Feedback 在内的多项图形功能，同时支持 VK_KHR_ray_query 和 VK_KHR_acceleration_structure 等光线追踪相关扩展。\n\n谷歌列出的潜在应用场景包括在 Chromium 等浏览器中执行图形渲染，以及在缺少 Vulkan 硬件支持的设备上运行自动化图形测试。由于其采用纯软件渲染方式，即使设备没有兼容 Vulkan 的独立显卡或 GPU，也可以通过 CPU 执行相应工作负载。\n\n目前，VROOOM 的目标是实现完整的 Vulkan 1.4 规范，但项目仍在推进 Khronos Vulkan CTS 一致性测试，尚未完成正式认证。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-24T14:56:43.772Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
