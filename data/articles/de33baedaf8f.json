@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "de33baedaf8f",
+    "title": "单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
+    "url": "https://www.ithome.com/1/046/864.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/046/864.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 24 日消息，来自卡内基梅隆大学（CMU）的科研人员发布开源技术栈 FlashCUA，无需额外训练，只用一张英伟达 B300 显卡，就把开源模型 Qwen4-35B 变成了实时电脑操作智能体，端到端延迟约 100 毫秒，最高比 OpenAI 的 Skydive 快 130%。\n\nOpenAI 于 12 月 14 日发布 Skydive 电脑操作型智能体，让 AI 像真人一样点击浏览器、填写表单、订机票、操作各类软件。Skydive 底层由 GPT-6.1 Terra 驱动，把实时桌面视频和音频直接传给模型，速度比上一代快 26 倍。\n\n不过想要使用 Skydive，需要购买 OpenAI 的订阅服务，其中 Fastest 级别每月费用为 500 美元（IT之家注：现汇率约合 3,356 元人民币），且每周用量受限。\n\n不过在主流开源实现上，延迟过高是主要挑战，识别屏幕变化并点击常常要 1 秒以上。卡内基梅隆大学 Pranjal Aggarwal 和 Sean Welleck 没有改动模型权重，改为从系统和硬件层面入手，逐一解决推理流程中的瓶颈。\n\n研究团队叠加 4-bit NVFP4 量化、定制融合内核、推测解码、精简指令语言和 QUIC 增量传输等七项优化后，在 B300 上，Qwen4-35B 的解码速度超过每秒 1,019 个词元（Token），预填充速度约为每秒 10 万个词元。\n\n实测中，在 30 个目标的瞄准测试里，Qwen4-35B 平均每个目标耗时 219 毫秒，Skydive 为 504 毫秒，前者快 130%。在 OSWorld-50 多步桌面任务中，它的中位耗时为 6.36 秒，成功率为 75.8%。\n\n不过由于 Qwen4-35B 没有针对高频反馈循环做过强化训练，因此在成功率上要比 Skydive（88.3%）落后 12 个百分点以上。\n\nTurning Open-Source VLMs into Real-Time Computer-Use\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-24T07:15:29.022Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

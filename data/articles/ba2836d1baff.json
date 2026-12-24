@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "ba2836d1baff",
+    "title": "微软已修复 Office 反复登出问题，承认自家应用“打架”导致",
+    "url": "https://www.ithome.com/1/046/816.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/046/816.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 24 日消息，科技媒体 NeoWin 昨日（12 月 23 日）发布博文，报道称针对 Office 反复要求用户登录问题，微软已发布修复方案，并披露了故障的具体成因。\n\n该问题可以追溯到 12 月初，不少用户反映每次重启 Office 应用都要重新登录，登录后可正常使用，但再次重启又会被要求登录。\n\n在 12 月 22 日更新的支持文档中，微软称问题根源在于自家应用互相干扰。在 Office 应用与 OneDrive、Teams、Edge 等产品同时启动或尝试登录后，它们可能同时保存登录信息，其中一个应用的改动会覆盖另一个应用的改动。\n\nIT之家援引博文介绍，微软此前已推出过一次修复，但遥测数据显示，仍有部分用户受到影响，因此微软又发布了追加修复，涉及的版本如下：\n\nVersion 2611 (Build 16.0.20625.20254)\n\nVersion 2610 (Build 16.0.20527.20296) (Manual Update Required)\n\nVersion 2609 (Build 16.0.20430.20348) (Manual Update Required)\n\nVersion 2608 (Build 16.0.20326.20498)\n\nVersion 2602 (Build 16.0.19725.20812)\n\nVersion 2508 (Build 16.0.19127.21032)\n\nOffice Perpetual VL 2024 (Build 16.0.17932.21236)\n\n微软表示，安装更新后，用户可能还会被要求再登录一次，这属于正常现象，也是完成恢复流程的必要步骤。此后，Office 应用将不再每次启动都要求登录。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-24T07:15:29.025Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
