@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "096133c62e0d",
+    "title": "微软工程师回应“Rust 取代 C#”：属误读，非官方立场",
+    "url": "https://www.ithome.com/1/047/643.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/047/643.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 25 日消息，科技媒体 Windows  Latest 今天（12 月 25 日）发布博文，报道称微软工程师回应“C#将被 Rust 取代”，称微软仍在大力投入 C#和.NET。\n\nIT之家援引博文介绍，事件的起因是该媒体在报道微软用 Rust 重写 Win11 系统监视器 Sysmon 时，引用了一张官方的 Rust 迁移决策树图表。部分开发者认为，微软希望 C#开发者转向 Rust。\n\n开发者 Rafael Rivera 经追溯发现，这张图表来自微软 GitHub 上 RustTraining 仓库的七本教材之一《Rust for C# Programmers》。图表位于“C#与 Rust 性能对比及迁移”一章的结尾。\n\n该图表显示如果你的项目对性能要求不高，或者团队暂时没时间学 Rust，那就继续用 C#，不用折腾。除此之外，图表则建议考虑 Rust。\n\n其中，没有大量 C#旧代码的全新项目，可以从一开始就用 Rust；已经在用 C#的项目，则不必推倒重来，可以一部分一部分地慢慢换成 Rust。\n\n一名开发者在 X 上转发图表，称微软“已经迷失了方向”。对此微软高级软件工程师 Sergio Pedri 回应称，图表所说的“新项目直接使用 Rust”并非微软官方指导。\n\n他表示，微软正在大力投入 C#和.NET，Windows 中的采用也在加深，新版“运行”对话框就采用了.NET 原生 AOT 编译。\n\n他还说，如果把图表中的“考虑使用 Rust？”理解为用户本来就想用 Rust，那么图表“合理得多”，但不应解读为微软正式推荐 Rust 而非 C#。\n\n《开发者质疑微软旁落 C# 生态转向 Rust，高管回应其仍支撑核心服务》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-25T15:14:48.183Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
