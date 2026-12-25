@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "8817fe43800c",
+    "title": "黑客盯上普通 iPhone 用户，无需点击也能盗走社交账号与数字资产",
+    "url": "https://www.ithome.com/1/047/247.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/047/247.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 25 日消息，卡巴斯基安全团队（GReAT）披露，两款原本多用于针对高价值目标的 iPhone 漏洞利用工具包 Coruna 和 DarkSword，已被以牟利为目的的攻击者用来攻击普通 iPhone 用户。\n\nIT之家援引博文介绍，Coruna 和 DarkSword 两款工具原本是为情报机构打造的网络间谍工具，后来流入普通网络犯罪团伙手中，用于劫持用户的 Telegram 和 Instagram 账号。其中，Coruna 覆盖 iOS 13 至 17，DarkSword 覆盖 iOS 18。\n\n攻击门槛上，用户无需安装软件、授予权限，甚至不用点击链接，只要加载含恶意代码的网页就可能中招。攻击者利用苹果浏览器引擎 WebKit 的漏洞入侵，再借助多个漏洞逐层绕过 iOS 的系统限制。\n\n由于许多应用都调用 WebKit，不打开 Safari 也可能被感染。研究人员已观察到漏洞利用直接从 Instagram 应用内发起。\n\n被盗账号可用于发送垃圾信息、诱骗好友转账，还能继续传播恶意链接。窃取加密货币仍是主要目的，目标包括 Coinbase Wallet、MetaMask、imToken、TokenPocket、TronLink 和 Trust Wallet 等钱包。这两款间谍软件还能获取照片、文件、剪贴板、录音和钥匙串（Keychain）内容。\n\n卡巴斯基发现，部分恶意程序版本尚未完善，混有不同版本组件，还存在初始化错误和目标代码不完整等问题，推测攻击者仍在积极开发。\n\n苹果已修复相关漏洞。卡巴斯基建议用户升级到最新版 iOS，并在安装补丁后立即重启设备，以中断内存中的恶意程序。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-25T00:51:53.356Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

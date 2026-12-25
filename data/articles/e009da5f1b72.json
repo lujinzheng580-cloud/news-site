@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "e009da5f1b72",
+    "title": "160×80 像素糊到分不清垃圾桶和行人：博主整活成功将《GTA 6》游戏画面串流至验孕棒屏幕",
+    "url": "https://www.ithome.com/1/047/266.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/047/266.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 25 日消息，据外媒 Techspot 报道，一名 YouTube 博主 Morph 展示自己将 XBOX Series X 输出的《GTA 6》实时游戏画面串流至一款经过改装的 Clearblue 电子验孕棒屏幕上显示。\n\nMorph 强调，《GTA 6》实际上并非运行在验孕棒本身，而是由 XBOX Series X 负责运行。他介绍称，自己通过采集卡将主机画面传输至笔记本电脑，再利用自行开发的 MicroStream 软件压缩高清画面，并通过 Wi-Fi 将视频串流至 Clearblue 显示屏。\n\n在初期阶段，验孕棒帧率只有 0.5 FPS。Morph 表示，自己花了两天时间优化软件，才进一步改善运行表现。此外，他还对硬件进行了改装，将 Clearblue 验孕棒原有的显示屏替换为一块分辨率略高的微型彩色屏幕，达到 160 × 80 像素。\n\n目前，相应验孕棒串流游戏画面帧率已能够达到 12 FPS，不过还是较为卡顿，同时受限于屏幕分辨率，实际游玩几乎不具备可行性：游戏文字难以辨认，玩家很难区分垃圾桶和行人，甚至几乎无法判断偷来的汽车是否还行驶在道路上。\n\n当然，这一尝试还是引发了不少网络梗图：有 PC 玩家调侃，2026 年最受关注的游戏竟然能在验孕棒屏幕上显示，却迟迟没有推出官方 PC 版本。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-25T00:51:53.351Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

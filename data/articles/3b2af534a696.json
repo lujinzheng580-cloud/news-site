@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "3b2af534a696",
+    "title": "微软 Teams 陷专利侵权风波：原告硬刚要求发布永久禁令",
+    "url": "https://www.ithome.com/1/047/249.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/047/249.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 25 日消息，彭博社今天（12 月 25 日）发布博文，报道称微软旗下 Teams 视频会议平台遭 Interum Group Inc. 指控，被指侵犯虚拟课堂实时音视频流管理专利。\n\nInterum 已于当地时间 12 月 23 日星期三向美国加州北区联邦地区法院提起诉讼，指控微软公司旗下 Teams 及 Teams 教育版侵犯其专利。\n\nIT之家援引博文介绍，涉事专利名为“视频教室”（Video Class Room），发明人是 Interum 联合创始人 Vladimir Smelyansky，该公司另一位创始人是 Patricia Mathis。\n\n在诉讼文件中，原告称 Teams 的空间音频、自动调整画质、选择性传送音视频、文字聊天和权限管理用到了该专利技术。\n\n具体包括让远程参会者的声音听起来来自其画面所在方向，以及按内容类型和参会人数自动调整帧率和分辨率。Interum 请求法院颁发永久禁令，并要求不低于合理许可费的损害赔偿。报道称 Interum 此前已就同一专利起诉 Zoom。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-25T00:51:53.355Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
