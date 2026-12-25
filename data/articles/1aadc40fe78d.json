@@ -8,10 +8,10 @@
     "sourceId": "https://www.ithome.com/1/047/745.htm",
     "category": "general",
     "summary": "",
-    "content": "",
+    "content": "IT之家 12 月 25 日消息，Android Authority 昨日对 Spotify 安卓版 9.2.14.1973 应用解包发现，Spotify 正在开发一项名为 Library Doctor（曲库医生）的新功能。\n\n该功能能够扫描用户的播放列表，帮助用户清理音乐库中的闲置、空白及重复的播放列表，并允许用户选择删除或将其移动至指定文件夹。\n\n目前，用户需要手动启用该功能。进入页面后，系统会介绍相关功能，用户点击“Scan your playlists”（扫描播放列表）即可启动扫描。\n\n扫描完成后，系统会将结果分为 Forgotten（已遗忘）和 Ghost towns（空）两个类别。前者主要是收录用户已收藏、但过去三年内没有播放过的播放列表，同时显示每个列表的累计播放次数。\n\nGhost towns 类别则针对用户自行创建、过去三年内没有播放记录的播放列表，并显示其中包含的曲目数量。用户可以点击具体播放列表查看详细内容，再决定是否进行清理。\n\n此外，Ghost towns 页面还提供年份滑块，方便用户按创建时间筛选较早的播放列表，最远可以查看六年前的内容。\n\n在清理方式上，Library Doctor 允许用户删除选中的播放列表，也可以将其移动至其他文件夹。用户既可以选择已有文件夹，也可以新建文件夹。IT之家注意到，Spotify 还会中正式应用更改前向用户展示预览，供用户确认最终操作。",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-25T15:14:48.177Z",
+    "publishedAt": "2026-12-25T20:40:03.935Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }
