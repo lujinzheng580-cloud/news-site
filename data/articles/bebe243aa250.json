@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "bebe243aa250",
+    "title": "用户反馈 Win11 自带“图形工具”可选功能导致 KB5143899 更新失败，卸载后恢复正常",
+    "url": "https://www.ithome.com/1/047/929.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/047/929.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 26 日消息，据 Neowin 今日报道，有用户发现，Windows 11 中一项可选功能，可能导致系统更新安装失败。\n\n这名用户此前尝试安装 2026 年 12 月 Windows 更新 KB5143899 时，连续遭遇安装失败，系统报错 0x800f081f。\n\n在尝试多种修复方法均无效后，该用户通过分析系统日志，发现微软的 Graphics Tools（图形工具）功能可能与更新故障有关。关闭该功能并重启电脑后，原本一直安装失败的更新包顺利完成安装。\n\n据介绍，为解决问题，该用户曾先后尝试从微软更新目录手动下载补丁、使用 PowerShell 和 DISM 命令安装、在安全模式下执行更新，以及运行 SFC 和 DISM 系统修复命令，但均未能解决问题。\n\n随后，该用户开始检查 Windows 组件服务日志（CBS）。通过分析日志，他发现系统更新过程中有两个组件无法正常匹配，分别是 Microsoft-Windows-DirectML-Debug 和 Microsoft-Windows-DirectX-DXGIDebug。\n\n这两个组件被请求的版本均为 10.0.26100.1，但用户系统中实际上已经安装了更新版本。进一步查询后，该用户发现，这两个组件包含在微软的 Graphics Tools 功能包中。\n\nGraphics Tools 是 Windows 11 提供的一项可选功能，主要面向 DirectX 应用和游戏开发人员，提供图形调试、帧分析及 GPU 使用情况监控等工具。开发者可以利用这些功能追踪 Direct3D 调用、排查渲染问题、分析程序性能，以及定位 CPU 或 GPU 性能瓶颈。\n\n微软官方文档明确表示，普通用户通常不需要安装这一功能。微软给出的建议是不要主动安装，只有特定用户在 Visual Studio 安装过程中选择某些可选组件时，才可能需要它。\n\n找到这一线索后，该用户进入 Windows 11 的“设置” → “系统” → “可选功能”，卸载 Graphics Tools，随后重启电脑，再次使用 DISM 安装 KB5143899。这一次，更新顺利完成安装。\n\n值得注意的是，KB5143899 是一项重要的带外（OOB）安全更新，涉及修复已遭利用的 NemesIIS 安全漏洞。对于需要及时部署该补丁的用户而言，更新安装失败可能带来额外的安全风险。\n\n微软此前已经承认，部分 Windows 11 用户存在连续多个月无法正常安装更新的问题，因此提供了通过“使用 Windows 更新修复问题”恢复系统的临时解决方案。不过，微软尚未公布导致这一问题的具体原因，仅表示计划在未来的 Windows 更新中解决触发安装错误的问题。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-26T13:49:26.328Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
