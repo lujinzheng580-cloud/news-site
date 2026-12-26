@@ -2,105 +2,6 @@
   "success": true,
   "data": [
     {
-      "id": "0a9c90ed5161",
-      "title": "周宏灏院士向中南大学捐赠 4469 万元，支持学校人才培养和科学研究事业",
-      "url": "https://www.ithome.com/1/047/898.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.331Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "c5473514b0e4",
-      "title": "2026 年贺岁档全国总票房破 16 亿元，《复仇者联盟 5》电影领衔",
-      "url": "https://www.ithome.com/1/047/899.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.330Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "28770ce2ad47",
-      "title": "我国日均词元调用量超 1200 万亿，近半年时间增长一倍多",
-      "url": "https://www.ithome.com/1/047/901.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.330Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "f3f4de75443f",
-      "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
-      "url": "https://www.ithome.com/1/047/902.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.330Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "ec3887e87cc6",
-      "title": "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点",
-      "url": "https://www.ithome.com/1/047/903.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.330Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "6cd98137265a",
-      "title": "华为何刚回顾余承东当年临时宣布只做鸿蒙，未提前与团队商量",
-      "url": "https://www.ithome.com/1/047/904.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.330Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "9c39be815c4f",
-      "title": "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波",
-      "url": "https://www.ithome.com/1/047/905.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.329Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "755bbe5219bc",
-      "title": "华南地区最长公路隧道在海南建成通车，双洞合计 16542 米",
-      "url": "https://www.ithome.com/1/047/907.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.329Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "99daba30f47b",
-      "title": "我国锂电池储能柜首次实现铁路运输，从重庆发往厦门再海运至中东",
-      "url": "https://www.ithome.com/1/047/909.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.329Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
       "id": "8553ffcf712f",
       "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
       "url": "https://www.ithome.com/1/047/920.htm",
@@ -108,7 +9,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.329Z",
+      "publishedAt": "2026-12-26T18:43:40.609Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -119,7 +20,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.329Z",
+      "publishedAt": "2026-12-26T18:43:40.609Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -130,7 +31,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.328Z",
+      "publishedAt": "2026-12-26T18:43:40.609Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -141,7 +42,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.328Z",
+      "publishedAt": "2026-12-26T18:43:40.609Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -152,7 +53,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.328Z",
+      "publishedAt": "2026-12-26T18:43:40.609Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -163,7 +64,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.328Z",
+      "publishedAt": "2026-12-26T18:43:40.609Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -174,7 +75,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.328Z",
+      "publishedAt": "2026-12-26T18:43:40.609Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -185,7 +86,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.327Z",
+      "publishedAt": "2026-12-26T18:43:40.609Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -196,7 +97,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.327Z",
+      "publishedAt": "2026-12-26T18:43:40.609Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -207,7 +108,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.327Z",
+      "publishedAt": "2026-12-26T18:43:40.608Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -218,7 +119,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.327Z",
+      "publishedAt": "2026-12-26T18:43:40.608Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -229,7 +130,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.326Z",
+      "publishedAt": "2026-12-26T18:43:40.608Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -240,7 +141,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.326Z",
+      "publishedAt": "2026-12-26T18:43:40.608Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -251,7 +152,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.326Z",
+      "publishedAt": "2026-12-26T18:43:40.608Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -262,7 +163,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.326Z",
+      "publishedAt": "2026-12-26T18:43:40.608Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -273,7 +174,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.326Z",
+      "publishedAt": "2026-12-26T18:43:40.608Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -284,7 +185,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.325Z",
+      "publishedAt": "2026-12-26T18:43:40.608Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -295,7 +196,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.325Z",
+      "publishedAt": "2026-12-26T18:43:40.608Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -306,7 +207,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.325Z",
+      "publishedAt": "2026-12-26T18:43:40.608Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -317,7 +218,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.325Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -328,7 +229,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.324Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -339,7 +240,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.324Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -350,7 +251,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.324Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -361,7 +262,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.323Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -372,7 +273,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.323Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -383,7 +284,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.323Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -394,7 +295,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.323Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -405,7 +306,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.322Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -416,7 +317,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.322Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -427,7 +328,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.322Z",
+      "publishedAt": "2026-12-26T18:43:40.607Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -438,7 +339,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.321Z",
+      "publishedAt": "2026-12-26T18:43:40.606Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -449,7 +350,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.321Z",
+      "publishedAt": "2026-12-26T18:43:40.606Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -460,7 +361,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.320Z",
+      "publishedAt": "2026-12-26T18:43:40.606Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -471,29 +372,161 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:26.320Z",
+      "publishedAt": "2026-12-26T18:43:40.606Z",
       "tags": "[\"ithome\"]"
     },
     {
-      "id": "aef9de1421a8",
-      "title": "等等党要失望了！手机电脑还要涨价",
-      "url": "https://www.baidu.com/s?wd=%E7%AD%89%E7%AD%89%E5%85%9A%E8%A6%81%E5%A4%B1%E6%9C%9B%E4%BA%86%EF%BC%81%E6%89%8B%E6%9C%BA%E7%94%B5%E8%84%91%E8%BF%98%E8%A6%81%E6%B6%A8%E4%BB%B7",
+      "id": "5beeb7da0d5f",
+      "title": "涨价与供应短缺：Steam Deck 2026 年销量预计仅 27 万台，同比下降约 76%",
+      "url": "https://www.ithome.com/1/047/981.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.606Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "7502d4e17fa1",
+      "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
+      "url": "https://www.ithome.com/1/047/982.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.606Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "d614daf4914d",
+      "title": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持",
+      "url": "https://www.ithome.com/1/047/983.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.606Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "2632b2f4774c",
+      "title": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付",
+      "url": "https://www.ithome.com/1/047/984.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.605Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "708f4f5c822b",
+      "title": "奇瑞全新艾瑞泽 7 部分规格公布，12 月 28 日全球上市",
+      "url": "https://www.ithome.com/1/047/985.htm",
+      "source": "ithome",
+      "category": "business",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.605Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "28eba8ad4267",
+      "title": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力",
+      "url": "https://www.ithome.com/1/047/986.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.605Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "a72dac489770",
+      "title": "科学家通过碳十四测年破解敦煌藏经洞百年谜题，封闭年代锁定公元 1002 年至 1022 年",
+      "url": "https://www.ithome.com/1/047/987.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.605Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "b7b8474204dd",
+      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+      "url": "https://www.ithome.com/1/047/988.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.605Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "141c8ffd1731",
+      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+      "url": "https://www.ithome.com/1/047/989.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.605Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "0b4dd938ceec",
+      "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+      "url": "https://www.ithome.com/1/047/990.htm",
+      "source": "ithome",
+      "category": "business",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.604Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "9147f169a635",
+      "title": "科学家发现幽门螺杆菌天然抗体，在小鼠实验中成功预防胃癌",
+      "url": "https://www.ithome.com/1/047/991.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.604Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "4fe948f745e1",
+      "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
+      "url": "https://www.ithome.com/1/047/992.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:40.604Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "fda23520ec75",
+      "title": "2027年日历和2021年一模一样",
+      "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7",
       "source": "baidu",
       "category": "general",
-      "summary": "12月26日，高盛报告预计受AI需求推动，今年全球存储芯片价格已上涨约300%。高盛预测，到2027年底电脑和手机价格将分别上涨10%和5%。随后虽产能释放致2028年四季度存储价格下跌约15%，但2028年电脑仅回落3%，手机或微涨，终端或比现在更贵。",
+      "summary": "近日，有网友发现2027年的日历和2021年完全重合。从1月1日到12月31日，每一天对应的星期几都对得严丝合缝，两年均是周五开年、周五收尾，时隔整整六年。这意味着2021年的旧日历在2027年可原封不动再使用一遍，下一次再遇到此情况需等到2038年。",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "2e5a1a28c323",
-      "title": "18层楼14个楼层有鞋柜",
-      "url": "https://www.baidu.com/s?wd=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C",
+      "id": "7b1443e07e89",
+      "title": "多家中国公司出手抵制Anthropic",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic",
       "source": "baidu",
-      "category": "general",
-      "summary": "近日，媒体调查北京小区发现，一栋18层楼竟有14个楼层在楼道摆放鞋柜，物业称“清不动”引网友争议。消防提醒，楼道属疏散通道禁止堆放物品。",
+      "category": "ai",
+      "summary": "日前，美国AI科技企业Anthropic破坏性扫描书籍以及在AI模型使用上的“双标”举动，引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制Anthropic使用本公司的劳动成果。",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -504,128 +537,18 @@
       "category": "business",
       "summary": "近日，国家发展改革委等七部门联合印发通知，实施“法治护航民营经济”行动，回应民营企业关心关切。此次共出台30项举措，涵盖七个方面。排在第一位的就是“保障公平竞争”。其中明确提出，推进政府采购法修订，保障民营企业依法平等参与政府采购。",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "bc032bb39765",
-      "title": "4架无人机抬棺 官方最新回应",
-      "url": "https://www.baidu.com/s?wd=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA+%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E5%9B%9E%E5%BA%94",
+      "id": "2e5a1a28c323",
+      "title": "18层楼14个楼层有鞋柜",
+      "url": "https://www.baidu.com/s?wd=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C",
       "source": "baidu",
       "category": "general",
-      "summary": "12月25日，陕西汉中镇巴县委宣传部回应“4架无人机抬棺”事件。此前，因极端天气山路难行，白事主家选择无人机吊运棺木上山。官方核查确认，4位飞手资质齐全且提前报备，无违规操作。律师及专家表示，此举属功能性运输，不违背殡葬改革方向，但需守牢安全底线。",
+      "summary": "近日，媒体调查北京小区发现，一栋18层楼竟有14个楼层在楼道摆放鞋柜，物业称“清不动”引网友争议。消防提醒，楼道属疏散通道禁止堆放物品。",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "381b66b013f5",
-      "title": "又一座大型金矿被发现",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%88%E4%B8%80%E5%BA%A7%E5%A4%A7%E5%9E%8B%E9%87%91%E7%9F%BF%E8%A2%AB%E5%8F%91%E7%8E%B0",
-      "source": "baidu",
-      "category": "general",
-      "summary": "12月24日，自然资源部官网显示，新疆伊吾县腾龙岭矿区（Ⅲ号矿带108—119线）金矿勘探项目累计探获金金属量27.4吨。随着项目勘探成果正式发布，腾龙岭矿床规模由小型矿床跃升为大型金矿。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "3c03bad7ff31",
-      "title": "男子徒步被困获救后需付2.7万救援费",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%BE%92%E6%AD%A5%E8%A2%AB%E5%9B%B0%E8%8E%B7%E6%95%91%E5%90%8E%E9%9C%80%E4%BB%982.7%E4%B8%87%E6%95%91%E6%8F%B4%E8%B4%B9",
-      "source": "baidu",
-      "category": "general",
-      "summary": "据报道，今年1月一男子擅自进入贡嘎山国家级自然保护区未开放区域后失联。救援人员在海拔超4000米、低温复杂的环境中，徒步与无人机巡查结合，历时3天2夜将其找到，并经约5小时转移获救。因违规进入未开发区域，该男子被罚款3000元，并承担社会救援费用27200元。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "bb6b5d85e2c0",
-      "title": "雷军直播忘关礼物功能 脸上特效乱飞",
-      "url": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E5%BF%98%E5%85%B3%E7%A4%BC%E7%89%A9%E5%8A%9F%E8%83%BD+%E8%84%B8%E4%B8%8A%E7%89%B9%E6%95%88%E4%B9%B1%E9%A3%9E",
-      "source": "baidu",
-      "category": "general",
-      "summary": "近日，雷军直播忘关礼物功能，脸上特效乱飞，被网友做成表情包。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "68136d04a6e1",
-      "title": "胡海泉被传炒股亏钱 尹正刷礼物安慰",
-      "url": "https://www.baidu.com/s?wd=%E8%83%A1%E6%B5%B7%E6%B3%89%E8%A2%AB%E4%BC%A0%E7%82%92%E8%82%A1%E4%BA%8F%E9%92%B1+%E5%B0%B9%E6%AD%A3%E5%88%B7%E7%A4%BC%E7%89%A9%E5%AE%89%E6%85%B0",
-      "source": "baidu",
-      "category": "general",
-      "summary": "12月26日，“胡海泉回应股票亏损”上热搜。胡海泉在综艺节目中透露，因谣传他炒股亏钱，尹正特意在直播时刷礼物来安慰他。此前，有传言称胡海泉自曝炒股亏近1亿元。11月26日，他曾向媒体否认该传言，并强调自己平时并不炒股票。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "001e211df51e",
-      "title": "中纪委：严防年底突击花钱",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BA%AA%E5%A7%94%EF%BC%9A%E4%B8%A5%E9%98%B2%E5%B9%B4%E5%BA%95%E7%AA%81%E5%87%BB%E8%8A%B1%E9%92%B1",
-      "source": "baidu",
-      "category": "general",
-      "summary": "12月25日，中共中央纪委印发《关于做好2027年元旦春节期间正风肃纪工作的通知》。通知要求，坚决纠治政绩观偏差，力戒形式主义；有力遏制享乐奢靡，严查以拜年、走访、聚餐等名义搞串联、跑官要官，推动各级党政机关坚持过紧日子，严防年底突击花钱；并强力整治群众身边不正之风和腐败问题。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "7be1bf079186",
-      "title": "新一波升温要来了 之后还有大降温吗",
-      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E4%B8%80%E6%B3%A2%E5%8D%87%E6%B8%A9%E8%A6%81%E6%9D%A5%E4%BA%86+%E4%B9%8B%E5%90%8E%E8%BF%98%E6%9C%89%E5%A4%A7%E9%99%8D%E6%B8%A9%E5%90%97",
-      "source": "baidu",
-      "category": "general",
-      "summary": "26日，寒潮影响我国南方多地创今冬气温新低。明后天新疆西藏部分地区有大到暴雪。明日寒潮趋于结束，今日白天起大部地区气温反弹回升并延续至30日前后，2026年年底气温总体偏高。不过12月30日至1月1日受新一股冷空气影响，多地还将有4至10℃降温，局地超12℃。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "bd9b7ab51731",
-      "title": "安徽铜陵6人吃毒狗死亡系谣言",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E9%93%9C%E9%99%B56%E4%BA%BA%E5%90%83%E6%AF%92%E7%8B%97%E6%AD%BB%E4%BA%A1%E7%B3%BB%E8%B0%A3%E8%A8%80",
-      "source": "baidu",
-      "category": "general",
-      "summary": "近日，有网民在社交平台发布信息，称铜陵市有6人吃了毒狗肉导致死亡，引发社会关注。经铜陵警方核查，网传信息不实。目前，易某某、齐某某、郜某等6人已被公安机关依法处理。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "df7cc01d8211",
-      "title": "李雪琴和刘浩存同框被说一样瘦",
-      "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E9%9B%AA%E7%90%B4%E5%92%8C%E5%88%98%E6%B5%A9%E5%AD%98%E5%90%8C%E6%A1%86%E8%A2%AB%E8%AF%B4%E4%B8%80%E6%A0%B7%E7%98%A6",
-      "source": "baidu",
-      "category": "general",
-      "summary": "12月25日，李雪琴与刘浩存在《美顺与长生》看片会同框生图流出，视觉上两人身形接近，网友感叹李雪琴变化好大。此前，李雪琴曾因减重成功并自曝切除胃息肉登上热搜，她坦言瘦身纯靠饿，劝告大众勿效仿。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "f481fb3d40fd",
-      "title": "吴晓波跨年演讲",
-      "url": "https://www.baidu.com/s?wd=%E5%90%B4%E6%99%93%E6%B3%A2%E8%B7%A8%E5%B9%B4%E6%BC%94%E8%AE%B2",
-      "source": "baidu",
-      "category": "general",
-      "summary": "跟随吴老师走访产业一线的脚步，重温2026年12个月的AI大事件，回望这一个充满新鲜、混乱与兴奋的2026年，并探索一系列关于AI与未来的关键问题，追问2027。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "0e6c70819e4e",
-      "title": "48岁徐洁儿回应“歌红人不红”",
-      "url": "https://www.baidu.com/s?wd=48%E5%B2%81%E5%BE%90%E6%B4%81%E5%84%BF%E5%9B%9E%E5%BA%94%E2%80%9C%E6%AD%8C%E7%BA%A2%E4%BA%BA%E4%B8%8D%E7%BA%A2%E2%80%9D",
-      "source": "baidu",
-      "category": "general",
-      "summary": "近日，48岁徐洁儿回应“歌红人不红”：可惜脸跟歌没有对上号，做歌手希望观众记住她的魅力，做演员更希望观众记住角色。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -636,7 +559,7 @@
       "category": "general",
       "summary": "近日，湖北广水一超市售卖的39.9元/斤卤牛腱被曝实为纯猪肉。经检测，该产品完全不含牛肉成分。此前，该摊位因卤牛腱售价远低于市场价及进货成本，引起市场监管人员警觉。目前，执法部门已依法对商家做出行政处罚，并下架召回问题产品。",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -647,20 +570,97 @@
       "category": "general",
       "summary": "浙江金华一男子称，楼下邻居长期深夜播放诡异音乐、广播及游戏声音，分贝达60至70，影响其患癌妻子休息。2024年7月至2026年10月，他报警250余次，多方介入调解，但矛盾仍未化解。",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "d422d6e8e9eb",
-      "title": "悬赏10万寻找的冠麻鸭 到底有多神秘",
-      "url": "https://www.baidu.com/s?wd=%E6%82%AC%E8%B5%8F10%E4%B8%87%E5%AF%BB%E6%89%BE%E7%9A%84%E5%86%A0%E9%BA%BB%E9%B8%AD+%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E7%A5%9E%E7%A7%98",
+      "id": "cf8dc7290e2b",
+      "title": "大批美军机飞抵古巴附近的佛州",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E6%89%B9%E7%BE%8E%E5%86%9B%E6%9C%BA%E9%A3%9E%E6%8A%B5%E5%8F%A4%E5%B7%B4%E9%99%84%E8%BF%91%E7%9A%84%E4%BD%9B%E5%B7%9E",
       "source": "baidu",
       "category": "general",
-      "summary": "12月7日，北京林业大学鹤类研究团队发布悬赏公告，出资10万元寻找冠麻鸭确切存活证据。此前12月3日，世界自然保护联盟将冠麻鸭评级调整为灭绝。专家受访指出，该鸟无活体照片，被重新发现概率接近于0，悬赏意在保留希望并唤起公众对濒危鸟类的保护关注。",
+      "summary": "12月26日，俄罗斯通讯社援引公开飞行数据称，约20架美国军机25日夜间起从多座基地飞往佛罗里达州集结。近日，美媒披露美国政府正加紧策划对古巴实施军事打击或秘密袭击，当地时间24日有目击者拍到一艘美军军舰出现在古巴近海海域。",
       "imageUrl": "",
-      "publishedAt": "2026-12-26T13:49:27.393Z",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "332651175084",
+      "title": "网红零食“作业糖”检出禁用着色剂",
+      "url": "https://www.baidu.com/s?wd=%E7%BD%91%E7%BA%A2%E9%9B%B6%E9%A3%9F%E2%80%9C%E4%BD%9C%E4%B8%9A%E7%B3%96%E2%80%9D%E6%A3%80%E5%87%BA%E7%A6%81%E7%94%A8%E7%9D%80%E8%89%B2%E5%89%82",
+      "source": "baidu",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "bb6b5d85e2c0",
+      "title": "雷军直播忘关礼物功能 脸上特效乱飞",
+      "url": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E5%BF%98%E5%85%B3%E7%A4%BC%E7%89%A9%E5%8A%9F%E8%83%BD+%E8%84%B8%E4%B8%8A%E7%89%B9%E6%95%88%E4%B9%B1%E9%A3%9E",
+      "source": "baidu",
+      "category": "general",
+      "summary": "近日，雷军直播忘关礼物功能，脸上特效乱飞，被网友做成表情包。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "7755a3b44b5d",
+      "title": "巡查组连续发问 负责人一问三不知",
+      "url": "https://www.baidu.com/s?wd=%E5%B7%A1%E6%9F%A5%E7%BB%84%E8%BF%9E%E7%BB%AD%E5%8F%91%E9%97%AE+%E8%B4%9F%E8%B4%A3%E4%BA%BA%E4%B8%80%E9%97%AE%E4%B8%89%E4%B8%8D%E7%9F%A5",
+      "source": "baidu",
+      "category": "general",
+      "summary": "中央安全生产考核巡查组在鄂尔多斯杨家渠煤矿检查，负责人对安全相关问题一问三不知。该矿曾发生亡人事故，边坡监测、排水、宿舍消防等多处隐患重重，多次被罚仍屡罚屡犯。巡查组已将问题交办属地部门，督促依法查处、闭环整改。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "bd9b7ab51731",
+      "title": "安徽铜陵6人吃毒狗死亡系谣言",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E9%93%9C%E9%99%B56%E4%BA%BA%E5%90%83%E6%AF%92%E7%8B%97%E6%AD%BB%E4%BA%A1%E7%B3%BB%E8%B0%A3%E8%A8%80",
+      "source": "baidu",
+      "category": "general",
+      "summary": "近日，有网民在社交平台发布信息，称铜陵市有6人吃了毒狗肉导致死亡，引发社会关注。经铜陵警方核查，网传信息不实。目前，易某某、齐某某、郜某等6人已被公安机关依法处理。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "aef9de1421a8",
+      "title": "等等党要失望了！手机电脑还要涨价",
+      "url": "https://www.baidu.com/s?wd=%E7%AD%89%E7%AD%89%E5%85%9A%E8%A6%81%E5%A4%B1%E6%9C%9B%E4%BA%86%EF%BC%81%E6%89%8B%E6%9C%BA%E7%94%B5%E8%84%91%E8%BF%98%E8%A6%81%E6%B6%A8%E4%BB%B7",
+      "source": "baidu",
+      "category": "general",
+      "summary": "12月26日，高盛报告预计受AI需求推动，今年全球存储芯片价格已上涨约300%。高盛预测，到2027年底电脑和手机价格将分别上涨10%和5%。随后虽产能释放致2028年四季度存储价格下跌约15%，但2028年电脑仅回落3%，手机或微涨，终端或比现在更贵。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "0e6c70819e4e",
+      "title": "48岁徐洁儿回应“歌红人不红”",
+      "url": "https://www.baidu.com/s?wd=48%E5%B2%81%E5%BE%90%E6%B4%81%E5%84%BF%E5%9B%9E%E5%BA%94%E2%80%9C%E6%AD%8C%E7%BA%A2%E4%BA%BA%E4%B8%8D%E7%BA%A2%E2%80%9D",
+      "source": "baidu",
+      "category": "general",
+      "summary": "近日，48岁徐洁儿回应“歌红人不红”：可惜脸跟歌没有对上号，做歌手希望观众记住她的魅力，做演员更希望观众记住角色。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "95e3f867107f",
+      "title": "万人没考中排队等中公教育退款",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%87%E4%BA%BA%E6%B2%A1%E8%80%83%E4%B8%AD%E6%8E%92%E9%98%9F%E7%AD%89%E4%B8%AD%E5%85%AC%E6%95%99%E8%82%B2%E9%80%80%E6%AC%BE",
+      "source": "baidu",
+      "category": "general",
+      "summary": "近日，中公教育回应学员退费难问题，称公司缺资金，全国约1万人排队等退，建议排队或按每月300元分期退款。此前，学员2022年报班签“不过包退”协议，未过考试未退款，起诉胜诉仍未执行。若按分期方案，3万多元学费需近10年退完。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T18:43:41.458Z",
       "tags": "[\"baidu\"]"
     }
   ],
-  "generatedAt": "2026-12-26T13:49:29.515Z"
+  "generatedAt": "2026-12-26T18:43:43.421Z"
 }
