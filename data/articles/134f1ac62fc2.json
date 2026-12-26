@@ -8,10 +8,10 @@
     "sourceId": "https://www.ithome.com/1/047/749.htm",
     "category": "general",
     "summary": "",
-    "content": "",
+    "content": "IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。\n\n本次更新最受关注的变化是稳定了 #[optimize] 属性，允许开发者针对单个函数指定不同的编译优化策略，而不必统一采用整个程序的优化配置。\n\n该属性目前支持三种形式：#[optimize(size)] 优先减少代码体积，#[optimize(speed)] 优先提升运行速度，#[optimize(none)] 则用于减少编译器优化，方便调试特定函数。\n\nRust 官方介绍称，这些属性目前仅对启用了优化的构建生效。如果使用 -C opt-level=0 禁用了优化，上述属性不会产生作用。\n\nIT之家注：这些设置属于提供给编译器的优化提示，并不保证最终一定获得指定效果。例如，标记为速度优化的函数，生成的代码有时也可能比体积优化版本更小。\n\nCargo 方面，Rust 1.101 新增 build.profile 和 install.profile 配置，分别用于指定大多数构建命令以及 cargo install 默认采用的编译配置文件。\n\nRust 团队还在探索加快 dev 配置文件构建速度的方法，包括默认减少调试信息生成量。对于依赖调试器的开发者，官方建议在 .cargo/config.toml 中将 build.profile 设置为 \"debug\"，以保留完整调试支持。\n\n本次更新还正式稳定了 Cargo 的 trim-paths 配置。该功能可以清理构建产物中包含的绝对文件路径，避免用户名、主目录等本地环境信息意外泄露，同时有助于提高构建结果的可复现性。\n\n开发者可以在 Cargo.toml 的发布配置中添加 trim-paths = \"object\" 启用该功能。目前这一设置仍需手动开启，Rust 团队正在考虑未来将其设为部分内置配置文件的默认选项。\n\n依赖管理方面，Cargo 现在默认使用系统安装的 Git 命令行工具获取 Git 依赖；如果系统中没有可用的 Git，则回退至 Cargo 内置的 Git 实现。这一调整能够让依赖获取过程更好地遵循用户现有的 SSH 配置和身份验证设置。遇到兼容性问题时，开发者可以通过 net.git-fetch-with-cli=false 暂时恢复原有行为。\n\nRust 1.101 还引入了 SyncView 包装类型，用于处理多线程环境下包含内部可变性的对象。它允许程序在满足编译期独占访问条件时操作底层非 Sync 数据，从而在特定场景下避免使用原子操作或互斥锁带来的运行时开销。\n\n其他更新还包括稳定 WebAssembly 的 wide-arithmetic 目标特性、允许安全函数实现任意 ABI 对应的 Fn 特征，以及保证 extern \"C\" 与 extern \"C-unwind\" 函数之间的 ABI 兼容性。\n\n标准库方面，本次版本稳定了多项 API，包括 String::into_chars、Vec::try_remove、<[T]>::split_once、<[T]>::rsplit_once、sync::SyncView，以及多项指针转换和整数运算相关接口。\n\n已经通过 rustup 安装 Rust 的开发者，可以在终端执行 rustup update stable 更新至 1.101.0 稳定版。开发者也可以切换至 beta 或 nightly 通道，提前测试后续版本并向 Rust 团队反馈问题。",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-25T20:40:03.934Z",
+    "publishedAt": "2026-12-26T00:39:16.594Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }

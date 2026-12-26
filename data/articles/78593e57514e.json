@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "78593e57514e",
+    "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
+    "url": "https://www.ithome.com/1/047/775.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/047/775.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 26 日消息，英伟达研究员 @yukangchen_ 昨日（12 月 25 日）在 X 平台发布推文，宣布推出名为 nano-code2video 的开源 AI 智能体，可直接通过代码生成可编辑的 3D 场景。\n\n研究团队同时开源了配套的“nano-skill”技能，称其能在画质不受影响的前提下大幅压低词元（token）消耗与使用成本。\n\n研究员所在团队将这套智能体框架结合 GPT-6.3 Astra 模型使用，展示了一段拉力赛车演示视频，多个 AI 智能体在 Blender 中从底盘开始搭建整辆赛车，模拟了轮胎物理特性，还呈现了擦拭挡风玻璃上泥水的细节。IT之家附上相关截图如下：\n\n不过这类复杂场景的生成成本不低。据团队介绍，制作这段视频共动用 515 个智能体，连续运行 33 小时，累计消耗 62.8 亿个 token，花费 4,518.60 美元（IT之家注：现汇率约合 30,224 元人民币）。\n\n为降低这部分开销，团队引入了始终在线的 nano-skill。该研究员称，在搭配 GPT-6.3 Astra 的情况下，该 skill 不牺牲视频质量的前提下，可将词元费用降低 69.3%，代码量减少 51%。\n\n该智能体源自英伟达此前发布的 Nanolize 框架。Nanolize 利用 AI 智能体重写臃肿的代码库以节省 token，属于事后精简；而 nano-skill 的思路是让智能体从第一行代码起就尽可能写得精简，从源头控制开销。\n\nnano-skill 及相关代码目前均已在 GitHub 开源。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-26T00:39:16.591Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
