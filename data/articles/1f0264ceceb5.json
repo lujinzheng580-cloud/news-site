@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "1f0264ceceb5",
+    "title": "马斯克称 SpaceX 和特斯拉所有高性能软件均采用 C/C++ 编写，仅少量场景使用 Rust",
+    "url": "https://www.ithome.com/1/048/163.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/048/163.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 27 日消息，埃隆 · 马斯克今日在 X 平台与网友互动时表示，SpaceX 和特斯拉的所有高性能软件都采用 C/C++ 编写，仅在个别地方使用了 Rust 语言。\n\nIT之家注意到，此番讨论源于网友 Joe Doliner 对编程语言选择的看法。这名网友称，如今编写代码的成本已经很低，在 AI 智能体的辅助下，使用 C++ 编程比过去使用 Python 灵活得多，而且 Python 还存在巨大的性能开销。\n\n同时，马斯克于 12 月 25 日发文介绍 SpaceX 在 AI 模型训练效率方面取得的进展，称公司基于第一性原理构建的 C/C++ 技术栈正在显现出效率优势。\n\n马斯克当时表示，SpaceX 如今只需约 20 天时间，即可利用 22 万颗英伟达 GB300 GPU，完成 3.6 万亿参数、采用循环架构（k=2）的模型训练，训练规模约为 130 万亿 Token。如果采用此前的 JAX 技术栈，完成同样的训练任务将需要超过 6 个月时间。旧版技术栈不仅难以扩展至约 4.5 万颗 GPU 以上，还存在诸多其他问题。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-27T08:35:15.661Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

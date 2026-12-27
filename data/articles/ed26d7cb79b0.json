@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "ed26d7cb79b0",
+    "title": "特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶",
+    "url": "https://www.ithome.com/1/048/161.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/048/161.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 27 日消息，据特斯拉软件追踪平台 Teslascope 以及科技媒体 Not a Tesla App 报道，特斯拉已于美国当地时间 12 月 25 日开始向早期体验用户推送版本号为 2026.44.25.15 的软件更新，其中包含最新的 FSD (Supervised) v15.2。此前，特斯拉官方 X 账号已于美国当地时间 12 月 24 日提前预览了新版本的点选泊车特性，员工车辆则在平安夜率先收到测试版本。\n\n从目前公开的更新日志来看，FSD v15.2 带来了两项备受关注的新交互方式：Tap to Go（点选即行 / 点选停车位）和 Start Self-Driving with Grok（通过 Grok 语音启动辅助驾驶）。\n\n在 Tap to Go 功能下，用户只需在车机 Reality View 实景视图中点击任意位置，FSD (Supervised) 就会尝试行驶至该处，覆盖停入指定车位、在路边靠边停靠以及驶出车库等场景。当车辆准备停入车位时，屏幕上会出现一辆全息车辆模型以显示精确的停车位置与朝向，点击该全息模型即可切换“倒车入库”或“车头朝前驶入”。不过，该功能目前存在一定使用限制：仅支持车速低于 15 mph（约 25 km/h），且位于限速 25 mph（约 40 km/h）及以下道路或停车场场景中使用。\n\n另一项重磅升级是 Grok 语音助手与辅助驾驶的深度整合。根据更新日志，车主现在可以直接让 Grok 执行“Start Self-Driving（开始自动驾驶）”指令或切换速度模式（speed profile），还可在行驶过程中实时通过语音修改导航路线，例如下达“take the Page Mill exit（走 Page Mill 出口）”、“stay on Main Street（留在主街上）”、添加途经点或更换目的地等命令。早期体验车主 Sawyer Merritt 等人在实测视频中发现，用户甚至无需专门说出“启动自动驾驶”，只需说一句“嘿 Grok，带我去最近的杂货店”，车辆即可自动规划路线并起步行驶。\n\nIT之家注意到，根据 Teslascope 监测到的早期安装数据（截至目前记录到 8 辆升级车辆，美国占 87.5%，加拿大占 12.5%），此次 2026.44.25.15（FSD v15.2）更新目前仅面向北美地区搭载 AI4（HW4）硬件的早期体验（Early Access）车主小范围推送，涵盖新款 Model S、Model 3、Model Y 及 Cybertruck 车型。\n\nIT之家注：早在 2026 年 2 月埃隆 · 马斯克就曾预告未来可用 Grok 控制 FSD，如今这一特性在圣诞版本更新后迅速落地，但车辆仍属于监督式辅助驾驶范畴（Supervised），驾驶员仍须全程保持专注并随时准备接管。目前特斯拉尚未公布 FSD v15.2 向更广泛车主群体推送的确切时间。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-27T08:35:15.661Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
