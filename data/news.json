@@ -2,149 +2,6 @@
   "success": true,
   "data": [
     {
-      "id": "7b06173114d6",
-      "title": "26 年国补 31 日结束：苹果 Apple Watch S12 手表 46mm 版 2578 元",
-      "url": "https://www.ithome.com/1/048/201.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.202Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "ca06cf089f97",
-      "title": "消息称微软 Win11 语音输入功能明年改版，界面更圆润简洁、支持人声隔离",
-      "url": "https://www.ithome.com/1/048/202.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.202Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "34735852dfdb",
-      "title": "气温 -10℃，我国首个“压缩空气 + 锂电池”组合式储能项目通过冬季满负荷循环验证",
-      "url": "https://www.ithome.com/1/048/203.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.202Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "9166d4b8aed7",
-      "title": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
-      "url": "https://www.ithome.com/1/048/206.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.202Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "868cf6ef303b",
-      "title": "核心高管离任带动架构调整，消息称三星显示 EL-QD 研发划归研究所",
-      "url": "https://www.ithome.com/1/048/207.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.201Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "3f97830a4b80",
-      "title": "【视频】终端数量突破一亿台，如何看鸿蒙生态变化？",
-      "url": "https://www.ithome.com/1/048/208.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.201Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "13f05d549da3",
-      "title": "下载电视剧却收到 Windows 恶意软件，知名 BT 网站 EZTV 遭黑客入侵",
-      "url": "https://www.ithome.com/1/048/209.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.201Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "47a04276a3c5",
-      "title": "奇瑞 EMTA 品牌 K-Car 将于 2027 年 1 月 15 日东京改装展首发",
-      "url": "https://www.ithome.com/1/048/210.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.201Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "1e78c3740324",
-      "title": "国家数据局：我国智算规模达 308 万 PFLOPS",
-      "url": "https://www.ithome.com/1/048/211.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.200Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "b400dd0c3815",
-      "title": "国家统计局：1—11 月份全国规模以上工业企业实现利润总额 74548.5 亿元，同比增长 14.8%",
-      "url": "https://www.ithome.com/1/048/212.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.200Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "6fd244495da5",
-      "title": "韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露",
-      "url": "https://www.ithome.com/1/048/213.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.200Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "5407a3159163",
-      "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
-      "url": "https://www.ithome.com/1/048/214.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.200Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "1fb11a657007",
-      "title": "圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负",
-      "url": "https://www.ithome.com/1/048/215.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.200Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
       "id": "1f83e69c4d14",
       "title": "比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议",
       "url": "https://www.ithome.com/1/048/217.htm",
@@ -152,7 +9,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.199Z",
+      "publishedAt": "2026-12-27T23:58:38.259Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -163,7 +20,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.199Z",
+      "publishedAt": "2026-12-27T23:58:38.258Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -174,7 +31,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.199Z",
+      "publishedAt": "2026-12-27T23:58:38.258Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -185,7 +42,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.199Z",
+      "publishedAt": "2026-12-27T23:58:38.258Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -196,7 +53,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.198Z",
+      "publishedAt": "2026-12-27T23:58:38.258Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -207,7 +64,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.198Z",
+      "publishedAt": "2026-12-27T23:58:38.258Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -218,7 +75,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.198Z",
+      "publishedAt": "2026-12-27T23:58:38.257Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -229,7 +86,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.198Z",
+      "publishedAt": "2026-12-27T23:58:38.257Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -240,7 +97,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.198Z",
+      "publishedAt": "2026-12-27T23:58:38.257Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -251,7 +108,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.197Z",
+      "publishedAt": "2026-12-27T23:58:38.257Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -262,7 +119,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.197Z",
+      "publishedAt": "2026-12-27T23:58:38.257Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -273,7 +130,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.197Z",
+      "publishedAt": "2026-12-27T23:58:38.256Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -284,7 +141,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.197Z",
+      "publishedAt": "2026-12-27T23:58:38.256Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -295,7 +152,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.196Z",
+      "publishedAt": "2026-12-27T23:58:38.256Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -306,7 +163,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.196Z",
+      "publishedAt": "2026-12-27T23:58:38.256Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -317,7 +174,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.196Z",
+      "publishedAt": "2026-12-27T23:58:38.256Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -328,7 +185,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.195Z",
+      "publishedAt": "2026-12-27T23:58:38.255Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -339,7 +196,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.195Z",
+      "publishedAt": "2026-12-27T23:58:38.255Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -350,7 +207,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.195Z",
+      "publishedAt": "2026-12-27T23:58:38.255Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -361,7 +218,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.195Z",
+      "publishedAt": "2026-12-27T23:58:38.255Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -372,7 +229,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.194Z",
+      "publishedAt": "2026-12-27T23:58:38.254Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -383,7 +240,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.194Z",
+      "publishedAt": "2026-12-27T23:58:38.254Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -394,7 +251,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.194Z",
+      "publishedAt": "2026-12-27T23:58:38.254Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -405,7 +262,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.193Z",
+      "publishedAt": "2026-12-27T23:58:38.254Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -416,7 +273,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.193Z",
+      "publishedAt": "2026-12-27T23:58:38.253Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -427,7 +284,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.193Z",
+      "publishedAt": "2026-12-27T23:58:38.253Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -438,7 +295,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.192Z",
+      "publishedAt": "2026-12-27T23:58:38.253Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -449,7 +306,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.192Z",
+      "publishedAt": "2026-12-27T23:58:38.253Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -460,7 +317,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.192Z",
+      "publishedAt": "2026-12-27T23:58:38.253Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -471,7 +328,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.191Z",
+      "publishedAt": "2026-12-27T23:58:38.252Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -482,7 +339,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.191Z",
+      "publishedAt": "2026-12-27T23:58:38.252Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -493,7 +350,161 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:09.190Z",
+      "publishedAt": "2026-12-27T23:58:38.252Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "5e513bc426ff",
+      "title": "《GTA 6》配音演员透露 Rockstar 严格保密规定：发售当天晒动作捕捉自拍照被勒令删除",
+      "url": "https://www.ithome.com/1/048/267.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.252Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "4c270fd6da05",
+      "title": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+      "url": "https://www.ithome.com/1/048/268.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.251Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "0e4d778d94b8",
+      "title": "谷歌将于 2027 年 1 月停用 Gmail 网页版“检查其他账户的邮件”及“Gmailify”2 项功能",
+      "url": "https://www.ithome.com/1/048/269.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.251Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "31f21ef5c3b8",
+      "title": "FuriLabs 推出第四代 Linux 手机 FLX1X：升级 USB-C 3.1 接口、天玑 900 + 8G + 128G 售 550 美元",
+      "url": "https://www.ithome.com/1/048/270.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.251Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "46cc304aeb47",
+      "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+      "url": "https://www.ithome.com/1/048/271.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.250Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "a08b45325bd8",
+      "title": "消息称《GTA6》实体盒装版游戏在日本市场大幅溢价，部分经销商定价已达标准价 2 倍",
+      "url": "https://www.ithome.com/1/048/272.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.250Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "4e546fa543ce",
+      "title": "初代《刺猬索尼克》源代码流出，系列作品联合制作者中裕司证实游戏“曾计划提供音乐测试房间”但最终被砍",
+      "url": "https://www.ithome.com/1/048/273.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.250Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "9372f50b053c",
+      "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准",
+      "url": "https://www.ithome.com/1/048/274.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.250Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "7e976da47ea6",
+      "title": "IT早报 1228：华为何刚透露鸿蒙出海已在布局；腾讯网盘内测；比亚迪发布天神之眼 C 城市领航（视觉版）；REDMI K90 刷入 iOS 26；华为鸿蒙 PC 开放侧载...",
+      "url": "https://www.ithome.com/1/048/275.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.249Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "65df54357790",
+      "title": "仅需 4 小时 08 分：今起京沪高铁可“一站直达”，1318 公里中途不停",
+      "url": "https://www.ithome.com/1/048/276.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.249Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "fd26dad8537f",
+      "title": "英国运营商沃达丰遭网络攻击，部分客户信息遭未授权访问",
+      "url": "https://www.ithome.com/1/048/277.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.249Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "443fa74f2bb0",
+      "title": "谷歌开始为 Gemini 新模型部署防滥用措施，禁止破解密码学方案",
+      "url": "https://www.ithome.com/1/048/278.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.248Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "e7567ca47853",
+      "title": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席",
+      "url": "https://www.ithome.com/1/048/279.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.248Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "688326ac8630",
+      "title": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+      "url": "https://www.ithome.com/1/048/280.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:38.247Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -504,7 +515,7 @@
       "category": "general",
       "summary": "12月28日零时起，京沪高铁列车将全部采用复兴号动车组担当并按时速350公里高标运行。自中国迈入高铁时代以来，一直于京沪间在线的和谐号将完成告别之旅。 ",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -515,7 +526,7 @@
       "category": "general",
       "summary": "近日，记者暗访海口南北通物流园发现多家企业违规加工饲料长达8年，且屡获通知停工应付检查。此前有企业负责人称“喜欢检查”。记者向多部门举报1小时后，园区饲料厂已大门紧闭。执法人员到达后，涉事负责人变脸否认近期生产。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -526,18 +537,7 @@
       "category": "general",
       "summary": "瀚海多澜，蓄能远航。面对复杂多变的全球经贸环境，今年以来，中国外贸以韧性破局、以创新蓄能，依托完备产业链抢抓数智经济新机遇，提升“制造+服务”综合竞争力，持续扩大高水平自主开放，在承压中彰显发展定力，在转型中积蓄增长动能，交出高质量发展的新答卷。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "40f040fd4c88",
-      "title": "插座倒装隐患极大",
-      "url": "https://www.baidu.com/s?wd=%E6%8F%92%E5%BA%A7%E5%80%92%E8%A3%85%E9%9A%90%E6%82%A3%E6%9E%81%E5%A4%A7",
-      "source": "baidu",
-      "category": "general",
-      "summary": "国家应急广播提示，切勿为图走线方便将三孔插座倒着装。插座倒装极易造成插头松动和虚接，一旦有金属物掉落至缝隙，会直接接触零线和火线引发短路，升高火灾风险。此外，在潮湿地区，水还可能顺着电线滑进倒装的插座内，存在严重安全隐患。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -548,29 +548,18 @@
       "category": "general",
       "summary": "今年2月28日，美以伊冲突爆发的第一天，伊朗霍尔木兹甘省一小学遭袭，上百个孩子遇难。如今，当地把印有遇害儿童画像的书包摆在废墟上，一张张稚嫩的脸庞大多定格在10岁上下。一位痛失两名孩子的父亲说：“我的一个孩子，身高大约110到120厘米，但我只有两块10厘米长的碎片可以安葬”。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "6d1afaced9ae",
-      "title": "辛芷蕾支持倪妮穿衣服自由",
-      "url": "https://www.baidu.com/s?wd=%E8%BE%9B%E8%8A%B7%E8%95%BE%E6%94%AF%E6%8C%81%E5%80%AA%E5%A6%AE%E7%A9%BF%E8%A1%A3%E6%9C%8D%E8%87%AA%E7%94%B1",
+      "id": "e65ecb819224",
+      "title": "特朗普拒绝签署AI芯片出口法案",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2AI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88",
       "source": "baidu",
-      "category": "general",
-      "summary": "",
+      "category": "ai",
+      "summary": "当地时间周日下午，美国总统特朗普宣布将拒绝签署《2026年出口管制现代化法案》。特朗普发文称该法案“没有必要”，严重损害美国对华关系，且对美国农民的伤害超以往任何立法。他直言该法案对国家及国家安全而言糟糕且危险。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "5c5d45997a28",
-      "title": "全球仍有约6.5亿人无法获得食物",
-      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E4%BB%8D%E6%9C%89%E7%BA%A66.5%E4%BA%BF%E4%BA%BA%E6%97%A0%E6%B3%95%E8%8E%B7%E5%BE%97%E9%A3%9F%E7%89%A9",
-      "source": "baidu",
-      "category": "general",
-      "summary": "当前，国际农业发展基金总裁拉里奥接受专访时直言，全球粮食安全形势已显著恶化。他指出，全球仍有约6.5亿人无法获得食物，粮食生产与分配情况正变得更糟且普遍存在，贫困家庭受到的冲击尤为明显。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -581,18 +570,18 @@
       "category": "general",
       "summary": "近日，太空采矿研究院、战略矿产资源学院、氢能与煤化工研究院揭牌。对此，网友直呼： “地球已经不能满足‘基建狂魔’了”“欢迎来到星际时代”。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "98489f8c198b",
-      "title": "外科医生给香肠打手术结利落精准",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E7%A7%91%E5%8C%BB%E7%94%9F%E7%BB%99%E9%A6%99%E8%82%A0%E6%89%93%E6%89%8B%E6%9C%AF%E7%BB%93%E5%88%A9%E8%90%BD%E7%B2%BE%E5%87%86",
+      "id": "40f040fd4c88",
+      "title": "插座倒装隐患极大",
+      "url": "https://www.baidu.com/s?wd=%E6%8F%92%E5%BA%A7%E5%80%92%E8%A3%85%E9%9A%90%E6%82%A3%E6%9E%81%E5%A4%A7",
       "source": "baidu",
       "category": "general",
-      "summary": "近日，一外科医生用持针器给香肠打手术结，长线绕两圈向下拉紧后，再绕一圈向上拉紧，动作利落精准，最终剪掉线结完成打结。网友调侃称，是不是晾7天以后再来拆线。",
+      "summary": "国家应急广播提示，切勿为图走线方便将三孔插座倒着装。插座倒装极易造成插头松动和虚接，一旦有金属物掉落至缝隙，会直接接触零线和火线引发短路，升高火灾风险。此外，在潮湿地区，水还可能顺着电线滑进倒装的插座内，存在严重安全隐患。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -603,18 +592,18 @@
       "category": "general",
       "summary": "特朗普在12月24日宣称，将在未来几周决定是否对古巴动武，据说白宫和美国军方正在拟订可能对古巴的作战方案，有关美国可能对古巴采取军事行动的猜测不断增多。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "f84c62b0b1c4",
-      "title": "洗涤剂泡沫越多效果越好？不实",
-      "url": "https://www.baidu.com/s?wd=%E6%B4%97%E6%B6%A4%E5%89%82%E6%B3%A1%E6%B2%AB%E8%B6%8A%E5%A4%9A%E6%95%88%E6%9E%9C%E8%B6%8A%E5%A5%BD%EF%BC%9F%E4%B8%8D%E5%AE%9E",
+      "id": "e186db3d8965",
+      "title": "深圳100女子冠军因充电线被取消成绩",
+      "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E5%9C%B3100%E5%A5%B3%E5%AD%90%E5%86%A0%E5%86%9B%E5%9B%A0%E5%85%85%E7%94%B5%E7%BA%BF%E8%A2%AB%E5%8F%96%E6%B6%88%E6%88%90%E7%BB%A9",
       "source": "baidu",
       "category": "general",
-      "summary": "2026年9月发布的《每月“科学”流言榜》辟谣称，洗涤剂泡沫越多不代表清洁力越强。此前有流言认为泡沫多则去污好。真相是，去污关键成分是表面活性剂，泡沫仅是其与空气混合的结果。",
+      "summary": "12月27日，陈霖发视频回应，称赛事强装要求未写明充电线且前三次检查均合格，不接受取消成绩判罚。此前12月26日，陈霖在深圳100跑山赛百公里女子组率先冲线，却在赛后装备复核中因充电宝未配充电线被取消成绩，由外籍选手递补冠军。目前官方暂未回应。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -625,42 +614,53 @@
       "category": "general",
       "summary": "近日，江西省委原常委任珠峰涉嫌严重违纪违法，正接受中央纪委国家监委审查调查。公开资料显示，任珠峰1970年出生，曾任中国五矿副总经理，2021年出任江西省副省长，2024年曾因新余致39死火灾被处分。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "47ad36dd471a",
-      "title": "茅台董事长：少喝酒喝好酒将成主流",
-      "url": "https://www.baidu.com/s?wd=%E8%8C%85%E5%8F%B0%E8%91%A3%E4%BA%8B%E9%95%BF%EF%BC%9A%E5%B0%91%E5%96%9D%E9%85%92%E5%96%9D%E5%A5%BD%E9%85%92%E5%B0%86%E6%88%90%E4%B8%BB%E6%B5%81",
+      "id": "f84c62b0b1c4",
+      "title": "洗涤剂泡沫越多效果越好？不实",
+      "url": "https://www.baidu.com/s?wd=%E6%B4%97%E6%B6%A4%E5%89%82%E6%B3%A1%E6%B2%AB%E8%B6%8A%E5%A4%9A%E6%95%88%E6%9E%9C%E8%B6%8A%E5%A5%BD%EF%BC%9F%E4%B8%8D%E5%AE%9E",
       "source": "baidu",
       "category": "general",
-      "summary": "近日，贵州茅台董事长陈华表示：白酒适龄消费人口将逐步减少，商务消费占比持续回落，节庆宴请、亲朋欢聚等场景占比不断提升，少喝酒喝好酒将成为长期主流。",
+      "summary": "2026年9月发布的《每月“科学”流言榜》辟谣称，洗涤剂泡沫越多不代表清洁力越强。此前有流言认为泡沫多则去污好。真相是，去污关键成分是表面活性剂，泡沫仅是其与空气混合的结果。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "7061b2a8948f",
-      "title": "“石榴姐”坐路边摊吃早餐无人识",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%9F%B3%E6%A6%B4%E5%A7%90%E2%80%9D%E5%9D%90%E8%B7%AF%E8%BE%B9%E6%91%8A%E5%90%83%E6%97%A9%E9%A4%90%E6%97%A0%E4%BA%BA%E8%AF%86",
+      "id": "cb4adb52a9ca",
+      "title": "仲景食品、今麦郎等被军采书面警告",
+      "url": "https://www.baidu.com/s?wd=%E4%BB%B2%E6%99%AF%E9%A3%9F%E5%93%81%E3%80%81%E4%BB%8A%E9%BA%A6%E9%83%8E%E7%AD%89%E8%A2%AB%E5%86%9B%E9%87%87%E4%B9%A6%E9%9D%A2%E8%AD%A6%E5%91%8A",
       "source": "baidu",
       "category": "general",
-      "summary": "近日，石榴姐苑琼丹在河北邢台路边摊吃早餐，周围无人认识。她点油条豆浆等仅需6元，感叹香港一碗通心粉需50元起步，物价差距大，难怪越来越多香港人来内地定居。",
+      "summary": "近日，海军采购管理部门向仲景食品股份有限公司、今麦郎食品股份有限公司、诸城外贸有限责任公司等企业出具书面警告。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "eca7a2722c7a",
-      "title": "少年骑电车超速失控摔倒被碾身亡",
-      "url": "https://www.baidu.com/s?wd=%E5%B0%91%E5%B9%B4%E9%AA%91%E7%94%B5%E8%BD%A6%E8%B6%85%E9%80%9F%E5%A4%B1%E6%8E%A7%E6%91%94%E5%80%92%E8%A2%AB%E7%A2%BE%E8%BA%AB%E4%BA%A1",
+      "id": "574b212c39b7",
+      "title": "聊天内容打码被AI轻松还原 民警提醒",
+      "url": "https://www.baidu.com/s?wd=%E8%81%8A%E5%A4%A9%E5%86%85%E5%AE%B9%E6%89%93%E7%A0%81%E8%A2%ABAI%E8%BD%BB%E6%9D%BE%E8%BF%98%E5%8E%9F+%E6%B0%91%E8%AD%A6%E6%8F%90%E9%86%92",
+      "source": "baidu",
+      "category": "ai",
+      "summary": "民警提示，马赛克只是把像素平均，色块里仍保留明暗信息。AI通过比对残留像素和上下文，就可能还原被遮住的文字内容。对外发布图片前，可直接裁剪掉涉及隐私的内容，或者用纯色实心矩形、纯色粗画笔等彻底覆盖敏感区域。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T23:58:39.135Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "05a5b000ecfa",
+      "title": "民进党官员竟用“罄竹难书”夸政绩",
+      "url": "https://www.baidu.com/s?wd=%E6%B0%91%E8%BF%9B%E5%85%9A%E5%AE%98%E5%91%98%E7%AB%9F%E7%94%A8%E2%80%9C%E7%BD%84%E7%AB%B9%E9%9A%BE%E4%B9%A6%E2%80%9D%E5%A4%B8%E6%94%BF%E7%BB%A9",
       "source": "baidu",
       "category": "general",
-      "summary": "12月25日，央视《今日说法》报道深圳交警电动自行车溯源打击专题。此前在2026年9月21日深夜，16岁高中生小陈给加班母亲送完宵夜返家时，在快速路上骑车失控摔倒被后车碾轧身亡。交警调查发现涉事车辆最高时速达56千米/小时，存在非法改装情况，并由此深挖出一条电动车非法改装、租赁产业链。",
+      "summary": "12月25日，台湾各县市负责人举行就职交接典礼。台当局内务部门负责人刘世芳在高雄参加活动时，用“罄竹难书”一词夸赞刚卸任的民进党籍前市长陈其迈的政绩，并呼吁台下鼓掌，台下宾客随即给予热烈掌声。画面传到网上后，岛内网民笑成一片，有人讽刺“语文老师哭了”。",
       "imageUrl": "",
-      "publishedAt": "2026-12-27T20:09:10.162Z",
+      "publishedAt": "2026-12-27T23:58:39.136Z",
       "tags": "[\"baidu\"]"
     }
   ],
-  "generatedAt": "2026-12-27T20:09:11.489Z"
+  "generatedAt": "2026-12-27T23:58:41.674Z"
 }
