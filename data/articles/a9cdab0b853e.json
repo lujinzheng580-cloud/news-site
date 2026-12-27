@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "a9cdab0b853e",
+    "title": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式",
+    "url": "https://www.ithome.com/1/048/014.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/048/014.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 12 月 27 日消息，粉丝团队 OpenGOAL 宣布将索尼 PS2 时代经典赛车游戏《Jak X: Combat Racing（杰克 X：战斗赛车）》移植到了 PC 平台。团队表示，该版本的离线模式已经可以正常运行，本地分屏功能预计也能使用，但暂时不支持在线比赛。\n\n与此同时，也有另一批团队 Project Reborn 借助 OpenGOAL 的成果，为移植版本加上了多人模式支持，允许 PC 玩家与使用 PlayStation 2 实机的玩家联机竞速。\n\n不过 Project Reborn 团队坦言，相应多人模式开发过程中使用了 AI 辅助编写代码，但每个版本都会由成员手动审查和测试。而 OpenGOAL 则明确规定，不接受新贡献者提交的 AI 生成游戏代码。团队希望确保旗下四款游戏均通过传统方式完成反编译。\n\n此外，OpenGOAL 也提醒用户，团队不会对其他来源的移植版本进行审核，使用此类项目需要自行承担风险。\n\n公开信息显示，《Jak X: Combat Racing》是由知名工作室顽皮狗（Naughty Dog）开发、索尼电脑娱乐发行的一款载具战斗竞速游戏，于 2005 年 10 月率先登陆 PlayStation 2 平台（后于 2017 年底推出 PS4 高清移植版）。本作是经典动作冒险系列《杰克与达斯特》（Jak and Daxter）的第四部作品，也是顽皮狗在该系列中亲自操刀的收官之作。\n\n游戏融合了高速飙车与重火力对抗。赛道上分布着红、黄、蓝、绿四种颜色的“Eco”能量球，玩家拾取后可获得导弹、机枪、地雷、防护盾等攻防武器，以及强大的涡轮加速。除了经典竞速赛外，游戏还提供死斗竞技场、夺旗、限时生存等多样模式，并支持高度自由的赛车外观与性能改装。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-27T01:51:53.822Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

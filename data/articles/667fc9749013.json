@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "667fc9749013",
+    "title": "全新 Linux 桌面环境 Sinty Desktop 开放测试：基于 Wayland 构建、提供 52 款自带应用",
+    "url": "https://www.ithome.com/1/048/021.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/048/021.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 27 日消息，据外媒 Linuxiac 报道，由 Vanilla OS 和 Bottles 项目创作者 Mirko Brombin 开发的新款 Linux 桌面环境 Sinty Desktop 现已开放测试，相应项目基于 Wayland 构建，使用 Foundation 编程语言编写，支持 Arch Linux、Fedora 等 9 个 Linux 发行版，IT之家附项目地址（https://sinty.dev/get-started/）。\n\n从界面设计来看，该桌面环境明显借鉴了 macOS 的设计风格，提供顶部面板、底部 Dock 栏以及类似 Spotlight 的搜索工具，应用程序菜单会显示在屏幕顶部面板中央，并随着用户切换窗口自动变化。\n\n在桌面功能方面，Sinty 支持为不同显示器设置独立工作区、窗口贴靠布局、触控板手势、会话恢复、剪贴板历史记录和屏幕录制，并可通过 KDE Connect 与智能手机互联。\n\n在个性化设置方面，用户能够调整全局强调色、透明度和模糊效果，配置屏幕触发角快捷操作，还可以通过插件扩展桌面功能。\n\nSinty 自带的软件生态也颇具规模，共包含 52 款应用，涵盖文件管理器、浏览器、邮件客户端、多媒体播放器，以及支持文字处理、电子表格、演示文稿和数据库功能的完整办公套件。用户也可以继续使用原有的 GTK、Qt 和 Flatpak 应用，无须完全依赖 Sinty 自带的软件。\n\n目前，Sinty 已提供 Arch Linux、Fedora、NixOS、Nobara、openSUSE、Solus、Ubuntu、Vanilla OS 和 Void Linux 共 9 个发行版的安装说明。如果用户不需要完整的 52 款预装应用，也可以选择安装 singularity-core 软件包，之后再按需添加单独应用。\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-27T01:51:53.820Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

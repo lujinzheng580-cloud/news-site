@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "0b2c653e8790",
+    "title": "“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题",
+    "url": "https://www.ithome.com/1/048/000.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/048/000.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 27 日消息，B站 UP 主“iiiiol”昨晚最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。\n\n该 UP 主直接在标题宣布，这次实现了“全太阳系首发 iOS 加屏下指纹”。\n\n据介绍，在 AI 的协助下，成功让小米 REDMI K90 手机在 iOS 26 系统下实现了屏下指纹功能，模拟机型为 iPhone 17。从画面可以看到，这台 K90 手机在设置页面能够找到“触控 ID 与密码”设置项，进去后可以添加指纹，并支持用于 iPhone 解锁、App Store 和自动填充密码。\n\n点击录入指纹后，演示画面会显示搭载 Touch ID 的非全面屏手机样式（类似 iPhone 8），但在实际录入过程中，会点亮 K90 自己的屏下指纹模块。值得一提的是，根据 UP 主分享的视频，K90 在刷入 iOS 26 后，屏下指纹录入正常、解锁功能正常（在“触控 ID 与密码”页面还可以验证是否录入成功）。\n\nUP 主还展示了 REDMI K90 在 iOS 系统时，开启屏下指纹的锁屏样式：\n\nIT之家注意到，UP 主还在评论区强调：“这是 iOS 原生的 Touch ID 录入界面，我们只接了底下的指纹服务；界面和手指提示都是系统自带的。”\n\n他还表示：“原生 Touch ID 确实走 Apple SEP。K90 没有 SEP，我们补了内核指纹驱动和软件信任的解锁通道，用户态用 libBKDM1 兼容层去接 iOS 的 BiometricKit；采集、比对还是高通 TA 做，匹配结果交给系统后按软件信任解锁。安全性低于原生 iPhone，Apple Pay 这类依赖 SEP 的功能用不了。”",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-27T01:51:53.825Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
