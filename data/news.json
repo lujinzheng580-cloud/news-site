@@ -2,204 +2,6 @@
   "success": true,
   "data": [
     {
-      "id": "e2ec18e7f17e",
-      "title": "VGN 发布蜻蜓 F2 V2 系列鼠标：重约 43g，首发 179 元起",
-      "url": "https://www.ithome.com/1/048/668.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.188Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "55e583defe97",
-      "title": "法院：私下录音不等于非法录音，关键要合法、真实、完整，并与其他证据相互印证",
-      "url": "https://www.ithome.com/1/048/681.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.188Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "9f0601317276",
-      "title": "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升",
-      "url": "https://www.ithome.com/1/048/709.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.188Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "73938f12d4af",
-      "title": "华擎公布英特尔 Z990 主板首发阵容，超十款产品 CES 2027 亮相",
-      "url": "https://www.ithome.com/1/048/711.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.188Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "dc7a050f3cc5",
-      "title": "布局核能电池汽车？吉利汽车集团急聘核能新型能源专家，负责车用动力系统机理研究等",
-      "url": "https://www.ithome.com/1/048/712.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.188Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "c5da51693715",
-      "title": "曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价",
-      "url": "https://www.ithome.com/1/048/713.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "03c0b3bd7ec8",
-      "title": "立讯精密旗下湖州立讯取得摩托车生产资质：定位“摆渡人”，不做自有品牌",
-      "url": "https://www.ithome.com/1/048/714.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "50a6bf22d201",
-      "title": "绿联 iDX6011 NAS 私有云开售：酷睿 Ultra 5 125H、32/64GB 内存，12999 元起",
-      "url": "https://www.ithome.com/1/048/715.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "db333344139a",
-      "title": "拓竹为涉大疆竞业纠纷员工兜底：支持维权，承担其相应经济负担",
-      "url": "https://www.ithome.com/1/048/716.htm",
-      "source": "ithome",
-      "category": "business",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "8424113e2ff7",
-      "title": "华为 Mate 90 系列手机更新 HarmonyOS 7.0.0.136 版本，标准版 / Pro 补齐四卡三待特性",
-      "url": "https://www.ithome.com/1/048/717.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "9bf51aa262db",
-      "title": "消息称华为 nova 17 标准 / 超能版采用常规比例设计，View 阔直板手机后置 2 亿红枫三摄",
-      "url": "https://www.ithome.com/1/048/718.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "6eb2010455c0",
-      "title": "2027 款福特 F-150 猛禽上市发布会定档 1 月 8 日，现款 82.88 万元",
-      "url": "https://www.ithome.com/1/048/721.htm",
-      "source": "ithome",
-      "category": "business",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "0a8819d719a2",
-      "title": "调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显",
-      "url": "https://www.ithome.com/1/048/722.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "d3adee958d40",
-      "title": "荣耀 X90 Pro Max“7 英寸大阔”手机规格曝光，明年 1 月 4 日发布",
-      "url": "https://www.ithome.com/1/048/757.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "4b25ec1adf64",
-      "title": "历史性突破！我国国产运 12E 飞机实现南极首飞",
-      "url": "https://www.ithome.com/1/048/759.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "9a9f7096b5d9",
-      "title": "打假网红“铁头”敲诈勒索案二审维持原判，获刑 8 年",
-      "url": "https://www.ithome.com/1/048/760.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.187Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "bbc76cc885ed",
-      "title": "大疆 Osmo Nano 2 旗舰穿戴相机开启预约，提供六款配色",
-      "url": "https://www.ithome.com/1/048/761.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "80b9df728a99",
-      "title": "深光发布中画幅镜头 AF 55mm F2.0：富士 GFX 卡口，预售 1980 元",
-      "url": "https://www.ithome.com/1/048/762.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
       "id": "3e6c27d18e48",
       "title": "联想拯救者 200W 氮化镓三 C 口适配器 C200 Pro 开售：单口最高 140W，399 元",
       "url": "https://www.ithome.com/1/048/764.htm",
@@ -207,7 +9,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
+      "publishedAt": "2026-12-29T00:45:21.983Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -218,7 +20,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
+      "publishedAt": "2026-12-29T00:45:21.983Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -229,7 +31,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
+      "publishedAt": "2026-12-29T00:45:21.982Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -240,7 +42,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
+      "publishedAt": "2026-12-29T00:45:21.982Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -251,7 +53,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
+      "publishedAt": "2026-12-29T00:45:21.982Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -262,7 +64,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
+      "publishedAt": "2026-12-29T00:45:21.982Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -273,7 +75,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
+      "publishedAt": "2026-12-29T00:45:21.981Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -284,7 +86,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
+      "publishedAt": "2026-12-29T00:45:21.981Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -295,7 +97,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.186Z",
+      "publishedAt": "2026-12-29T00:45:21.981Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -306,7 +108,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.185Z",
+      "publishedAt": "2026-12-29T00:45:21.981Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -317,7 +119,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.185Z",
+      "publishedAt": "2026-12-29T00:45:21.981Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -328,7 +130,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.185Z",
+      "publishedAt": "2026-12-29T00:45:21.980Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -339,7 +141,7 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.185Z",
+      "publishedAt": "2026-12-29T00:45:21.980Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -350,7 +152,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.185Z",
+      "publishedAt": "2026-12-29T00:45:21.980Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -361,7 +163,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.185Z",
+      "publishedAt": "2026-12-29T00:45:21.980Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -372,7 +174,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.185Z",
+      "publishedAt": "2026-12-29T00:45:21.980Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -383,7 +185,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.184Z",
+      "publishedAt": "2026-12-29T00:45:21.979Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -394,7 +196,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.184Z",
+      "publishedAt": "2026-12-29T00:45:21.979Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -405,7 +207,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.184Z",
+      "publishedAt": "2026-12-29T00:45:21.979Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -416,7 +218,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.184Z",
+      "publishedAt": "2026-12-29T00:45:21.979Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -427,7 +229,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.184Z",
+      "publishedAt": "2026-12-29T00:45:21.979Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -438,7 +240,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.184Z",
+      "publishedAt": "2026-12-29T00:45:21.978Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -449,7 +251,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.184Z",
+      "publishedAt": "2026-12-29T00:45:21.978Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -460,7 +262,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.183Z",
+      "publishedAt": "2026-12-29T00:45:21.978Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -471,7 +273,7 @@
       "category": "ai",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.183Z",
+      "publishedAt": "2026-12-29T00:45:21.978Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -482,7 +284,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.183Z",
+      "publishedAt": "2026-12-29T00:45:21.977Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -493,7 +295,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.183Z",
+      "publishedAt": "2026-12-29T00:45:21.977Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -504,29 +306,260 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:21.182Z",
+      "publishedAt": "2026-12-29T00:45:21.977Z",
       "tags": "[\"ithome\"]"
     },
     {
-      "id": "cdf77fff7092",
-      "title": "古巴宣布与美国断交",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
+      "id": "eaaf293e27c5",
+      "title": "三星三防手机 Galaxy XCover 8 渲染图曝光：改用高通芯片、8 年安卓更新",
+      "url": "https://www.ithome.com/1/048/814.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.977Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "8d0a8177ca0e",
+      "title": "ChatGPT 或将进一步整合 Spotify，有望在对话中支持完整歌曲播放",
+      "url": "https://www.ithome.com/1/048/815.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.977Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "f8c1139d9daf",
+      "title": "vivo Pad FE 平板曝光：紫光展锐 T7300 芯片、4GB 内存、15W 有线充电",
+      "url": "https://www.ithome.com/1/048/816.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.976Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "b16f5e9c1105",
+      "title": "民间移植 PC 版《密特罗德究极 4 穿越未知》游戏登场：支持 AMD FSR4 超分",
+      "url": "https://www.ithome.com/1/048/817.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.976Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "b47229afcaa0",
+      "title": "OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览：无需电脑，手机上边聊边做 App 并试玩",
+      "url": "https://www.ithome.com/1/048/818.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.976Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "344cbcdda14f",
+      "title": "三星 One UI 9.5 酝酿新功能：给每张照片“上户口”，拍摄到编辑全程可查",
+      "url": "https://www.ithome.com/1/048/820.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.976Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "6cc9b9051fca",
+      "title": "法国经济和财政部遭黑客攻击，地籍数据被盗",
+      "url": "https://www.ithome.com/1/048/821.htm",
+      "source": "ithome",
+      "category": "business",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.975Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "5ff447554f29",
+      "title": "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...",
+      "url": "https://www.ithome.com/1/048/822.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.975Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "000b2e1140a2",
+      "title": "摩托罗拉预热 Razr Flex 27 折叠屏手机：用巨型苹果调侃 iPhone Duo",
+      "url": "https://www.ithome.com/1/048/823.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.975Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "93d83c88fa05",
+      "title": "民间移植 PC 版《羊蹄山之魂》游戏登场，支持 DLSS、光追与帧生成",
+      "url": "https://www.ithome.com/1/048/824.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.974Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "715b60af9f73",
+      "title": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值",
+      "url": "https://www.ithome.com/1/048/825.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.974Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "d3b3758a9d76",
+      "title": "独显市场难做，英特尔 Xe4 Druid 恐缺席消费级游戏显卡",
+      "url": "https://www.ithome.com/1/048/826.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.974Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "ea870330b8c0",
+      "title": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
+      "url": "https://www.ithome.com/1/048/827.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.974Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "12b50e93ef25",
+      "title": "华硕预告新一代灵耀双屏笔记本：“新一代 DUO”即将到来",
+      "url": "https://www.ithome.com/1/048/828.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.973Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "c232c7ca9119",
+      "title": "马斯克放话：3~4 年后，星舰一天的运力将超过其他火箭全年总量",
+      "url": "https://www.ithome.com/1/048/829.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.973Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "ded0a27a8202",
+      "title": "戴耳机也能把 iPhone 存储空间塞满？苹果 AirPods Pro 3 被曝固件更新 Bug",
+      "url": "https://www.ithome.com/1/048/830.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.973Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "4041aae465fd",
+      "title": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
+      "url": "https://www.ithome.com/1/048/831.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.972Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "d5fc33133f69",
+      "title": "苹果 iOS 27 隐藏桌面编辑功能曝光：浮动工具栏、轻点多选等",
+      "url": "https://www.ithome.com/1/048/833.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.972Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "13d08a653c7f",
+      "title": "谷歌工程师用 Rust 重构 Chrome 浏览器标签页、地址栏和工具栏，减少 C++ 依赖",
+      "url": "https://www.ithome.com/1/048/834.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.971Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "bd5a2c206e23",
+      "title": "三星 Galaxy A18 5G 手机曝光：续航提升约 17%，国际版将支持卫星连接",
+      "url": "https://www.ithome.com/1/048/835.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.971Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "4ae08ba347fe",
+      "title": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能",
+      "url": "https://www.ithome.com/1/048/836.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:21.970Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "3e1332650755",
+      "title": "古巴通报美军袭击伤亡情况",
+      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E9%80%9A%E6%8A%A5%E7%BE%8E%E5%86%9B%E8%A2%AD%E5%87%BB%E4%BC%A4%E4%BA%A1%E6%83%85%E5%86%B5",
       "source": "baidu",
       "category": "general",
-      "summary": "当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。",
+      "summary": "当地时间12月28日，古巴国家主席迪亚斯-卡内尔通报，美军军机当天凌晨偷袭古巴革命武装力量下属企业设施，造成1人受伤、基础设施受损，火已扑灭；古军进入全面战备，呼吁避免局势升级。",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "16d9ff7ebbab",
-      "title": "中方强烈谴责美国对古巴发动打击",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E6%89%93%E5%87%BB",
+      "id": "d09727672b1f",
+      "title": "应中俄要求 联合国安理会紧急开会",
+      "url": "https://www.baidu.com/s?wd=%E5%BA%94%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82+%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E7%B4%A7%E6%80%A5%E5%BC%80%E4%BC%9A",
       "source": "baidu",
       "category": "general",
-      "summary": "12月28日，针对美军打击古巴，中方最新回应予以强烈谴责，指其严重违反国际法并侵犯古巴主权。此前，美国总统特朗普称美军已对古巴哈瓦那港发动精准打击。中方敦促美方立即停止军事行动，目前尚无中国公民伤亡报告。",
+      "summary": "当地时间12月28日，记者获悉，应中国和俄罗斯要求，联合国安理会将于29日上午召开紧急会议，讨论美国对古巴使用武力问题。28日早些时候，美国总统特朗普称对古巴无人机和导弹项目实施“有限打击”。古巴外长罗德里格斯随后宣布，古巴与美国断绝外交关系。",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -537,84 +570,84 @@
       "category": "general",
       "summary": "2027年元旦、春节假期即将来临，文化和旅游部发布假期出游提示，提醒广大游客做好出游准备，提前了解途经地、目的地天气及景区开放情况；提高安全意识，谨慎参与高风险项目，不前往未开发开放区域；关注出行与消防安全，全程系好安全带，倡导文明出游。",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "edbd8ec636c2",
-      "title": "A股尾盘又爆天量",
-      "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E5%B0%BE%E7%9B%98%E5%8F%88%E7%88%86%E5%A4%A9%E9%87%8F",
+      "id": "eb31e4f571c0",
+      "title": "DeepSeek大神：明年AI将强到无法想象",
+      "url": "https://www.baidu.com/s?wd=DeepSeek%E5%A4%A7%E7%A5%9E%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%BC%BA%E5%88%B0%E6%97%A0%E6%B3%95%E6%83%B3%E8%B1%A1",
       "source": "baidu",
-      "category": "business",
-      "summary": "12月28日，A股三大指数集体震荡，沪指跌0.11%，创业板指涨0.23%。尾盘资金异动，中证500ETF嘉实成交额突破70亿元，较上一交易日放量超20倍创历史纪录，创业板ETF易方达成交额达120亿元。分析人士指出，此前特朗普有关芯片出口限制的表态等海外风险扰动，引发市场对科技股担忧。",
+      "category": "ai",
+      "summary": "12月27日晚，DeepSeek研究员刘胜与发布2026年终总结长文，表示不能“大睡”，并预计2027年底AI将强大到难以想象。他主动教模型写算子以缩小国产与顶尖模型差距，称自我革命好过大洋彼岸的人来埋葬自己。",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "6fb00840c70f",
-      "title": "古巴革命领袖和国家主席均在古巴",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E9%9D%A9%E5%91%BD%E9%A2%86%E8%A2%96%E5%92%8C%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E5%9D%87%E5%9C%A8%E5%8F%A4%E5%B7%B4",
-      "source": "baidu",
-      "category": "general",
-      "summary": "当地时间12月28日，古巴外交部长罗德里格斯在哈瓦那举行的记者会上表示，古巴革命领袖劳尔·卡斯特罗和古巴国家主席迪亚斯-卡内尔目前均在古巴，他们将继续留在古巴，为保卫国家而战，必要时不惜牺牲生命。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "17bc6c485bbe",
-      "title": "演员终将回归普通职业",
-      "url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E7%BB%88%E5%B0%86%E5%9B%9E%E5%BD%92%E6%99%AE%E9%80%9A%E8%81%8C%E4%B8%9A",
+      "id": "e92c78566790",
+      "title": "成交额暴增超2500% 老手艺火爆出圈",
+      "url": "https://www.baidu.com/s?wd=%E6%88%90%E4%BA%A4%E9%A2%9D%E6%9A%B4%E5%A2%9E%E8%B6%852500%25+%E8%80%81%E6%89%8B%E8%89%BA%E7%81%AB%E7%88%86%E5%87%BA%E5%9C%88",
       "source": "baidu",
       "category": "general",
-      "summary": "12月28日，“明星没工作了”等话题冲上热搜。当前影视行业进入深度调整期，不少演员尝试做外卖骑手，AI替代蔓延至知名演员。这并非突然失业，而是演员正从“明星溢价”回归“普通职业”。网友认为以前捧得太高，现在只是回归正常。",
+      "summary": "近期，上海缝纫体验店人气走高，已有三十多家传统裁缝手艺成了都市人解压新选择；2026年上半年电商平台缝纫机成交额同比涨超25倍，情绪经济规模预计超3.1万亿元。",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "0bba4a88d45e",
-      "title": "《割猪草》将登上央视跨年舞台",
-      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%89%B2%E7%8C%AA%E8%8D%89%E3%80%8B%E5%B0%86%E7%99%BB%E4%B8%8A%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0",
+      "id": "23d8ede1314f",
+      "title": "蒙古国白灾为何逼得黄羊跨国逃命",
+      "url": "https://www.baidu.com/s?wd=%E8%92%99%E5%8F%A4%E5%9B%BD%E7%99%BD%E7%81%BE%E4%B8%BA%E4%BD%95%E9%80%BC%E5%BE%97%E9%BB%84%E7%BE%8A%E8%B7%A8%E5%9B%BD%E9%80%83%E5%91%BD",
       "source": "baidu",
       "category": "general",
-      "summary": "近日，凉山童谣《割猪草》词曲作者大秋带10名四川凉山美姑县孩子赴北京，参加央视跨年晚会录制。此前，大秋作为助学志愿者结缘大凉山，他为患病阿姐创作的《割猪草》因充满泥土气火遍全网。大秋表示，此行带孩子们看升旗、上央视，是想埋下热爱的种子。",
+      "summary": "近日，蒙古国遭遇严重白灾，约79%国土被积雪覆盖，部分地区厚达70厘米，致使黄羊难以刨雪觅食。为生存，黄羊翻越边境围栏迁徙至内蒙古越冬。",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "336b46a687cb",
-      "title": "山姆499元羊毛大衣被疯抢",
-      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E7%96%AF%E6%8A%A2",
+      "id": "c47218936e50",
+      "title": "C罗呼吁各国领袖停止战争",
+      "url": "https://www.baidu.com/s?wd=C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89",
       "source": "baidu",
       "category": "general",
-      "summary": "近日，不少网友分享山姆售价499元的大衣，称其“物美价廉”“版型很好”“断货王”，另有部分人发帖求购。店员称，大衣半个月前已开始断码，补货情况未知，目前899元长款还有少量现货。",
+      "summary": "12月28日，C罗在环球足球奖颁奖典礼上获颁“最伟大奖”，并呼吁各国领导人停止战争，希望2027年迎来和平。他表示，世界需要和平与有尊严的生活，并透露目前职业生涯已打进992球，距离千球纪录仅差8球。",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "10afb30a00be",
-      "title": "特朗普把台湾放括号里 民进党吓跪了",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E6%8B%AC%E5%8F%B7%E9%87%8C+%E6%B0%91%E8%BF%9B%E5%85%9A%E5%90%93%E8%B7%AA%E4%BA%86",
+      "id": "c1bdcc959f20",
+      "title": "古巴国家主席警告：可能是任何国家",
+      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%8F%AF%E8%83%BD%E6%98%AF%E4%BB%BB%E4%BD%95%E5%9B%BD%E5%AE%B6",
       "source": "baidu",
       "category": "general",
-      "summary": "当地时间12月27日，特朗普发文将台湾地区标注在中国之后的括号内，此前还两次强调台湾是中国的一部分。这种表述变化，对民进党当局的冲击是实质性的，他们完全“吓跪”了。",
+      "summary": "当地时间12月28日，美军空袭古巴首都哈瓦那后，古巴国家主席迪亚斯-卡内尔发表电视讲话。他表示，今天（遭袭的）是古巴，明天就可能是世界上其他任何国家，呼吁国际社会谴责美国的“懦弱行径”。",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "4f7616979809",
-      "title": "古巴：将军事回应任何侵略",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94%E4%BB%BB%E4%BD%95%E4%BE%B5%E7%95%A5",
+      "id": "3cd837445a5a",
+      "title": "任珠峰被查 江西：坚决拥护党中央决定",
+      "url": "https://www.baidu.com/s?wd=%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5+%E6%B1%9F%E8%A5%BF%EF%BC%9A%E5%9D%9A%E5%86%B3%E6%8B%A5%E6%8A%A4%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A",
       "source": "baidu",
       "category": "general",
-      "summary": "当地时间28日，古巴革命武装力量发布公告称，古巴将军事回应任何侵略，并呼吁捍卫和平。革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。",
+      "summary": "12月28日，江西省委常委会召开会议，通报中央纪委国家监委对任珠峰涉嫌严重违纪违法进行纪律审查和监察调查的决定。与会同志一致表示坚决拥护党中央决定。会议强调，要持之以恒推进全面从严治党，保持反腐败高压态势。",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "2c0b2b50825f",
+      "title": "《美顺与长生》婚姻话题引争议",
+      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E3%80%8B%E5%A9%9A%E5%A7%BB%E8%AF%9D%E9%A2%98%E5%BC%95%E4%BA%89%E8%AE%AE",
+      "source": "baidu",
+      "category": "general",
+      "summary": "12月28日，由黄轩、刘浩存主演的《美顺与长生》正式开播。剧中婚姻话题引争议，被指美化未成年少女嫁给傻子，编剧耿旭红发声希望观众能感受到剧中人物的真情实感。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -625,42 +658,9 @@
       "category": "general",
       "summary": "近日，网传四川泸县6.0级地震、致两人死亡、6.2万户停电均为谣言，实际为4.5级地震，无人员伤亡。",
       "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "5d2ab5e3b9a4",
-      "title": "多地宣布结婚发钱",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1",
-      "source": "baidu",
-      "category": "general",
-      "summary": "2027年元旦，多地婚姻登记点加班服务，不少特色登记点号源紧张。如今婚姻登记已实现全国通办，多地推出新婚红包、消费券等奖励，完善婚育支持，降低婚育成本，鼓励适龄婚育。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "36516825abaa",
-      "title": "“这鞋子怎么看起来又冷又暖和”",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%BF%99%E9%9E%8B%E5%AD%90%E6%80%8E%E4%B9%88%E7%9C%8B%E8%B5%B7%E6%9D%A5%E5%8F%88%E5%86%B7%E5%8F%88%E6%9A%96%E5%92%8C%E2%80%9D",
-      "source": "baidu",
-      "category": "general",
-      "summary": "UGG推出融合雪地靴与高跟设计的新款短靴，售价1799元起，有不同面料版本。客服提示不适合在雪地穿着，新奇设计引发网友热议，有人调侃它兼顾了保暖与好看。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "a03cc0a72e28",
-      "title": "特朗普称对古巴的打击“完全成功”",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E7%9A%84%E6%89%93%E5%87%BB%E2%80%9C%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F%E2%80%9D",
-      "source": "baidu",
-      "category": "general",
-      "summary": "当地时间12月28日，美国总统特朗普宣称，美军针对古巴的打击“完全成功”。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T16:21:22.016Z",
+      "publishedAt": "2026-12-29T00:45:23.541Z",
       "tags": "[\"baidu\"]"
     }
   ],
-  "generatedAt": "2026-12-28T16:21:24.213Z"
+  "generatedAt": "2026-12-29T00:45:26.395Z"
 }

@@ -8,10 +8,10 @@
     "sourceId": "https://www.ithome.com/1/048/778.htm",
     "category": "general",
     "summary": "",
-    "content": "IT之家 12 月 28 日消息，12 月 22 日，月之暗面推出首个 Flash 模型 Kimi 3.2 Flash。\n\n月之暗面今日宣布，Kimi K3.2 Flash 模型 API 正式上线 Kimi 开放平台，支持 5 档推理强度（low、medium、high、xhigh 和 max）。\n\n官方表示，考虑到 max 档位为了追求最高性能，可能会过度思考，推荐默认使用 medium 或 high，仅在最具挑战性的复杂任务中使用 xhigh 或 max。\n\n价格方面，Kimi K3.2 Flash 模型每百万 token 输入 2 元，输出 8 元；命中缓存的输入 0.04 元，相比未命中输入节省 98%。\n\n《月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配》\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "content": "",
     "imageUrl": "",
     "authorName": "",
-    "publishedAt": "2026-12-28T16:21:21.185Z",
+    "publishedAt": "2026-12-29T00:45:21.980Z",
     "tags": "[\"ithome\"]",
     "viewCount": 0
   }
