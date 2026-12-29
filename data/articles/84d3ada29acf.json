@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "84d3ada29acf",
+    "title": "断网也能聊：谷歌 Gemini 测试端侧离线对话功能，支持下载 Gemma 4 模型",
+    "url": "https://www.ithome.com/1/049/410.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/049/410.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 29 日消息，据 Android Authority 美国东部时间 12 月 29 日报道，通过对 Android 版 Google 应用最新 APK 的拆解发现，谷歌正在为 Gemini 筹备端侧离线对话功能。用户可通过下载本地 AI 模型，在手机无网络时直接于端侧生成回复。\n\n在 Android 版 Google 应用 17.88.13.sa.arm64 版本中，Android Authority 手动调出了相关测试界面，其中将 Gemma 4 列为可下载的离线 AI 模型；在预览界面中点击该选项后，应用会弹出下载确认对话框。\n\n其实，无网络生成 AI 回复并非全新概念，谷歌此前已允许用户通过 AI Edge Gallery 应用在智能手机上本地运行 Gemma 4。不过，Gemini 此次实现方式的一大亮点在于，用户无需在“在线对话”和“离线对话”之间二选一，而是在同一段对话中自由切换云端与端侧模型。\n\n举个例子，用户可以在家里通过 Gemini 开始规划假期行程，在飞行途中切换至提前下载好的本地模型继续完善攻略，落地后再无缝切回偏好的云端模型，整个过程都在同一段对话中完成。\n\n应用内字符串还显示，谷歌似乎正在准备一条引导提示，用于在手机断网时鼓励用户切换至端侧模型：\n\nassistant_ui_candybar_on_device_model_title：\"You're offline\"（你已离线）\n\nassistant_ui_candybar_on_device_model_message：\"Switch to Gemma 4 to keep chatting on your device.\"（切换至 Gemma 4 以继续在你的设备上对话）\n\nassistant_ui_candybar_on_device_model_action：\"Use Gemma 4\"（使用 Gemma 4）\n\n此外，其他代码字符串还透露谷歌正在筹备后台下载、下载校验以及下载失败自动重试等配套机制。\n\nIT之家注意到，这是谷歌近期持续强化 Gemini 离线体验的又一动作。此前，Android Authority 已先后于 2026 年 11 月 6 日（未获取到精确时分）和 12 月 2 日（未获取到精确时分）披露，谷歌正在筹备需提前联网配置的 Gemini Live 离线模式，以及“保存近期对话和图片供离线使用”开关与离线语音提示词排队发送功能。\n\n相较于单纯回顾历史对话或提前暂存问题，端侧 AI 的加入有望让 Gemini 在完全断网的环境下也成为真正实用的助手。\n\n截至目前，Gemma 4 是代码中唯一提及的离线模型，但谷歌未来也可能提供更多端侧模型选择。现阶段尚不清楚谷歌计划采用 Gemma 4 的哪一具体版本、对应哪些硬件门槛，也不确定即将推出的 Gemini Live 离线模式是否会共用同一套底层技术。\n\n尽管 Android Authority 手动触发了谷歌的原生测试界面，但目前仍无法实际下载模型或测试离线回复效果。目前代码中的硬编码数值显示该模型下载包预计约为 2.6GB，且暂未公布谷歌计划何时正式推出该功能。（注：APK 拆解基于开发中的未发布代码，相关功能最终未必会上线。）",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-29T16:00:24.688Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

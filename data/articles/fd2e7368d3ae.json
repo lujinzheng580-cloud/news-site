@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "fd2e7368d3ae",
+    "title": "用安卓手机铺路：WinDroid 项目公布，装个 APK 就能原生跑 Windows 10 Mobile 重温经典体验",
+    "url": "https://www.ithome.com/1/049/396.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/049/396.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 29 日消息，开发者 WindySha（Jack_Xia_）现已公布 WinDroid 项目，可令安卓手机原生运行 Windows 10 Mobile 系统，用户只需安装一个 APK 即可重温当年经典体验，IT之家附项目地址（https://github.com/WindySha/WinDroid/releases/tag/v0.7.8）。\n\nIT之家获悉，该项目基于 Windows 10 Mobile 10.0.15254 版本，内置 Calculator+、Photos+、Notes+、Clock+、Camera+ 和 Browser+ 等多款原生 ARM64 配套应用。用户亦可以通过 Windows 开发者模式安装自己的 ARM64、ARM32 格式 APPX 应用包。\n\n据开发者介绍，WinDroid 将 Windows 系统中的各个进程映射为安卓应用沙盒内的 Linux 进程，多个进程通过共享内存访问内核状态。当 Windows 程序执行系统调用时，WinDroid 会通过 seccomp 捕获相关指令，并由自身实现的用户态内核进行处理。由于 Windows 10 Mobile 与现代安卓手机均采用 ARM64 架构，因此项目能够避免对大部分系统程序进行指令翻译，实现原生代码执行，降低性能负载。\n\n在硬件适配方面，WinDroid 能够调用安卓手机的触摸屏、按键、网络、扬声器、摄像头和电池等硬件资源，并通过 Vulkan 提供可选的 GPU 绘制支持。目前系统默认使用微软的软件图形渲染器 WARP 处理 Direct3D 图形内容。\n\n兼容性方面，WinDroid 要求设备搭载 ARM64 处理器，并运行 Android 12 或更新版本（例如 Surface Duo 初代 / 二代），同时需要约 4 至 5 GB 可用存储空间。项目首次启动时会自动下载 Windows 10 Mobile 系统镜像，用户也可以自行构建并导入 .w10p 格式镜像。完成初始化后，系统通常需要 1 至 3 分钟即可启动。\n\n不过，由于 Windows 10 Mobile 已经停止维护多年，如今微软账户登录、Microsoft Store 应用商店、OneDrive 同步等服务可能已无法正常使用，同时也不建议用户在相应系统中登录重要账户、访问不可信网站。\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-29T16:00:24.690Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
