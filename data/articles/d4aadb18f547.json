@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "d4aadb18f547",
+    "title": "索尼 PS6 芯片疑遭曝光，AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订",
+    "url": "https://www.ithome.com/1/050/060.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/050/060.htm",
+    "category": "technology",
+    "summary": "",
+    "content": "IT之家 12 月 30 日消息，Wccftech 今日报道，索尼 PlayStation 6（PS6）芯片研发可能已经进入较为成熟的阶段。\n\nAnandTech 论坛用户 SixPie 今日在 AMD 即将推出的 Alpha Trion（RDNA 5）Windows 驱动中，发现了疑似与索尼下一代游戏主机有关的芯片代号，其中 ATLite1 已标记为 B0 修订版本。\n\n驱动中出现的相关条目包括 ATLite1 B0 和 ATLite3。由于 AMD 此前曾使用 Lite 后缀命名游戏主机 GPU，例如 PS5 的 GPU 代号为 Navi10Lite，因此他推测这两款芯片将与索尼下一代游戏硬件有关。\n\n其中，两种不同配置可能分别对应传闻中的 PS6 家用主机 Orion，以及 PS6 掌机 Canis。不过，目前索尼和 AMD 均未确认这些代号与 PlayStation 硬件之间存在关联。\n\n另外，ATLite1 已经出现 B0 修订标记。芯片研发通常以 A0 代表首个实体版本，而 B0 则意味着芯片经过初步测试后进行了重要修订，通常涉及问题修复和设计改进。\n\n索尼目前尚未公布 PS6 的正式发布时间。IT之家此前报道，索尼集团总裁兼 CEO 十时裕树 12 月 17 日在接受瑞穗证券高级分析师 Yasuo Nakane 采访时表示，PS5 目前表现良好，索尼没有必要积极推动新一代主机换代。\n\n十时裕树透露，PS5 累计销量已经达到 1 亿台，玩家参与度也维持在较高水平。索尼希望在保持现有玩家活跃度的同时，逐步推动硬件销量增长，并在规划未来产品时考虑玩家反馈。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-30T17:36:29.094Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
