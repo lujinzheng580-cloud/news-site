@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "0053864faef0",
+    "title": "说话时也能听用户说，蚂蚁集团开源全双工语音模型 LLaDA3.0-Live",
+    "url": "https://www.ithome.com/1/049/854.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/049/854.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 30 日消息，蚂蚁集团昨日（29 日）开源中英双语全双工语音模型 LLaDA3.0-Live。它在说话时也能听用户说；用户插话，它可以停下来听；用户只应一声“嗯”，它可以接着讲。\n\n听：流式音频编码器每 400 毫秒处理一段新声音。即使 AI 正在播放回复，新的语音也会继续送进来。\n\n判断：Thinker 结合刚听到的声音和对话上下文，决定继续听、暂时安静、正式回答，还是简短附和。它采用混合专家架构，总参数量 79 亿，每个词元激活 13 亿参数。\n\n说：Talker 把回复转成 24 kHz 语音，每帧 80 毫秒。用户插话时，一旦 Thinker 决定把话让出来，系统就取消当前语音合成，丢弃还没播放的音频。\n\nLLaDA3.0-Live 在 Artificial Analysis Intelligence Index – Conversational Dynamics 评测中获得 94.3 分，在 Full-Duplex-Bench v3 任务委派评测中取得 53.0% 的首次成功率。两项成绩均在技术报告对比的开源模型中排名第一。\n\nHugging Face：https://huggingface.co/inclusionAI/LLaDA3.0-Live\n\nModelScope：https://modelscope.cn/models/inclusionAI/LLaDA3.0-Live\n\nGitHub：https://github.com/inclusionAI/LLaDA3.0-Live\n\narxiv：https://arxiv.org/abs/2612.44721\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-30T09:58:33.293Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
