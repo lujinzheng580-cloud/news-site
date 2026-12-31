@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "59bb1d090ce8",
+    "title": "RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能",
+    "url": "https://www.ithome.com/1/050/175.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/050/175.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现在 Linux 平台上，开源英伟达（NVIDIA）驱动已缩短性能差距，已达到官方约 60% 性能。\n\nIT之家援引博文介绍，与 AMD、Intel 的 Mesa 驱动不同，英伟达的官方驱动是闭源的，无法直接并入 Linux 内核。为此，社区推出了 Nouveau 内核驱动和 NVK 开源 Vulkan 驱动，希望替代闭源驱动栈。\n\n本次测试显卡为 GeForce RTX 4080（Ada）和 GeForce RTX 5080（Blackwell），在官方驱动方面，运行 620.73.04 版本。\n\n结果显示，开源方案整体仍明显落后，多数测试项目的得分集中在专有驱动的 50% 至 70%。按几何平均值计算，在 GeForce RTX 4080 上，开源驱动组合的性能约为专有驱动的 61%。在 RTX 5080 上，这一比例降至 59%。\n\n功能方面也有短板，NVK 目前尚不支持 NVIDIA 硬件上的光线追踪，需要光追的 Vulkan 渲染测试因此无法完成。\n\n在游戏测试中，4K 分辨率下运行《蝙蝠侠：阿卡姆骑士》时，RTX 5080 约为专有驱动的 69%，RTX 4080 则达到 79%。《尘埃拉力赛 2》约为 78%，《杀手 3》为 53% 至 60%。《赛博朋克 2077》表现最弱，仅为专有驱动的 40% 至 50%。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-31T03:37:41.590Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

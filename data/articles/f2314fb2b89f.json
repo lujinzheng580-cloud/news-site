@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "f2314fb2b89f",
+    "title": "14 分钟猛充 111 度电，实测显示 AMG GT SUV 峰值充电功率可达 737kW",
+    "url": "https://www.ithome.com/1/050/083.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/050/083.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 31 日消息，据外媒 insideevs 报道，AMG 纯电新车 AMG GT SUV 的额定充电功率高达 710kW，单看参数就远超所有非中国品牌的电动汽车，实际表现甚至更胜一筹。\n\n充电网络运营商 Electra 透露，当地时间 27 日，一辆 AMG GT SUV 在德国汉堡实测峰值充电功率达到 737kW。\n\n据 Electra 一名员工在领英分享的数据，这辆 AMG GT SUV 仅用 14 分钟就充入 111kWh 电量，几乎相当于特斯拉 Model Y 电池容量的 1.5 倍。比峰值功率更亮眼的是整条充电曲线。电量充至约 50% 之前，充电功率始终保持在 600kW 以上，直至电量达到 70%，充电功率仍超过 400kW。\n\nIT之家从报道中获悉，即便充到 80%，充电功率还有 300kW。\n\nAMG GT SUV 堪称奔驰迄今技术探索最为大胆的纯电车型之一，其搭载外形扁平、形似圆饼的高功率密度轴向磁通电机，WLTP 续航里程最高达 700km，按 EPA 工况估算约为 599km。顶配 GT 63 车型拥有 1153 马力的最大功率和 2000N·m 的峰值扭矩。\n\n另一边，凭借 600kW 的峰值充电功率，AMG GT 轿车成为美国市场充电最快的在售电动汽车。到了 2027 年，预计也只有同系列的 SUV 车型能够刷新这一纪录。\n\n按照奔驰公布的数据，支持 710kW 快充的 AMG GT SUV 配备 128kWh 电池，电量从 10% 充至 80% 仅需 12 分钟。即使换用更常见的 400kW 充电桩，预计也只需 16 分钟。\n\n要实现这样的充电速度，除了车辆本身支持，还得有合适的充电桩。此次 AMG GT SUV 使用的是 Alpitronic 旗下 HYC1000 兆瓦级充电桩，单个 CCS 充电接口即可输出超过 1000A 的电流，最大功率达 1000kW。在美国，另一家充电网络运营商 ChargePoint 则计划部署功率可达 750kW 的充电桩。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-31T03:37:41.593Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
