@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "a4cc401bcb20",
+    "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+    "url": "https://www.ithome.com/1/050/665.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/050/665.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。\n\n他成功将这款原本只有 896 个 CUDA 核心的 GPU 恢复了完整的 TU106 配置，使其 CUDA 核心增至 2304 个，同时激活了“RTX”显卡才有的 RT 核心与 Tensor 核心，整体规格直接提升到 RTX 2070 级别，《赛博朋克 2077》游戏帧率达到解锁前的 3.54 倍之高。\n\nZuzeTt 使用的是 NV UEFI Unlocker 最新 v2.3.0-rc7 实验版本，将该显卡启用的流式多处理器（SM）数量从 14 个增加至 36 个，图形处理集群（GPC）数量从 2 个增加至 3 个，CUDA 核心数量增加约 157%，这也是目前该工具成功开核案例中最夸张的一款。\n\n根据 ZuzeTt 公布的测试数据，在一项采用 FP32 累加的矩阵乘加测试中，这张 GTX 1650 的算力从 0.79 TFLOPS 跃升至 44.75～45.41 TFLOPS，达到原来的约 57 倍。\n\n游戏测试方面，ZuzeTt 采用了英特尔酷睿 i5-9400F 处理器平台，在 Gentoo Linux 系统下通过 Proton 运行《赛博朋克 2077》，采用 1080p 分辨率，大部分画质选项设为中等，每种设置各运行一次游戏内置基准测试。\n\n关闭 DLSS 和光线追踪后，游戏平均帧率从 42.76 FPS 提升至 59.28 FPS，增幅约为 39%。\n\n开启 DLSS 超分辨率平衡模式、关闭光追，采用传统 CNN 模型时，平均帧率从 44.72 FPS 提升至 85.51 FPS，增幅约为 91%。\n\n切换至第二代 Transformer 模型后，平均帧率从 20.19 FPS 提升至 71.39 FPS，增幅达 254%，且无需开启帧生成。\n\n即便开启中等光追照明，采用 CNN 和第二代 Transformer 模型时，平均帧率也分别从 18.04 FPS 和 11.87 FPS 提升至 32.39 FPS 和 32.41 FPS。\n\nIT之家提醒：完整的 TU106 核心配备 36 个 RT 光追核心和 288 个 Tensor 张量核心，但并非所有 GTX 1650 显卡都采用 TU106 核心，部分芯片被屏蔽的计算单元也可能存在硬件缺陷，无法稳定解锁。\n\n另外，即使成功解锁全部 2304 个 CUDA 核心，ZuzeTt 手中的这张 GTX 1650 仍然只有 4GB GDDR6 显存，功耗上限为 90W，实际游戏性能与 RTX 2070 仍有差距。所以，开核只能将其纸面规格提升到 RTX 2070 级别，而无法将其性能提升到 RTX 2070 级别。\n\n《AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个》\n\n《影驰推出 GTX 1650 Ultra 显卡：采用“高端”TU106 核心》\n\n《升级 TU106 核心 + GDDR6 显存，七彩虹三风扇 GTX 1650 售价 1199 元》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-31T19:03:59.256Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

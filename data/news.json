@@ -2,303 +2,6 @@
   "success": true,
   "data": [
     {
-      "id": "a2da32913a18",
-      "title": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度",
-      "url": "https://www.ithome.com/1/050/401.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.630Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "1880eb073738",
-      "title": "投票：微信被曝灰测聊天记录云备份，如果付费你愿意吗？",
-      "url": "https://www.ithome.com/1/050/403.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.630Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "5c8e48e5a6e0",
-      "title": "品牌 Logo 暗藏玄机：苹果 iPhone 窃密软件 P7 新变种曝光，可窃取密码与微信消息",
-      "url": "https://www.ithome.com/1/050/404.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.630Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "421dc0ae3bbd",
-      "title": "《金融时报》：2027 年将成 AI 硬件之年，苹果、OpenAI 等竞逐智能手机替代赛道",
-      "url": "https://www.ithome.com/1/050/405.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.630Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "b148ccdb8f17",
-      "title": "禾赛：激光雷达累计交付破 500 万台刷新行业纪录，每 8 秒下线一台",
-      "url": "https://www.ithome.com/1/050/409.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.630Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "bb739d618090",
-      "title": "“我爸刷 AI 短剧刷魔怔了”：父亲把亲女儿当“心机女”、把女婿当“抢房贼”",
-      "url": "https://www.ithome.com/1/050/412.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.630Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "a40fd54b9444",
-      "title": "不含本体：索尼 PS+ 1 月入库游戏《羊蹄山之魂：奇谭模式》引争议",
-      "url": "https://www.ithome.com/1/050/423.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.629Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "b222ee7a1744",
-      "title": "905.6 公里！峰飞航空 2 吨级 eVTOL 单次飞行航程刷新世界纪录",
-      "url": "https://www.ithome.com/1/050/426.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.629Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "0c114ecc3fce",
-      "title": "一块充电宝挑战全球航空安全：国际航协新规明日落地，超过 100Wh 禁带、每人最多两个",
-      "url": "https://www.ithome.com/1/050/447.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.629Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "20319d096e42",
-      "title": "最高降 600 元，消息称 OPPO 明年 1 月 1 日对部分机型降价",
-      "url": "https://www.ithome.com/1/050/452.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.629Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "58e1e814e595",
-      "title": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
-      "url": "https://www.ithome.com/1/050/465.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.629Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "b0cfed205c35",
-      "title": "国产 x86 CPU 厂商兆芯科创板 IPO 审核状态恢复为“已问询”，拟募资 41.69 亿元研发新一代处理器",
-      "url": "https://www.ithome.com/1/050/467.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.629Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "1558e5afdb76",
-      "title": "工信部：2026 年前 11 个月我国软件业务收入 147497 亿元，同比增长 8.4%",
-      "url": "https://www.ithome.com/1/050/478.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.629Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "0667a4379801",
-      "title": "发售近 30 年，玩家把 1997 年初代《GTA》改成了 3D 第三人称",
-      "url": "https://www.ithome.com/1/050/482.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.629Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "2514db146694",
-      "title": "TRYX 推出 NOVA 360 ARGB 液冷：320W 解热，3.95\" 720p 方屏，699 元",
-      "url": "https://www.ithome.com/1/050/495.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.629Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "0e017e91a980",
-      "title": "2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务将由阿里通信承接运营",
-      "url": "https://www.ithome.com/1/050/510.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.628Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "362da75ff1c8",
-      "title": "特斯拉北美推送 FSD v15.2.1 更新，重点优化车速与泊车体验",
-      "url": "https://www.ithome.com/1/050/521.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.628Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "79882d1525c2",
-      "title": "科睿带来 Q70X5 显示器：27\" QHD 360Hz 三模，到手价 1298.7 元",
-      "url": "https://www.ithome.com/1/050/522.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.628Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "b40ea06b8df0",
-      "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
-      "url": "https://www.ithome.com/1/050/524.htm",
-      "source": "ithome",
-      "category": "ai",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.628Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "443a77eeb38f",
-      "title": "曝中国电信一子公司全员绩效为零，通知称“今年全额绩效超支，明年也要严控”",
-      "url": "https://www.ithome.com/1/050/525.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.628Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "fa1882b33043",
-      "title": "储能电池出货全球第二：亿纬锂能预计 2026 全年归母净利润超 60.36 亿元，同比预增 46~56%",
-      "url": "https://www.ithome.com/1/050/528.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.628Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "59f1627cca48",
-      "title": "苹果玩起“魔术”：iPhone 20 Pro 视觉零边框探秘，透镜效应藏起黑边",
-      "url": "https://www.ithome.com/1/050/532.htm",
-      "source": "ithome",
-      "category": "technology",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.627Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "c0a5827c24d6",
-      "title": "中消协测试 20 款助听器：半数样品关键参数标注不全",
-      "url": "https://www.ithome.com/1/050/543.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.627Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "8629a5fee617",
-      "title": "存动力中断风险：福特、林肯在华召回逾 1.5 万辆汽车",
-      "url": "https://www.ithome.com/1/050/549.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.627Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "3fdd45b1e4f9",
-      "title": "发动机皮带张紧器强度不足或导致熄火，斯巴鲁中国召回数百辆进口森林人、XV 混合动力汽车",
-      "url": "https://www.ithome.com/1/050/550.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.627Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "a3d6a63b36e4",
-      "title": "因冷却液泵存起火隐患，宝马在华召回近 69 万辆汽车",
-      "url": "https://www.ithome.com/1/050/553.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.627Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
-      "id": "2bc799590fab",
-      "title": "前轮制动软管存安全隐患，奔驰召回超 8.4 万辆进口 S 级轿车",
-      "url": "https://www.ithome.com/1/050/554.htm",
-      "source": "ithome",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.627Z",
-      "tags": "[\"ithome\"]"
-    },
-    {
       "id": "96efb8e3e25d",
       "title": "喇叭无法正常鸣响、驱动电机线束存隐患，一汽丰田召回近 9 万辆 bZ3 纯电动汽车",
       "url": "https://www.ithome.com/1/050/555.htm",
@@ -306,7 +9,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.627Z",
+      "publishedAt": "2026-12-31T19:03:59.260Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -317,7 +20,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.627Z",
+      "publishedAt": "2026-12-31T19:03:59.260Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -328,7 +31,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.626Z",
+      "publishedAt": "2026-12-31T19:03:59.260Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -339,7 +42,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.626Z",
+      "publishedAt": "2026-12-31T19:03:59.260Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -350,7 +53,7 @@
       "category": "business",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.626Z",
+      "publishedAt": "2026-12-31T19:03:59.260Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -361,7 +64,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.626Z",
+      "publishedAt": "2026-12-31T19:03:59.260Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -372,7 +75,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.626Z",
+      "publishedAt": "2026-12-31T19:03:59.260Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -383,7 +86,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.626Z",
+      "publishedAt": "2026-12-31T19:03:59.260Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -394,7 +97,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.625Z",
+      "publishedAt": "2026-12-31T19:03:59.260Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -405,7 +108,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.625Z",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -416,7 +119,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.625Z",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -427,7 +130,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.625Z",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -438,7 +141,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.625Z",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -449,7 +152,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.624Z",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -460,7 +163,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.624Z",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -471,7 +174,7 @@
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.624Z",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
       "tags": "[\"ithome\"]"
     },
     {
@@ -482,19 +185,338 @@
       "category": "technology",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:16.623Z",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
       "tags": "[\"ithome\"]"
     },
     {
-      "id": "877827187e42",
-      "title": "习近平发表二〇二七年新年贺词",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%8F%91%E8%A1%A8%E4%BA%8C%E3%80%87%E4%BA%8C%E4%B8%83%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
-      "source": "baidu",
+      "id": "f871486e9895",
+      "title": "开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价",
+      "url": "https://www.ithome.com/1/050/618.htm",
+      "source": "ithome",
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
+      "publishedAt": "2026-12-31T19:03:59.259Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "ef7b1e491779",
+      "title": "公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战",
+      "url": "https://www.ithome.com/1/050/619.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "1395318bd880",
+      "title": "原“死了么”App 团队完成近 1000 万融资，估值 2 亿元",
+      "url": "https://www.ithome.com/1/050/620.htm",
+      "source": "ithome",
+      "category": "business",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "f43b901b44e1",
+      "title": "让索尼 PS Portal 变身安卓掌机：搭载高通骁龙 680 + 4GB 内存，开发者成功刷入 Android 15",
+      "url": "https://www.ithome.com/1/050/621.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.259Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "2aa93b45adb9",
+      "title": "韩国 2 公斤两轮月球车明年奔月，冲击该国首次月面行驶",
+      "url": "https://www.ithome.com/1/050/632.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "60233e42a150",
+      "title": "北汽制造被曝正进行人员及组织架构调整，知情人士称 212 品牌或是未来发展重点",
+      "url": "https://www.ithome.com/1/050/633.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "5049a946c37b",
+      "title": "P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用",
+      "url": "https://www.ithome.com/1/050/635.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "5cda3a069962",
+      "title": "小米澎程 2027 年 1-2 月限时权益公布：珍珠白车漆、砂陶米 / 摩卡棕双色内饰等免费送",
+      "url": "https://www.ithome.com/1/050/636.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "a4bf3138366c",
+      "title": "QQ 鸿蒙版 App 获 9.3.3 邀测升级，空间新增设置手机机型展示",
+      "url": "https://www.ithome.com/1/050/647.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "6390cc2fc59f",
+      "title": "里程碑时刻！国产商用飞机 C909 和 C919 累计载客突破 5000 万人次",
+      "url": "https://www.ithome.com/1/050/648.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "553254411ae2",
+      "title": "圆通回应寄件人名被改成“骨灰盒”：已当面道歉并改正，修改原因仍在调查",
+      "url": "https://www.ithome.com/1/050/649.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "198bb03ffa49",
+      "title": "闪极首款 2027 新国标充电宝：199 元 mini3 口红移动电源开启预售，4400mAh 容量 + 22.5W 快充",
+      "url": "https://www.ithome.com/1/050/650.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "5d15dbf9ce08",
+      "title": "只改一个词结果就反转，AI 文本检测工具 Pangram 翻车",
+      "url": "https://www.ithome.com/1/050/651.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "6104da925645",
+      "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+      "url": "https://www.ithome.com/1/050/652.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "7f95c7e3afe8",
+      "title": "加强智能穿戴设备进网管理，工信部作出 7 项部署",
+      "url": "https://www.ithome.com/1/050/653.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.258Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "7b708494d644",
+      "title": "历经 57 天维权、美光售后方案两度升级，用户送保 2TB SATA 固态硬盘最终换回 4TB PCIe 5.0 旗舰盘",
+      "url": "https://www.ithome.com/1/050/654.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.257Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "f56abdf022ea",
+      "title": "上汽 MG 品牌 2026 年全球累计销量突破 111 万台，明年起面向中国大陆市场停产燃油车",
+      "url": "https://www.ithome.com/1/050/655.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.257Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "be1e7b825243",
+      "title": "网络攻击频发，瑞士人开始囤应急物资了",
+      "url": "https://www.ithome.com/1/050/657.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.257Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "42dd38e74648",
+      "title": "小米 SU7 年度限定色“薰衣草紫”0 点开售：比霞光紫更淡",
+      "url": "https://www.ithome.com/1/050/658.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.257Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "adea9710a5b9",
+      "title": "龙芯中科胡伟武：国产 CPU 自主可控狭义上已完成，最终目标与 x86、ARM 三足鼎立",
+      "url": "https://www.ithome.com/1/050/659.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.257Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "2213571479b0",
+      "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
+      "url": "https://www.ithome.com/1/050/660.htm",
+      "source": "ithome",
+      "category": "ai",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.257Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "490a64eb2f5b",
+      "title": "科幻电影《沙丘 3》豆瓣开分 7.4 为系列最低：IMDb 当前 7.7 分，全球票房超 3.5 亿美元",
+      "url": "https://www.ithome.com/1/050/661.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.257Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "64ec0068d605",
+      "title": "2602 万元罚单落地：“宝付支付”因违规开立支付账户等原因被罚没",
+      "url": "https://www.ithome.com/1/050/662.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.256Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "260c26b2b7c8",
+      "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
+      "url": "https://www.ithome.com/1/050/663.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.256Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "82ea2de697fd",
+      "title": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元",
+      "url": "https://www.ithome.com/1/050/664.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.256Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "a4cc401bcb20",
+      "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+      "url": "https://www.ithome.com/1/050/665.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.256Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "869da1712ddd",
+      "title": "小鹏汇天：网传“大规模裁员”说法不属实",
+      "url": "https://www.ithome.com/1/050/666.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.256Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "f17ddf0090e4",
+      "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
+      "url": "https://www.ithome.com/1/050/667.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.255Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "43d0fba4ac80",
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "url": "https://www.ithome.com/1/050/668.htm",
+      "source": "ithome",
+      "category": "technology",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.255Z",
+      "tags": "[\"ithome\"]"
+    },
+    {
+      "id": "730b0a29c1f7",
+      "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
+      "url": "https://www.ithome.com/1/050/669.htm",
+      "source": "ithome",
+      "category": "general",
+      "summary": "",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:03:59.255Z",
+      "tags": "[\"ithome\"]"
     },
     {
       "id": "04ea6d5743d6",
@@ -504,128 +526,18 @@
       "category": "general",
       "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。金句来了！",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "3427ea0a6673",
-      "title": "中国人的文化生活蒸蒸日上",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB%E8%92%B8%E8%92%B8%E6%97%A5%E4%B8%8A",
-      "source": "baidu",
-      "category": "general",
-      "summary": "2026年，中国人的生活里充盈着文化之美，烟火日常里有诗，也有远方。从文博场馆到影院剧院，从家门口的文化馆到旅途中的目的地，这一年，中国人的文化生活正从观看走向深度参与、亲身体验。仓廪实而知礼节，我们从文化消费、文化生活的变化中，能看到老百姓日子的蒸蒸日上。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "6b3572f89660",
-      "title": "中华儿女无论身在何方 血脉始终相连",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%8D%8E%E5%84%BF%E5%A5%B3%E6%97%A0%E8%AE%BA%E8%BA%AB%E5%9C%A8%E4%BD%95%E6%96%B9+%E8%A1%80%E8%84%89%E5%A7%8B%E7%BB%88%E7%9B%B8%E8%BF%9E",
-      "source": "baidu",
-      "category": "general",
-      "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。习近平：常念乡音无改，最是故乡月明。中华儿女无论身在何方，血脉始终相连。祖国是港澳长期繁荣稳定的坚实依托，希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来，欢迎海外侨胞常回家看看。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "d8f52a8fe72b",
-      "title": "跨年晚会",
-      "url": "https://www.baidu.com/s?wd=%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A",
+      "id": "9a4016d5eb53",
+      "title": "2027新年快乐",
+      "url": "https://www.baidu.com/s?wd=2027%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90",
       "source": "baidu",
       "category": "general",
       "summary": "",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "7147f513fa9a",
-      "title": "好日子不仅要物质富足 还要精神富有",
-      "url": "https://www.baidu.com/s?wd=%E5%A5%BD%E6%97%A5%E5%AD%90%E4%B8%8D%E4%BB%85%E8%A6%81%E7%89%A9%E8%B4%A8%E5%AF%8C%E8%B6%B3+%E8%BF%98%E8%A6%81%E7%B2%BE%E7%A5%9E%E5%AF%8C%E6%9C%89",
-      "source": "baidu",
-      "category": "general",
-      "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。习近平：好日子不仅需要物质富足，还需要精神富有。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "62ceea46e775",
-      "title": "跨年晚会节目单",
-      "url": "https://www.baidu.com/s?wd=%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95",
-      "source": "baidu",
-      "category": "general",
-      "summary": "",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "94778053f8e7",
-      "title": "2027年1月1日起一批国家标准将实施",
-      "url": "https://www.baidu.com/s?wd=2027%E5%B9%B41%E6%9C%881%E6%97%A5%E8%B5%B7%E4%B8%80%E6%89%B9%E5%9B%BD%E5%AE%B6%E6%A0%87%E5%87%86%E5%B0%86%E5%AE%9E%E6%96%BD",
-      "source": "baidu",
-      "category": "general",
-      "summary": "记者从国家标准委获悉，2027年1月1日起，55项强制性国家标准和133项推荐性国家标准将开始实施。此举将为规范新兴产业、推动“双碳”目标等提供标准支撑，具体涵盖汽车门把手安全技术、建筑材料燃烧性能等领域，旨在保障人民群众生命财产安全并推动行业可持续发展。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "cc1484fea8b0",
-      "title": "国防部：已向日方提出严正交涉",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E5%B7%B2%E5%90%91%E6%97%A5%E6%96%B9%E6%8F%90%E5%87%BA%E4%B8%A5%E6%AD%A3%E4%BA%A4%E6%B6%89",
-      "source": "baidu",
-      "category": "general",
-      "summary": "12月31日下午，国防部新闻发言人张晓刚大校回应日本新版“安保三文件”称，中方强烈不满并已提出严正交涉。此前，日本内阁18日通过该文件，未来五年防卫费增5成。国防部呼吁用坚决行动遏阻日本“新型军国主义”妄动。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "daa59aa3bc69",
-      "title": "把每一天的小日子都过成好日子",
-      "url": "https://www.baidu.com/s?wd=%E6%8A%8A%E6%AF%8F%E4%B8%80%E5%A4%A9%E7%9A%84%E5%B0%8F%E6%97%A5%E5%AD%90%E9%83%BD%E8%BF%87%E6%88%90%E5%A5%BD%E6%97%A5%E5%AD%90",
-      "source": "baidu",
-      "category": "general",
-      "summary": "把每一天的小日子，都过成好日子；2026，认真生活的人都在发光。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "c3f4c84b08ad",
-      "title": "“跨年期间有人传播艾滋病”系谣言",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%B7%A8%E5%B9%B4%E6%9C%9F%E9%97%B4%E6%9C%89%E4%BA%BA%E4%BC%A0%E6%92%AD%E8%89%BE%E6%BB%8B%E7%97%85%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80",
-      "source": "baidu",
-      "category": "general",
-      "summary": "近日，网传“跨年期间有人抹血、扎针传播艾滋”系谣言。HIV传播途径固定，病毒离体后很快失活，不必恐慌。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "fd75d23a7ae5",
-      "title": "国防部：藏南地区是中国领土",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E8%97%8F%E5%8D%97%E5%9C%B0%E5%8C%BA%E6%98%AF%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%9C%9F",
-      "source": "baidu",
-      "category": "general",
-      "summary": "针对藏南地区和中印两军关系的问题，国防部新闻发言人张晓刚大校今天表示，藏南地区是中国领土，2026年中印双方通过外交、军事渠道保持着沟通。希望印方同中方相向而行，共同落实两国领导人达成的重要共识，以实际行动维护地区和平安宁，推动两国两军关系行稳致远。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
-      "tags": "[\"baidu\"]"
-    },
-    {
-      "id": "f80af8aba3af",
-      "title": "美方再三确认“台湾是中国的一部分”",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E6%96%B9%E5%86%8D%E4%B8%89%E7%A1%AE%E8%AE%A4%E2%80%9C%E5%8F%B0%E6%B9%BE%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%80%E9%83%A8%E5%88%86%E2%80%9D",
-      "source": "baidu",
-      "category": "general",
-      "summary": "12月30日，国台办回应特朗普近日发文确认“台湾是中国的一部分”一事，指出“台独”是绝路。此前，特朗普以文字形式再三确认台湾属于中国，彻底拆穿民进党当局所谓“美国挺台独”的谎言。",
-      "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
       "tags": "[\"baidu\"]"
     },
     {
@@ -636,31 +548,119 @@
       "category": "general",
       "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。习近平：幸福是每个人心中的美好向往，是点亮千家万户的那盏灯，需要大家一起创造和守护。就业就学怎么样、看病就医难不难、养老托育好不好，我一直惦念着。",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "95c442e04e2f",
-      "title": "央视跨年晚会节目单",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95",
+      "id": "a2a2d5a610b2",
+      "title": "手机降价潮来了",
+      "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E6%BD%AE%E6%9D%A5%E4%BA%86",
       "source": "baidu",
       "category": "general",
-      "summary": "今晚8点档，中央广播电视总台《启航2027》跨年晚会将正式播出。届时，观众可通过央视综合频道、综艺频道等多个电视频道，以及央视新闻、央视频等平台同步观看。",
+      "summary": "手机降价潮来袭，华为Mate 90典藏版直降1000元，OPPO部分机型最高优惠600元，小米17 Ultra全版本起售价降至6999元，等待降价的消费者迎来利好。",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
       "tags": "[\"baidu\"]"
     },
     {
-      "id": "a5c8973b6d1c",
-      "title": "41岁男子回应要当外公了",
-      "url": "https://www.baidu.com/s?wd=41%E5%B2%81%E7%94%B7%E5%AD%90%E5%9B%9E%E5%BA%94%E8%A6%81%E5%BD%93%E5%A4%96%E5%85%AC%E4%BA%86",
+      "id": "844c9dfd92fb",
+      "title": "准备迎接能量爆棚的2027年了吗",
+      "url": "https://www.baidu.com/s?wd=%E5%87%86%E5%A4%87%E8%BF%8E%E6%8E%A5%E8%83%BD%E9%87%8F%E7%88%86%E6%A3%9A%E7%9A%842027%E5%B9%B4%E4%BA%86%E5%90%97",
       "source": "baidu",
       "category": "general",
-      "summary": "近日，潮汕一位1986年出生的男子因即将当外公引发关注。此前他几个月前刚送女儿出嫁，目前其2005年出生的女儿已怀孕三个多月。该男子回应称，自己平时爱打扮显年轻，心态最重要，对即将当外公感到心里挺美。",
+      "summary": "2027年是中国人民解放军建军100周年、南昌起义100周年、八七会议100周年等多项历史时间坐标的一年。同志，准备迎接能量爆棚的2027年。",
       "imageUrl": "",
-      "publishedAt": "2026-12-31T11:39:17.358Z",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "5a8c4cbacba3",
+      "title": "湖南跨晚封神舞台来了",
+      "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E8%B7%A8%E6%99%9A%E5%B0%81%E7%A5%9E%E8%88%9E%E5%8F%B0%E6%9D%A5%E4%BA%86",
+      "source": "baidu",
+      "category": "general",
+      "summary": "湖南跨年封神舞台来了！12月31日，全员大合唱经典歌曲大串烧满满回忆杀，每一首都能让人跟唱。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "3c5d6c5847d3",
+      "title": "深圳公积金大调整",
+      "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E5%9C%B3%E5%85%AC%E7%A7%AF%E9%87%91%E5%A4%A7%E8%B0%83%E6%95%B4",
+      "source": "baidu",
+      "category": "general",
+      "summary": "12月31日，深圳市住房公积金管理委员会发布《通知》，新增装修住房提取、单列支付住房物业费提取等情形，加大职工住房消费支持力度。装修提取每套家庭合计最高25万元，物业费提取最高550元/月。《通知》自2027年1月11日起施行，有效期5年。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "90b433a739f4",
+      "title": "周传雄唱《花香》 DNA动了",
+      "url": "https://www.baidu.com/s?wd=%E5%91%A8%E4%BC%A0%E9%9B%84%E5%94%B1%E3%80%8A%E8%8A%B1%E9%A6%99%E3%80%8B+DNA%E5%8A%A8%E4%BA%86",
+      "source": "baidu",
+      "category": "general",
+      "summary": "12月31日晚，周传雄在央视跨年晚会中唱响《花香》， DNA动了。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "77d9c435273a",
+      "title": "特朗普六度打击“台独”",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%85%AD%E5%BA%A6%E6%89%93%E5%87%BB%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D",
+      "source": "baidu",
+      "category": "general",
+      "summary": "12月27日，特朗普发长文再涉台海表态。此前7个月内，特朗普六次明确不支持“台独”等。分析指出，特朗普的表态拆穿了民进党“美国支持台湾”说辞，推倒其“抗中保台”底气。在此影响下，国民党在确保台湾安全的选战主轴上更具优势，2028年重返执政机会正增大，特朗普或成其“超级助选员”。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "daa59aa3bc69",
+      "title": "把每一天的小日子都过成好日子",
+      "url": "https://www.baidu.com/s?wd=%E6%8A%8A%E6%AF%8F%E4%B8%80%E5%A4%A9%E7%9A%84%E5%B0%8F%E6%97%A5%E5%AD%90%E9%83%BD%E8%BF%87%E6%88%90%E5%A5%BD%E6%97%A5%E5%AD%90",
+      "source": "baidu",
+      "category": "general",
+      "summary": "把每一天的小日子，都过成好日子；2026，认真生活的人都在发光。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "832612e23fe0",
+      "title": "新年启新程 开篇先清朗",
+      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97",
+      "source": "baidu",
+      "category": "general",
+      "summary": "2026网络空间热闹的同时，部分虚假信息也伺机冒头。伪造车企召回短信骗局、P图编造骑手封号热搜、社保断缴清零……这些谣言容易误导大家、牵动情绪。京小清、京小澄提示：再逼真的图文，也要核实信息源头。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "8fa7eda49f58",
+      "title": "明星假唱演都不演了",
+      "url": "https://www.baidu.com/s?wd=%E6%98%8E%E6%98%9F%E5%81%87%E5%94%B1%E6%BC%94%E9%83%BD%E4%B8%8D%E6%BC%94%E4%BA%86",
+      "source": "baidu",
+      "category": "general",
+      "summary": "12月31日各台举办跨年演唱会，假唱现象频出。七季浪姐合体《无价之姐》被指全闭麦假唱；青稚演唱时放下话筒声音仍在继续，自己尴尬笑；厉娜也因明显假唱惹人无语。网友调侃：“孩子第一次假唱没经验”。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
+      "tags": "[\"baidu\"]"
+    },
+    {
+      "id": "c3d8e998c328",
+      "title": "张凌赫戴个苹果网套就出场了",
+      "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%88%B4%E4%B8%AA%E8%8B%B9%E6%9E%9C%E7%BD%91%E5%A5%97%E5%B0%B1%E5%87%BA%E5%9C%BA%E4%BA%86",
+      "source": "baidu",
+      "category": "technology",
+      "summary": "12月31日晚，在湖南卫视跨年晚会中，张凌赫一身白西装帅气出场，摘下圆帽后，脸上却带有类似套苹果的白色网套面纱。网友调侃其将特级红富士的待遇焊在了脸上。",
+      "imageUrl": "",
+      "publishedAt": "2026-12-31T19:04:00.104Z",
       "tags": "[\"baidu\"]"
     }
   ],
-  "generatedAt": "2026-12-31T11:39:18.970Z"
+  "generatedAt": "2026-12-31T19:04:02.160Z"
 }

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "f43b901b44e1",
+    "title": "让索尼 PS Portal 变身安卓掌机：搭载高通骁龙 680 + 4GB 内存，开发者成功刷入 Android 15",
+    "url": "https://www.ithome.com/1/050/621.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/050/621.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 12 月 31 日消息，今日，开发者 TheFloW（Andy Nguyen）在 GitHub 上发布了开源工具 Q-HEN，可为索尼 PlayStation Portal 刷入完整的 Android 15 系统，让这款原本主要用于串流 PS5 游戏的设备获得运行 Android 应用和游戏模拟器的能力。\n\n此前，开发者已经展示过在 PlayStation Portal 上运行 Steam 的方案，但此前公开的工具存在一个问题：设备每次重启后都会丢失 Root 权限，需要重新执行授权流程才能运行第三方程序。\n\nQ-HEN 则采用了解锁 Bootloader 的方式，允许设备安装 Android 15 通用系统镜像（GSI），不再依赖每次启动时的临时 Root 授权。\n\n从 GitHub 公开截图来看，刷入 Android 15 后，PlayStation Portal 已经能够安装 Google Play 商店、Steam Link、Moonlight 和 PPSSPP 等应用。其中，Steam Link 和 Moonlight 可用于串流 PC 游戏，PPSSPP 则能够模拟运行 PSP 游戏。\n\n硬件兼容性方面，Q-HEN 保留了设备内置 DualSense 手柄的完整输入功能，包括振动反馈、虚拟触控板和 RGB 灯条。\n\n此外，蓝牙无线音频、外接控制器，以及索尼 PULSE Explore、PULSE Elite 耳机的 PlayStation Link 功能也得到支持。\n\n根据 Q-HEN 项目文档，原版 PlayStation Portal 搭载高通 SG4150P 处理器（基于骁龙 680 去除了基带）、Adreno 610 GPU 和 4GB LPDDR4x 内存，采用 16GB eMMC 存储，刷入系统后约有 6.3GB 可用空间。\n\n需要注意的是，Q-HEN 并非适用于所有 PlayStation Portal。目前仅支持原版机型（CFI-Y1000、CFI-Y1001、CFI-Y1016），且设备固件版本必须为 7.3.0 或更早版本。新版 128GB 存储容量机型暂不支持。\n\nIT之家注：开发者还特别提醒用户注意刷机风险：由于 PlayStation Portal 缺少公开可用的 EDL 救援方案，且 Bootloader 不支持常规 Fastboot 刷写，一旦错误修改关键系统分区，设备可能永久变砖。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2026-12-31T19:03:59.259Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
