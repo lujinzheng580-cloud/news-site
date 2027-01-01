@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "74c94bf3ae50",
+    "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+    "url": "https://www.ithome.com/1/050/682.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/050/682.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 1 月 1 日消息，北京时间今天（1 日）凌晨，SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。\n\n订阅了 Ultra 的用户可直接体验新模型，其他用户则需前往 Grok 测试版页面，点击“申请测试（Request Beta）”，登录 Grok 账户后提交申请。需要提醒的是，Grok 官网的 Ultra 订阅月费为 200 美元（IT之家注：现汇率约合 1,335 元人民币）。\n\nGrok 5 主攻编程和工程领域。为了检验模型的能力，SpaceXSI 甚至把自家工程师设计可重复使用火箭制导系统时遇到的实际难题搬进了测试。\n\n据官方公布的成绩，Grok 5 在 Artificial Analysis 智能指数测试中的得分从上代 Grok 4.7 的 34 分跃升至 60 分，领先谷歌 Gemini 4 Neon 1 分，落后 OpenAI 的 GPT-6.3 Astra 1 分。Anthropic 旗下 Claude Opus 5.6 的成绩则为 65 分。\n\n早期测试显示，接入 Grok 5 后，Grok Bot 完成一轮对话的速度提升约 25% 至 40%，其中提速最明显的环节，就是用户发出消息后等待首次回复的这段时间。\n\n独立于 Grok 的 iPhone 应用 Grok Bot 上周也宣布接入 iMessage，Mac 版还可以调用邮件、信息、备忘录等应用。\n\n获得测试资格的用户也可以在由 Cursor 更名而来的 Grok Build 中体验 Grok 5。去年 12 月早些时候，Grok Build 还新增了一项功能，允许开发者在虚拟 Mac 上运行 Xcode，构建和测试 iPhone 应用。\n\nSpaceXSI 同时公布了 Grok 5 的 API 价格，每百万输入 Token 收费 2 美元（现汇率约合 13.4 元人民币），每百万输出 Token 收费 6 美元（现汇率约合 40.1 元人民币），测试期间一律半价。\n\n没有拿到测试资格的用户，也能直接打开浏览器，逛一逛 Grok 5 还原的曼哈顿（https://the-manhattan-project-grok.com/）。据悉，Grok 5 结合照片、激光雷达扫描数据和城市数据，重现了超过 4.5 万栋建筑，连地铁都能正常运行。\n\n赶上跨年夜，用户可以点击“传送”，选择时代广场，开上一辆黄色出租车四处兜风。除了开车，还可以步行、骑自行车，甚至乘坐直升机探索曼哈顿。\n\nSpaceXSI CEO 马斯克在 X 平台透露，Grok 5 是在去年 12 月 12 日才开始训练的，几乎每天都在快速迭代。此外，Grok 5 的百万 Token 上下文版本正在开发中，预计将在未来几天内发布。\n\nGrok 5 官方介绍页面：https://spacexsi.com/news/grok-5\n\n广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2027-01-01T00:44:06.371Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
