@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "0d8956bc0ae3",
+    "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+    "url": "https://www.ithome.com/1/050/716.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/050/716.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 1 月 1 日消息，Anthropic 工程负责人拉胡尔 · 帕蒂尔就旗下 Claude 系列 AI 产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。\n\n北京时间今天（1 日）上午，Anthropic 通过官方 X 账号发布了这份道歉声明。此时距离有关事件曝光已过去约一周。帕蒂尔承认，Anthropic 在向用户通报事情原委方面反应迟缓。\n\n风波源于 Anthropic 在 2026 年 12 月 15 日至 27 日期间开展的一项内部测试。为了打击账户欺诈和倒卖行为，Anthropic 在测试中引入了设备指纹识别代码。\n\n测试期间，Anthropic 收集了部分 Claude 桌面端用户的设备标识符，涉及的账户占 Free、Pro、Max 和 Ultra 套餐账户总数的不到 10%。Anthropic 强调，测试并未收集用户的聊天记录或文档。这番解释未能平息用户的不满。部分批评人士认为，这种收集数据的做法无异于间谍软件，更令用户愤慨的是，Anthropic 事先对此只字未提。\n\nAnthropic 随后叫停测试，删除了此前收集的数据。\n\n除了公开致歉，帕蒂尔还承诺公布一套隐私保护工作准则，方便用户监督 Anthropic 是否兑现承诺，并据此追责。\n\n帕蒂尔承诺采取的另一项措施是审计 Anthropic 与供应商的合作关系。这意味着，除了审查自家代码，Anthropic 预计还会查清究竟有哪些第三方机构经手用户数据。\n\n大家好，我是 Anthropic 工程负责人拉胡尔 · 帕蒂尔。过去几天，我和团队一起深入梳理了大家对用户隐私和反欺诈系统提出的种种疑问。这个过程并不轻松，我们也从中发现了自己犯下的一些错误。作为工程负责人，我深感自责，在此亲自向大家道歉。\n\n我一直把打造最值得信赖的 AI 作为自己的使命，希望大家使用 Claude 等产品时，不仅能参与创造未来，还能在这个过程中感到安心，得到应有的支持。这一次，我们没能做到。过去一周，我们披露了两起隐私事件，但很多人恐怕还没等到我们亲口告知，就先从别处看到了消息。我们向大家通报情况的动作太慢了。\n\n公布一套保护用户隐私的工作准则，接受大家的监督。最初的内容可能比较有限，今后会逐步完善。\n\n全面审查我们与所有供应商的合作情况。这项工作正在进行，发现任何问题都会对外公布。\n\n全面审查我们自身收集数据的做法，不需要的数据一律停止收集。至于哪些数据确有必要收集、通过什么方式收集，我们都会向用户交代清楚。\n\n增派人手，加大基础设施投入，杜绝此类问题再次发生。\n\n选在跨年夜说这些话，时机确实有点微妙。不过，趁着世界上还有些地方没跨入 2027 年，我还是想把这些话告诉大家。\n\n2027 年，我们还有很多事情要一起做。感谢大家这一年来提出的宝贵意见，感谢大家一路以来的支持与配合。期待 2027 年。\n\nHi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.\n\nMy personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that you also feel safe and supported in that. We didn’t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.\n\nHere's what you can expect from us over the next few days and weeks:\n\n- We’ll publish a set of principles on how we'll operate around user privacy that you can hold us to. These might start small but will grow.\n\n- We’re auditing all our vendor relationships right now, and will report any findings.\n\n- We’re auditing our own data collection practices and removing anything we don’t need, and we’ll be transparent with our users about what we need and how we collect it.\n\n- We’re increasing our staffing and infrastructure investments in this area so we no longer run into this entire class of problems.\n\nIt’s a weird day for this (NYE), but I wanted to share while it’s still 2026 (somewhere). We have a lot to do together in 2027. Thanks for all the feedback and partnership this year. Looking forward to 2027.\n\n《Anthropic 工程师就 Claude 桌面版“越界”防欺诈测试致歉：大家完全有理由生气》",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2027-01-01T07:42:47.965Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
