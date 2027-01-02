@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "4ef729452b7f",
+    "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 27 Apple Music 引入 AI 荐歌功能",
+    "url": "https://www.ithome.com/1/050/943.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/050/943.htm",
+    "category": "ai",
+    "summary": "",
+    "content": "IT之家 1 月 2 日消息，消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能，希望借助人工智能力量帮助用户推荐歌曲。\n\n据 itspdfu 透露，苹果计划对「新发现」页面进行改版，将其重新命名为「Actually New」（真正的新内容），并引入 AI 功能，可根据用户的音乐偏好自动生成专辑歌单。\n\n具体来看，当用户点击界面按钮时，系统便会启动一个包含约 50 首歌曲的个性化播放列表。值得注意的是，该测试版本在后台使用谷歌技术，依靠 Gemini 3 Flash 模型处理相关任务，目前尚不知道苹果是否会在最终版本中转用自家模型。\n\n此外，itspdfu 还透露苹果计划重塑「资料库」页面，将用户收藏的歌曲划分为不同主题类别，例如“用户曾经喜欢、但已经很久没有播放的歌曲”。苹果希望通过这种方式帮助用户重新发现旧音乐，而不是让用户始终局限于重复播放熟悉的曲目。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2027-01-02T10:07:22.462Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
