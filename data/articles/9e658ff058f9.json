@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "9e658ff058f9",
+    "title": "微软加码 Linux 开源生态：Hyper-V 与 Azure 内核维护者从 3 人扩编至 9 人",
+    "url": "https://www.ithome.com/1/050/860.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/050/860.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 1 月 2 日消息，据外媒 phoronix 报道，微软于当地时间 12 月 16 日提交了面向 Linux 7.5 的 Hyper-V 内核更新，除了常规代码调整外，还涉及 Hyper-V / Azure 核心代码及相关驱动的人员编制调整。\n\n具体来看，此次调整中负责 Hyper-V 和 Azure 的内核维护人员数量从原来的 3 人增加至 9 人，接近原来的 3 倍。不过相关提交声明中并未详细说明扩充团队的具体原因。\n\n外媒指出，微软此举预兆该公司将进一步加大对 Linux 开源生态的投入，随着越来越多客户在 Azure 上运行 Linux 工作负载，微软正持续完善 Linux 与自家云基础设施之间的兼容性。\n\n而在具体技术更新方面，Linux 7.5 的 Hyper-V 补丁引入了多项改进，包括为 Hyper-V 虚拟机增加 Arm CCA Realm 支持、新增 MSHV ioctl 接口、提供按 CPU 统计的 VTL 转换数据，以及修复多项已知 Bug 等。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2027-01-02T02:52:12.425Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}

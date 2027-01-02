@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "1ce3a0eb052a",
+    "title": "消息称三星淘汰旧款 P-Die DDR5 内存产品：最后一批样品 3 月完成出货、新一代 Q-Die 接棒",
+    "url": "https://www.ithome.com/1/050/852.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/050/852.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 1 月 2 日消息，据外媒 Wccgtech 报道，存储企业 Apacer（宇瞻）一份在社交平台上流传的备忘录显示，内存巨头三星正逐步淘汰旧款 P-Die DDR5 内存产品，改由新一代 Q-Die 产品接替。\n\n备忘录称，三星已于 2026 年（去年）9 月 30 日停止供应 P-Die DDR5 16GB、32Gb 和 64GB 内存产品，P-Die 内存最后一批样品出货将在 2027 年（今年）3 月完成，客户今后可改为订购三星 16GB、32Gb 和 64GB 规格的 Q-Die 内存模组。\n\nIT之家注：所谓“Die”，指内存模组中的单个芯片部件，其由电容和晶体管存储单元构成，多个 Die 焊接组合在一起，就构成了内存模组产品。其中台式机和服务器使用的是双列直插内存模组（DIMM），笔记本等设备使用的是小外形双列直插内存模组（SODIMM）。\n\n近年来，随着数据中心建设持续扩张，内存芯片供应趋紧，原本较为标准化的内存产品也成为市场争相采购的热门品类。不过，随着 DRAM 库存增加、内存模组厂商采购需求减弱，以及现货市场价格回落，近期内存市场价格也开始下跌。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2027-01-02T02:52:12.425Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
