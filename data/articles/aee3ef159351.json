@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": "aee3ef159351",
+    "title": "用户反馈 Win11“挖矿”木马潜伏 817 天、重装系统也没能清掉，微软社区早有同类报告",
+    "url": "https://www.ithome.com/1/051/000.htm",
+    "source": "ithome",
+    "sourceId": "https://www.ithome.com/1/051/000.htm",
+    "category": "general",
+    "summary": "",
+    "content": "IT之家 1 月 2 日消息，Reddit 用户 magnanimous 于 2026 年 12 月 31 日在 Windows11 板块发帖称，他在自己的笔记本电脑中发现了一个加密货币挖矿程序，最早痕迹可追溯至 2024 年 10 月 5 日，至发现时已持续约 817 天。\n\n值得一提的是，该用户曾在 2024 年 12 月重装过系统，但因保留了原有用户配置文件，导致 AppData 路径下的恶意程序得以存活。\n\n据介绍，该挖矿程序的藏身路径为 % LocalAppData%\\Updates（IT之家提醒：Windows 本身不会自动创建这一目录），启动文件名为 WindowsService.exe，并关联了一项名为“Windows Service Task”的计划任务，每次用户登录时以最高权限自动运行。\n\n为了掩盖高负载，该程序将计算任务交给一个隐藏窗口的 cmd.exe 进程，该进程持续占用大量 CPU 资源和约 2.4GB 内存，而在任务管理器中看起来只是一个普通的命令提示符在忙碌。\n\n该用户还发现了一个名为 dlIhost.exe 的文件，其名称与正常的 dllhost.exe 仅差一个字母 —— 用小写 l 和大写 I 的位置互换来伪装，该文件位于 % AppData%\\Roaming\\DLL 目录下。\n\n据 Wccftech 昨日报道，微软社区此前已经存在多个类似的求助帖，其中 WindowsService.exe、Windows Service Task 计划任务与 % LocalAppData%\\Updates 路径已构成了一种堪称“常见”的挖矿木马模式，安全分析也指出 dlIhost.exe 是伪装成 COM Surrogate 的 XMRig 矿工程序。\n\n该用户补充说，重装后恶意文件在 2026 年 11 月和 12 月仍有更新记录；甚至挖矿程序还为自己添加了 Microsoft Defender 排除项，使其无法扫描到相关目录。",
+    "imageUrl": "",
+    "authorName": "",
+    "publishedAt": "2027-01-02T16:56:28.961Z",
+    "tags": "[\"ithome\"]",
+    "viewCount": 0
+  }
+}
